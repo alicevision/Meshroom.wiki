@@ -12,7 +12,7 @@ You can find the camera sensor of your mobile phone by using an device info app 
 If you have your Sensor in Inches, you can look up the width from the following table:
 [https://www.digicamdb.com/sensor-sizes/](https://www.digicamdb.com/sensor-sizes/)
 
-Canon Digital IXUS 100 Sensor:  1/2.3" (~6.16 x 4.62mm)
+Canon Digital IXUS 100 Sensor:  1/2.3" (~**6.16** x 4.62mm)
 
 insert the following line to the database:
 Canon;Canon Digital IXUS 100;6.16
