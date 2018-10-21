@@ -7,6 +7,7 @@ When Meshroom is terminated unexpectedly, files are left in the cache folders. W
 So the buttons are greyed out because Meshroom is waiting for an external source to compute the graph.
 Obviously, this won´t go anywhere.
 
-To fix this problem, go to the cache folder of your project and delete the contents of the node folders starting with the node where Meshroom stopped working (marked in dark green). You can keep successful computed results (light green).
+To fix this problem, first try to 'Clear Submitted Status' by clicking on the bad node.
+If this does not work, go to the cache folder of your project and delete the contents of the node folders starting with the node where Meshroom stopped working (marked in dark green). You can keep successful computed results (light green).
 Now you can continue computing the graph on your computer.
 
