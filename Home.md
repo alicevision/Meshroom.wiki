@@ -1,8 +1,15 @@
 ![image2](https://raw.githubusercontent.com/alicevision/meshroom/develop/docs/logo/banner-meshroom.png)
 
 
-Welcome to the Meshroom wiki!
+# Welcome to the Meshroom wiki!
 
 [We are working on the documentation,](https://github.com/alicevision/meshroom/issues/186) but there is still a lot of work to do.
 
 This Wiki will be updated with the finished chapters.
+
+# How to get help
+
+For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision)
+
+For Bugs/Errors: before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems.
+Common problems are collected in this Wiki.
