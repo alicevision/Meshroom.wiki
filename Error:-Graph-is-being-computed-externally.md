@@ -3,7 +3,7 @@ Unexpected exit of Meshroom while processing can cause the "Graph is being compu
 The Start and Stop buttons are greyed out. 
 
 Background:
-When Meshroom is terminated unexpectedly, files are left in the cache folders. When you open such a project Meshroom will think, based on the residual files, that parts of the pipeline are computed externally. (This feature is not included in the binary Release 2018.1.0)
+When Meshroom is terminated unexpectedly, files are left in the cache folders. When you open such a project, Meshroom will think, based on the residual files, that parts of the pipeline are computed externally. (This feature is not included in the binary Release 2018.1.0)
 So the buttons are greyed out, because Meshroom is waiting for an external source to compute the graph.
 Obviously, this can not work.
 
