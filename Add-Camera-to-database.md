@@ -17,3 +17,7 @@ Canon Digital IXUS 100 Sensor:  1/2.3" (~**6.16** x 4.62mm)
 Insert the following line to the database:
 _Canon;Canon Digital IXUS 100;6.16_
 (Camera maker and model should match your EXIF data)
+
+
+Note: The sensordatabase.db is a fork of https://github.com/openMVG/CameraSensorSizeDatabase
+How to contribute: https://github.com/openMVG/CameraSensorSizeDatabase/wiki
