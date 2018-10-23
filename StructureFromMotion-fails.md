@@ -1,5 +1,6 @@
 StructureFromMotion fails because not enough features were extracted from the image dataset.
-To get more images included in the reconstruction click on the FeatureExtraction node:
+To get more features:
 
-- add AKAZE as DescriberType
-- DescriberPreset to High or Ultra
+- add AKAZE as DescriberType on FeatureExtraction, FeatureMatching and StructureFromMotion nodes
+- DescriberPreset to High or Ultra in FeatureExtraction
+
