@@ -1,4 +1,4 @@
-The import fails? You can add your own Camera and Sensor by adding a new line to the camerasensor.db located in ..\Meshroom-2018.1.0\aliceVision\share\aliceVision\ (you can use notepad++)
+The import fails? (#179) You can add your own Camera and Sensor by adding a new line to the camerasensor.db located in ..\Meshroom-2018.1.0\aliceVision\share\aliceVision\ (you can use notepad++)
 
 The format is:
 CameraMaker;CameraModel;SensorWidth(mm)
