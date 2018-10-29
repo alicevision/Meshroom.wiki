@@ -14,6 +14,6 @@ For general questions, please use the [AliceVision Forum on Google Groups](https
 For Bugs/Errors: before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems.
 Common problems are collected in this Wiki.
 
-Close Issue
+Close Issue:
 Once your question has been answered to your satisfaction, 
 please close the issue by selecting the close button in the comment box. 
