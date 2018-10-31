@@ -19,7 +19,7 @@ Once your question has been answered to your satisfaction,
 please close the issue by selecting the close button in the comment box. 
 
 # More
-- Setup a development environment meshroom/INSTALL.md
-- Contributing to AliceVision AliceVision/CONTRIBUTING.md 
-- Contributor Covenant Code of Conduct AliceVision/CODE_OF_CONDUCT.md
+- [Setup a development environment](https://github.com/alicevision/meshroom/blob/b3ad6ef479fdc875ffa3efae1290a3a9bdd9201c/INSTALL.md)
+- [Contributing to AliceVision](https://github.com/alicevision/AliceVision/blob/199a75f52d02cc2ce2a3ff267ae9881cc8ae365b/CONTRIBUTING.md)
+- [Contributor Covenant Code of Conduct](https://github.com/alicevision/AliceVision/blob/a7f70e688a88c91ddf478c956d34c096a458755d/CODE_OF_CONDUCT.md)
 
