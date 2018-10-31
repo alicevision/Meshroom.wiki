@@ -17,3 +17,9 @@ Common problems are collected in this Wiki.
 Close Issue:
 Once your question has been answered to your satisfaction, 
 please close the issue by selecting the close button in the comment box. 
+
+# More
+- Setup a development environment meshroom/INSTALL.md
+- Contributing to AliceVision AliceVision/CONTRIBUTING.md 
+- Contributor Covenant Code of Conduct AliceVision/CODE_OF_CONDUCT.md
+
