@@ -21,3 +21,24 @@ _Canon;Canon Digital IXUS 100;6.16_
 
 Note: The sensordatabase.db is a fork of https://github.com/openMVG/CameraSensorSizeDatabase
 How to contribute: https://github.com/openMVG/CameraSensorSizeDatabase/wiki
+
+--
+
+**Error messages**:
+
+`[11:22:32.258715][error] Sensor width doesn't exist in the database for image(s) :`
+
+`[11:22:32.258715][error] image: '2387_a.jpg'`   --> use the following information for the sensor database entry
+
+`camera brand: Capture`                --> if empty, add the brand/Make to the Exif data or use ;camera model;width
+
+`camera model: D23`                    --> the camera model can differ from the official model name. It might be in the database file but under a different name. Change the Exif or the database to match
+
+`[11:22:32.271921][error] Please add camera model(s) and sensor width(s) in the database.`
+
+--> Effects: 
+
+1) image can not be imported into Meshroom 
+
+2) image can be imported, but has "No camera Intrinsic parameters (Missing Metadata)", therefore can not be used for reconstruction
+
