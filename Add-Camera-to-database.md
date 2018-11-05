@@ -42,3 +42,12 @@ How to contribute: https://github.com/openMVG/CameraSensorSizeDatabase/wiki
 
 2) image can be imported, but has "No camera Intrinsic parameters (Missing Metadata)", therefore can not be used for reconstruction
 
+--
+Sometimes images can be imported and processed when no Brand or Model is provided, using other metadata:
+[11:52:33.989404][info] Sensor width computed from 'FocalLength' and 'FocalLengthIn35mmFilm' metadata.
+        - sensor width: 4.44435 mm
+        - focal length: 4.28 mm
+[11:52:34.015821][info] CameraInit report:
+        - # views listed in SfMData: 1
+        - # views with an initialized intrinsic listed in SfMData: 1
+        - # intrinsics listed in SfMData: 1
