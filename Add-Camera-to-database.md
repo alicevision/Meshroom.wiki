@@ -5,7 +5,7 @@ CameraMaker;CameraModel;SensorWidth(mm)
 
 Example:
 You have a Canon Digital IXUS 100.
-Look up your camera model. Most models can be found in this database:
+Look up your camera model. Most models can be found on
 [https://www.digicamdb.com](https://www.digicamdb.com) or [devicespecifications.com](https://www.devicespecifications.com).
 You can find the camera sensor of your mobile phone by using an device info app or searching the web.
 
