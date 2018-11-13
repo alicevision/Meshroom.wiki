@@ -11,7 +11,7 @@ This Wiki will be updated with the finished chapters.
 
 For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision)
 
-For Bugs/Errors: before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems. Please provide all relevant information with your issue like your OS, version of Meshroom, camera model, settings...
+For Bugs/Errors: before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems. Please provide all relevant information with your issue like **your OS, version of Meshroom, camera model, settings**...
 Common problems are collected in this Wiki.
 
 Close Issue:
