@@ -25,6 +25,14 @@ Note: The sensordatabase.db is a fork of https://github.com/openMVG/CameraSensor
 How to contribute: https://github.com/openMVG/CameraSensorSizeDatabase/wiki
 
 --
+Exif problems: (#289, #287, #179)
+-> Meshroom asks to add camera info to database, even if it already exists.
+Workaround: Check the EXIF data of your images in IrfanView and make sure it matches the sensor database entry.
+Some cameras use extra EXIF fields which cause an error when importing images to Meshroom.
+To fix this problem, strip all EXIF data and add Make and Model. Now the Meshroom import should work.
+
+
+
 
 **Error messages**:
 
