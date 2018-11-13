@@ -6,4 +6,4 @@ Use tools like [Bad Peggy](https://www.coderslagoon.com/) to [check for errors](
 e.g. "_...extraneous bytes before marker 0xdb_".
 
 To fix this problem, you need to bulk convert your dataset (this is why downscaling worked too). 
-You can use IrfranView `File->Batch Conversion or Imagemagick`. Make sure you set the quality to 100%. Now you can add the images to Meshroom (assuming the camera is in the sensor db).
+You can use IrfranView `File->Batch Conversion` or Imagemagick. Make sure you set the quality to 100%. Now you can add the images to Meshroom (assuming the camera is in the sensor db).
