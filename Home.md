@@ -7,6 +7,8 @@
 
 This Wiki will be updated with the finished chapters.
 
+Note: avoid special characters in Meshroom and images file paths (#209)
+
 # How to get help
 
 For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision)
