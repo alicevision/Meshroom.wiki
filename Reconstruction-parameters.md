@@ -1,0 +1,31 @@
+The default parameters are optimal for most datasets. Also many parameters are exposed for research & development purposes and are not useful for users. A subset of them can be useful for advanced users to improve the quality on specific datasets.
+
+The first thing is to verify the number of reconstructed cameras from your input images. If a significant number are not reconstructed, you should focus on the options of the sparse reconstruction.
+
+## Sparse reconstruction
+
+1. `FeatureExtraction`: Change `DescriberPreset` from `Normal` to `High`
+If your dataset is not big (<300 images), you can us `High` preset. It will take more time for the `StuctureFromMotion` node but it may help to recover more cameras.
+If you have really few images (like <50 images), you can also try `Ultra` which may improve or decrease the quality depending on the image content.
+
+2. `FeatureMatching`: Enable `Guided Matching`
+This option enables a second stage in the matching procedure. After matching descriptor (with a global distance ratio test) and a first geometric filtering, we retrieve a geometric transformation.
+The guided-matching use this geometric information to perform the descriptors matching a second time but with a new constraint to limit the search. This geometry-aware approach prevents early rejection and improves the number of matches in particular with repetitive structures.
+
+3. Enable `AKAZE` as `DescriberType` on `FeatureExtraction`, `FeatureMatching` and `StructureFromMotion` nodes
+It may improve especially on some surfaces (like skin for instance).
+It is also more affine invariant than SIFT and can help to recover connections when you have not enough images in input.
+
+## Dense reconstruction
+
+1. `DepthMapFilter` node
+If you input images are not dense enough or too blurry and you have too many holes in your output. It may be useful to relax the `Min Consistent Cameras` and `Min Consistent Cameras Bad Similarity` to 2 and 3 respectively.
+
+2. `Meshing` node
+If you have less than 16G of RAM, you will need to reduce the `Max Points` to fit your RAM limits.
+You may also augment it, to recover a more dense/precise mesh.
+
+3. `MeshFiltering` node
+`Filter Large Triangles Factor` can be adjusted to avoid holes or on the other side to limit the number of large triangles.
+`Keep Only The Largest Mesh`: Disable this option if you want to retrieve unconnected fragments that may be useful.
+
