@@ -32,6 +32,7 @@ Workaround: Check the EXIF data of your images in IrfanView and make sure it mat
 Some cameras use extra EXIF fields which cause an error when importing images to Meshroom.
 To fix this problem, strip all uncommon EXIF data and add Make and Model. Now the Meshroom import should work.
 https://github.com/alicevision/meshroom/issues/205#issuecomment-425863617
+You can use Exif tools like [Exif Editor](https://www.colorpilot.com/exif.html)
 
 
 
