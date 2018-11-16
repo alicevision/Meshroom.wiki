@@ -7,3 +7,9 @@ e.g. "_...extraneous bytes before marker 0xdb_".
 
 To fix this problem, you need to bulk convert your dataset (this is why downscaling worked too). 
 You can use IrfranView `File->Batch Conversion` or Imagemagick. Make sure you set the quality to 100%. Now you can add the images to Meshroom (assuming the camera is in the sensor db).
+
+--
+
+**drag and drop of images does not work** (#149)
+mouse over the with any photos the cursor is disabled and dropping photos into the viewport has no effect.
+Do you run Meshroom as admin? If yes, that's the cause. Windows disables drag and drop on applications being run as admin.
