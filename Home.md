@@ -3,7 +3,7 @@
 
 # Welcome to the Meshroom wiki!
 
-[We are working on the documentation,](https://docs.google.com/document/d/17HYtYS1tvx053k3_nO6Z2GnP2R3cXMlGMN-1WIe3kJE/edit?usp=sharing) (GoogleDoc) but there is still a lot of work to do.
+[We are working on the documentation](https://docs.google.com/document/d/17HYtYS1tvx053k3_nO6Z2GnP2R3cXMlGMN-1WIe3kJE/edit?usp=sharing) (GoogleDoc), but there is still a lot of work to do.
 
 This Wiki will be updated with the finished chapters.
 
