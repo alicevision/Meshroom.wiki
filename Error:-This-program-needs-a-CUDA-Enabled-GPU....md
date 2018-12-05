@@ -18,4 +18,4 @@ The depth map computation is implemented with CUDA and requires an NVIDIA GPU.
 # Can I use Meshroom with AMD/... video cards?
 Yes, but you can only create the point cloud and **can not create a mesh**!
 
-You can distribute this process to an external computer/renderer supporting CUDA (not supported in Meshroom 2018.1, this feature will be included in a future release)
+In the future, you´ll be able to distribute this process to an external computer/renderer supporting CUDA (not supported in Meshroom 2018.1, this feature will be included in a future release)
