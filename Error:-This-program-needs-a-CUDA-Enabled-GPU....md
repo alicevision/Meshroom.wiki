@@ -6,7 +6,7 @@ but Meshroom _is_ running on a computer with a NVIDIA GPU.
 Solution: update/reinstall your drivers
 Details: #197  #182
 
-# This Error message on a computer _without _NVIDIA GPU
+# This Error message on a computer without NVIDIA GPU
 
 The depth map computation is implemented with CUDA and requires an NVIDIA GPU.
 
