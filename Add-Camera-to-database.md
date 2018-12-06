@@ -24,6 +24,8 @@ _Canon;Canon Digital IXUS 100;6.16_
 Note: The sensordatabase.db is a fork of https://github.com/openMVG/CameraSensorSizeDatabase
 How to contribute: https://github.com/openMVG/CameraSensorSizeDatabase/wiki
 
+[Video tutorial](https://www.youtube.com/watch?v=EOc4Utksk2U)
+
 --
 
 Exif problems: (#289/#287/#179/#207/#208)
