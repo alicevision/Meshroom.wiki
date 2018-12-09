@@ -7,7 +7,7 @@
 
 This Wiki will be updated with the finished chapters.
 
-**Note: avoid special characters (non-ASCII characters (Only regular English)) in Meshroom and images file paths (#209)**
+**Note: avoid special characters/non-ASCII characters (-->Only regular English) in Meshroom and images file paths (#209)**
 
 # How to get help
 
