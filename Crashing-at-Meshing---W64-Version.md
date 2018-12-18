@@ -1,1 +1,0 @@
-After many "Unable to find neighbours" messages process crashed.... Any suggestion? I have just installed and using a 16 images to test... Do I need more? Regards, Javier.
