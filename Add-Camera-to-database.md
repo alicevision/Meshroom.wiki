@@ -1,4 +1,4 @@
-The import fails? ([#179](https://github.com/alicevision/meshroom/issues/179)/[#287](https://github.com/alicevision/meshroom/issues/287)) You can add your own Camera and Sensor by adding a new line to the camerasensor.db located in ..\Meshroom-2018.1.0\aliceVision\share\aliceVision\ (you can use notepad++)
+The import fails? ([#179](https://github.com/alicevision/meshroom/issues/179)/[#287](https://github.com/alicevision/meshroom/issues/287)) You can add your own Camera and Sensor by adding a new line to the camerasensor.db located in ..\Meshroom-2018.1.0\aliceVision\share\aliceVision\ (you can use any text editor)
 
 The format is:
 CameraMaker;CameraModel;SensorWidth(mm)
@@ -19,10 +19,6 @@ Insert the following line to the database:
 _Canon;Canon Digital IXUS 100;6.16_
 
 (Camera maker and model have to match your EXIF data)
-
-
-Note: The sensordatabase.db is a fork of https://github.com/openMVG/CameraSensorSizeDatabase
-How to contribute: https://github.com/openMVG/CameraSensorSizeDatabase/wiki
 
 [Video tutorial](https://www.youtube.com/watch?v=EOc4Utksk2U)
 
