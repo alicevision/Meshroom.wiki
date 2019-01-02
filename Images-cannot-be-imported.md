@@ -15,3 +15,7 @@ You can use IrfranView `File->Batch Conversion` or Imagemagick. Make sure you se
 **drag and drop of images does not work** (#149)
 mouse over the with any photos the cursor is disabled and dropping photos into the viewport has no effect.
 Do you run Meshroom as admin? If yes, that's the cause. Windows disables drag and drop on applications being run as admin.
+
+--
+
+Note: avoid special characters/non-ASCII characters in Meshroom and images file paths (#209)
