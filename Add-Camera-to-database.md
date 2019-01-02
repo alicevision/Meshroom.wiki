@@ -22,10 +22,12 @@ _Canon;Canon Digital IXUS 100;6.16_
 
 [Video tutorial](https://www.youtube.com/watch?v=EOc4Utksk2U)
 
---
+***
 
-Exif problems: (#289/#287/#179/#207/#208)
+
+**Exif problems**: (#289/#287/#179/#207/#208)
 -> Meshroom asks to add camera info to database, even if it already exists.
+
 Workaround: Check the EXIF data of your images in IrfanView and make sure it matches the sensor database entry.
 Some cameras use extra EXIF fields which cause an error when importing images to Meshroom.
 To fix this problem, strip all uncommon EXIF data and add Make and Model. Now the Meshroom import should work.
