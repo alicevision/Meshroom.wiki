@@ -34,6 +34,8 @@ You can use Exif tools like [Exif Editor](https://www.colorpilot.com/exif.html) 
 
 
 
+***
+
 **Error messages**:
 
 `[11:22:32.258715][error] Sensor width doesn't exist in the database for image(s) :`
@@ -46,13 +48,14 @@ You can use Exif tools like [Exif Editor](https://www.colorpilot.com/exif.html) 
 
 `[11:22:32.271921][error] Please add camera model(s) and sensor width(s) in the database.`
 
---> Effects: 
+--> **Effects**: 
 
 1) image can not be imported into Meshroom 
 
 2) image can be imported, but has "No camera Intrinsic parameters (Missing Metadata)", therefore can not be used for reconstruction
 
---
+***
+
 
 Sometimes images can be imported and processed even if no Brand or Model is provided, using other metadata:
 
