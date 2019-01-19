@@ -19,7 +19,7 @@ _Operating System and Version, graphic card, camera model, settings, error log (
 
 Common problems are collected in this Wiki.
 
-Close Issue:
+**Close Issue:**
 Once your question has been answered to your satisfaction, 
 please close the issue by selecting the close button in the comment box. 
 
