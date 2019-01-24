@@ -15,6 +15,8 @@ The depth map computation is implemented with CUDA and requires an NVIDIA GPU.
 > Currently, we have neither the interest nor the resources to do another implementation of the CUDA code to another GPU framework.
 > If someone is willing to make this contribution, we will support and help for integration.[*](https://github.com/alicevision/AliceVision/issues/439#issuecomment-403820801)
 
+The next version of Meshroom 2018.2 will support CPU computation as alternative to a NVIDIA GPU
+
 # Can I use Meshroom with AMD/... video cards?
 Yes, but you can only create the point cloud and **can not create a mesh**!
 
