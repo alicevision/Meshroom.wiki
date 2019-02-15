@@ -7,7 +7,7 @@
 
 This Wiki will be updated with the finished chapters.
 
-**Notes: 
+Notes: 
 - avoid special characters/non-ASCII characters in Meshroom and images file paths (#209)
 - make sure your antivirus program does not interfere Meshroom (#178/#342)**
 
