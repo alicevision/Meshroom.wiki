@@ -8,8 +8,8 @@
 This Wiki will be updated with the finished chapters.
 
 General Notes: 
-- avoid special characters/non-ASCII characters in Meshroom and images file paths (#209)
-- make sure your antivirus program does not interfere with Meshroom (#178/#342)
+- avoid special characters/non-ASCII characters in Meshroom and images file paths ([#209](https://github.com/alicevision/meshroom/issues/209))
+- make sure your antivirus program does not interfere with Meshroom (([#178](https://github.com/alicevision/meshroom/issues/178))/([#342](https://github.com/alicevision/meshroom/issues/342)))
 
 # How to get help
 
