@@ -25,7 +25,12 @@ _Canon;Canon Digital IXUS 100;6.16_
 ***
 
 
-**Exif problems**: (#289/#287/#179/#207/#208)
+**Exif problems**: 
+([#289](https://github.com/alicevision/meshroom/issues/289)/
+[#287](https://github.com/alicevision/meshroom/issues/287)/
+[#179](https://github.com/alicevision/meshroom/issues/179)/
+[#207](https://github.com/alicevision/meshroom/issues/207)/
+[#208](https://github.com/alicevision/meshroom/issues/208))
 -> Meshroom asks to add camera info to database, even if it already exists.
 
 Workaround: Check the EXIF data of your images in IrfanView and make sure it matches the sensor database entry.
