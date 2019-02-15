@@ -1,5 +1,5 @@
 The import module from AliceVision has problems parsing corrupted image files.
-Some mobile phone cameras and small cameras like the CGO3+ from Yuneec produce images which are not valid. Most image viewers and editing software can handle minor inconsistencies. 
+Some mobile phone cameras and action cams/small cameras like the CGO3+ from Yuneec produce images which are not valid. Most image viewers and editing software can handle minor inconsistencies. 
 
 Use tools like [Bad Peggy](https://www.coderslagoon.com/) to [check for errors](http://openpreservation.org/blog/2016/11/29/jpegvalidation/) in your image files.
 
