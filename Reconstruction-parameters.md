@@ -18,19 +18,20 @@ It is also more affine invariant than SIFT and can help to recover connections w
 
 ## Dense reconstruction
 
-1. `DepthMap` node
-If the resolution of your images is not too high, you can change the `Downscale' setting to 1, but be careful, the calculation will be ~4x longer.
+1. `DepthMap`  
+You can adjust the `Downscale` parameter to drive precision/computation time. If the resolution of your images is not too high, you can set it to 1 to increase precision, but be careful, the calculation will be ~4x longer. On the contrary, setting it to a higher value will the decrease precision but boost computation.  
+Reduce the number of neighbour cameras (`SGM: Nb Neighbour Cameras`, `Refine: Nb Neighbour Cameras`) will directly reduce the computation time linearly, so if you change from 10 to 5 you will get a 2x speedup. A minimum value of 3 is necessary, 4 already gives decent results in many cases if the density of your acquisition process regular enough. The default value is necessary in large scale environment where it is difficult to have 4 images that cover the same area.
 
-2. `DepthMapFilter` node
+2. `DepthMapFilter`  
 If you input images are not dense enough or too blurry and you have too many holes in your output. It may be useful to relax the `Min Consistent Cameras` and `Min Consistent Cameras Bad Similarity` to 2 and 3 respectively.
 
-3. `Meshing` node
+3. `Meshing`  
 If you have less than 16G of RAM, you will need to reduce the `Max Points` to fit your RAM limits.
 You may also augment it, to recover a more dense/precise mesh.
 
-4. `MeshFiltering` node
+4. `MeshFiltering`  
 `Filter Large Triangles Factor` can be adjusted to avoid holes or on the other side to limit the number of large triangles.
 `Keep Only The Largest Mesh`: Disable this option if you want to retrieve unconnected fragments that may be useful.
 
-5. `Texturing` node
+5. `Texturing`  
 You can change the `Texture Downscale` to 1 to improve the texture resolution.
