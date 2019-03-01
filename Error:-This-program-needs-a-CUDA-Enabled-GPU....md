@@ -1,23 +1,20 @@
-# This error message on a computer with NVIDIA GPU
+# This error message on a computer _with_ NVIDIA GPU
 
 [error] This program needs a CUDA-Enabled GPU (with at least compute capability 2.0),
-but Meshroom _is_ running on a computer with a NVIDIA GPU. 
+but Meshroom _is_ running on a computer with an NVIDIA GPU. 
 
 Solution: update/reinstall your drivers
-Details: #197  #182
+Details: [#182](https://github.com/alicevision/meshroom/issues/182) [#197](https://github.com/alicevision/meshroom/issues/197) [#203](https://github.com/alicevision/meshroom/issues/203)
 
-# This Error message on a computer without NVIDIA GPU
+# This Error message on a computer _without_ NVIDIA GPU
 
 The depth map computation is implemented with CUDA and requires an NVIDIA GPU.
 
-#218 #260
+[#218](https://github.com/alicevision/meshroom/issues/218) [#260](https://github.com/alicevision/meshroom/issues/260)
+
 [Request] Remove CUDA dependency [alicevision/#439](https://github.com/alicevision/AliceVision/issues/439)
 > Currently, we have neither the interest nor the resources to do another implementation of the CUDA code to another GPU framework.
 > If someone is willing to make this contribution, we will support and help for integration.[*](https://github.com/alicevision/AliceVision/issues/439#issuecomment-403820801)
 
-Update: You will be able to use Meshroom without a Nvidia GPU with the upcomming Release 2019.1.0. From the release note: "Draft Meshing (no CUDA required): the result of the sparse reconstruction can now be directly meshed to get a 3D model preview without computing the depth maps."
-
-# Can I use Meshroom with AMD/... video cards?
-Yes, but you can only create the point cloud and **can not create a mesh**!
-
-In the future, you´ll be able to distribute this process to an external computer/renderer supporting CUDA (not supported in Meshroom 2018.1, this feature will be included in the **next release**)
+# Can I use Meshroom without an NVIDIA GPU?
+Yes, but you must use [Draft Meshing](https://github.com/alicevision/meshroom/wiki/Draft-Meshing) to complete the reconstruction.
