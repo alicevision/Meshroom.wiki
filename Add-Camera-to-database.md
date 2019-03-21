@@ -26,6 +26,8 @@ _Canon;Canon Digital IXUS 100;6.16_
 ***
 [Calculate camera sensor width with known Pixel size in µm](https://www.vision-doctor.com/en/camera-calculations/sensor-diagonal-sensor-ratio.html)
 
+[Sensor Width Formula](http://vfxcamdb.com/film-back-calculator/)
+
 
 ***
 
