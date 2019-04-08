@@ -13,6 +13,9 @@ General Notes:
 - avoid special characters/non-ASCII characters in Meshroom and images file paths ([#209](https://github.com/alicevision/meshroom/issues/209))
 - make sure your antivirus program does not interfere with Meshroom (([#178](https://github.com/alicevision/meshroom/issues/178))/([#342](https://github.com/alicevision/meshroom/issues/342)))
 
+## When can we expect a new release?
+"Next release should be around the middle of May 2019."
+
 # How to get help
 
 For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision)
