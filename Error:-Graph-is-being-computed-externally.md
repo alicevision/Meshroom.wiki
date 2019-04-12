@@ -8,7 +8,8 @@ So the buttons are greyed out because Meshroom is waiting for an external source
 Obviously, this won´t go anywhere.
 This behaviour can also occur, when you modify nodes in the advanced mode while the graph is being computed.
 
-To fix this problem, first try to 'Clear Submitted Status' by clicking on the bad node.
-If this does not work, go to the cache folder of your project and delete the contents of the node folders starting with the node where Meshroom stopped working (marked in dark green). You can keep successful computed results (light green).
+To fix this problem, first try to 'Clear Submitted Status' by clicking on the bad node (right click->delete data).
+If this does not work, also clear the submitted statuses of the following nodes (right click->delete data >>>)
+Alternatively, go to the cache folder of your project and delete the contents of the node folders starting with the node where Meshroom stopped working (marked in dark green). You can keep successful computed results (light green).
 Now you can continue computing the graph on your computer.
 
