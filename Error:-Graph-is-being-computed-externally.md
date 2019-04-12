@@ -9,8 +9,14 @@ Obviously, this won´t go anywhere.
 This behaviour can also occur, when you modify nodes in the advanced mode while the graph is being computed.
 
 To fix this problem, first try to 'Clear Submitted Status' by clicking on the bad node (right click->delete data).
+
 ![del data1](https://user-images.githubusercontent.com/8138537/56063594-feda8e80-5d6f-11e9-913a-d92b56427d00.JPG)
-If this does not work, also clear the submitted statuses of the following nodes (right click->delete data >>>)![del data 2](https://user-images.githubusercontent.com/8138537/56063565-ee2a1880-5d6f-11e9-9356-2907dc849ec7.JPG)
+
+If this does not work, also clear the submitted statuses of the following nodes (right click->delete data >>>)
+
+![del data 2](https://user-images.githubusercontent.com/8138537/56063565-ee2a1880-5d6f-11e9-9356-2907dc849ec7.JPG)
+
+
 Alternatively, go to the cache folder of your project and delete the contents of the node folders starting with the node where Meshroom stopped working (marked in dark green). You can keep successful computed results (light green).
 Now you can continue computing the graph on your computer.
 
