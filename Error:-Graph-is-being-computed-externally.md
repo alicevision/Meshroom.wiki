@@ -16,6 +16,9 @@ If this does not work, also clear the submitted statuses of the following nodes 
 
 ![del data 2](https://user-images.githubusercontent.com/8138537/56063565-ee2a1880-5d6f-11e9-9356-2907dc849ec7.JPG)
 
+You have a menu on the top-right of the graph widget with "Clear Pending Status" to do it _on all nodes_ at once.
+
+![clear](https://user-images.githubusercontent.com/8138537/56079424-8c5fc200-5df4-11e9-88f1-49ca3b0e986f.JPG)
 
 Alternatively, go to the cache folder of your project and delete the contents of the node folders starting with the node where Meshroom stopped working (marked in dark green). You can keep successful computed results (light green).
 Now you can continue computing the graph on your computer.
