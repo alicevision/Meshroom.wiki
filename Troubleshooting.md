@@ -11,3 +11,5 @@ Try the following:
 - update/install latest NVIDIA drivers
 
 - Try the Meshroom 2018.1 release, when using windows 7 try the corresponding release
+
+- Test Meshroom with the [Monstree](https://github.com/alicevision/dataset_monstree) dataset
