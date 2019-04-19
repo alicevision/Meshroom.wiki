@@ -1,0 +1,13 @@
+Try the following:
+
+- avoid special characters/non-ASCII characters in Meshroom and images file paths
+
+- make sure your antivirus program does not interfere with Meshroom
+
+- run Meshroom as Admin
+
+- Check your Python installation /reinstall as admin and check the PATH if there are any conflicts
+
+- update/install latest NVIDIA drivers
+
+- Try the Meshroom 2018.1 release, when using windows 7 try the corresponding release
