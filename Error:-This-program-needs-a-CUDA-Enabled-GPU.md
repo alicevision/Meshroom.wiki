@@ -18,3 +18,6 @@ The depth map computation is implemented with CUDA and requires an NVIDIA GPU.
 
 # Can I use Meshroom without an NVIDIA GPU?
 Yes, but you must use [Draft Meshing](https://github.com/alicevision/meshroom/wiki/Draft-Meshing) to complete the reconstruction.
+
+# Does my GPU support CUDA?
+Check https://developer.nvidia.com/cuda-gpus
