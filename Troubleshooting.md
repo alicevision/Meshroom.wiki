@@ -1,5 +1,7 @@
 Try the following:
 
+- make sure the downloaded Meshroom files are not corrupted (incomplete/interrupted download)
+
 - avoid special characters/non-ASCII characters in Meshroom and images file paths
 
 - make sure your antivirus program does not interfere with Meshroom
