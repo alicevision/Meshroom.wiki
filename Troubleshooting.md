@@ -15,6 +15,6 @@ Try the following:
 - set your NVIDIA GPU as primary GPU for Meshroom. (NVIDIA Control Panel->Manage 3D Settings)
 
 - Try the Meshroom 2018.1 release; when using windows 7 try the corresponding release
-(Meshroom 2019.1 has some problems with texturing and some photo datasets which worked in 2018.1. These problems have been addressed for the next release)
+(Meshroom 2019.1 has some problems with Texturing #449, DepthMap and some photo datasets which worked in 2018.1 #409. These problems have been addressed for the next release)
 
 - Test Meshroom with the [Monstree](https://github.com/alicevision/dataset_monstree) dataset
