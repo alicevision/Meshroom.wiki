@@ -18,3 +18,5 @@ Try the following:
 (Meshroom 2019.1 has some problems with Texturing [#449](https://github.com/alicevision/meshroom/issues/449), DepthMap and some photo datasets which worked in 2018.1 [#409](https://github.com/alicevision/meshroom/issues/409). These problems will be addressed in the next release)
 
 - Test Meshroom with the [Monstree](https://github.com/alicevision/dataset_monstree) dataset
+
+- Sometimes the pipeline is corrupted. Clear the cache for the node (and following nodes) with the error. Sometimes restarting the application / the computer might help. #201
