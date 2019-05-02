@@ -2,9 +2,9 @@ Try the following:
 
 - make sure the downloaded Meshroom files are not corrupted (incomplete/interrupted download)
 
-- avoid special characters/non-ASCII characters in Meshroom and images file paths
+- avoid special characters/non-ASCII characters in Meshroom and images file paths ([#209](https://github.com/alicevision/meshroom/issues/209))
 
-- make sure your antivirus program does not interfere with Meshroom
+- make sure your antivirus program does not interfere with Meshroom (([#178](https://github.com/alicevision/meshroom/issues/178))/([#342](https://github.com/alicevision/meshroom/issues/342)))
 
 - run Meshroom as Admin
 
