@@ -7,9 +7,7 @@
 
 Here is a good [Tutorial for Beginners](https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/)
 
-General Notes: 
-- avoid special characters/non-ASCII characters in Meshroom and images file paths ([#209](https://github.com/alicevision/meshroom/issues/209))
-- make sure your antivirus program does not interfere with Meshroom (([#178](https://github.com/alicevision/meshroom/issues/178))/([#342](https://github.com/alicevision/meshroom/issues/342)))
+[Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting)
 
 ## When can we expect a new release?
 "Next release should be around the middle of May 2019." [fabiencastan](https://github.com/alicevision/meshroom/issues/409#issuecomment-480846031) 
