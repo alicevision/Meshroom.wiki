@@ -1,4 +1,4 @@
-Try the following:
+Things you can check/try:
 
 - make sure the downloaded Meshroom files are not corrupted (incomplete/interrupted download)
 
