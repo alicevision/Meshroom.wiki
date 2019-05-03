@@ -20,3 +20,5 @@ Things you can check/try:
 - Test Meshroom with the [Monstree](https://github.com/alicevision/dataset_monstree) dataset
 
 - Sometimes the pipeline is corrupted. Clear the cache for the node (and following nodes) with the error. Sometimes restarting the application / the computer might help. #201
+
+- check your images for problems 
