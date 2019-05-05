@@ -21,4 +21,4 @@ Things you can check/try:
 
 - Sometimes the pipeline is corrupted. Clear the cache for the node (and following nodes) with the error. Sometimes restarting the application / the computer might help. #201
 
-- check your images for problems 
+- [check your images](https://github.com/alicevision/meshroom/wiki/Images-cannot-be-imported) for problems 
