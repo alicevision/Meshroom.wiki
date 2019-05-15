@@ -13,7 +13,7 @@ This option enables a second stage in the matching procedure. After matching des
 The guided-matching use this geometric information to perform the descriptors matching a second time but with a new constraint to limit the search. This geometry-aware approach prevents early rejection and improves the number of matches in particular with repetitive structures.
 If you really struggle to find matches it could be beneficial to use `BRUTE_FORE_L2` matching, but this is not good in most cases as it is very inefficient.
 
-3. Enable `AKAZE` as `DescriberType` on `FeatureExtraction`, `FeatureMatching` and `StructureFromMotion` nodes
+3. Enable `AKAZE` as `DescriberTypes` on `FeatureExtraction`, `FeatureMatching` and `StructureFromMotion` nodes
 It may improve especially on some surfaces (like skin for instance).
 It is also more affine invariant than SIFT and can help to recover connections when you have not enough images in the input.
 
