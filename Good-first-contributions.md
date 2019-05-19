@@ -45,5 +45,5 @@ build-in client for Meshroom similar to Photoscan
 # GCP support 👑
 [#230](https://github.com/alicevision/meshroom/issues/230)
 
-# CPU / non-cuda implementation of the meshing node 👑👑👑
+# CPU / non-cuda implementation of the DepthMap node 👑👑👑
 [#439](https://github.com/alicevision/AliceVision/issues/439)
