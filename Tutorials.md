@@ -14,6 +14,6 @@ Overall presentation of the protogrammetry practice with Meshroom.
 
 Overall presentation of the protogrammetry practice with Meshroom and detailed presentation how to do the retolopogy in Blender.
 
-* [Meshroom Tutorial Guide](https://www.youtube.com/watch?v=eiEaHLNJJ94) by [Moviola](https://moviola.com)
+* [Meshroom Survival Guide](https://www.youtube.com/watch?v=eiEaHLNJJ94) by [Moviola](https://moviola.com)
 
-Presentation of the Meshroom software with a strong focus on using it for Match Moving.
+Presentation of the Meshroom software with a focus on using it for Match Moving.
