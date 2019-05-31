@@ -17,6 +17,9 @@ If you really struggle to find matches it could be beneficial to use `BRUTE_FORE
 It may improve especially on some surfaces (like skin for instance).
 It is also more affine invariant than SIFT and can help to recover connections when you have not enough images in the input.
 
+4. To improve the robustness of the initial image pair selection/initial reconstruction, you can use a SfM with `minInputTrackLength` set to 3 or 4 to keep only the most robust matches (and improve the ratio inliers/outliers). Then, you can chain another SfM with the standard parameters, so the second one will try again to localize the cameras not found by the first one but with different parameters.
+This is useful if you have only a few cameras reconstructed within a large dataset.
+
 ## Dense reconstruction
 
 1. `DepthMap`  
