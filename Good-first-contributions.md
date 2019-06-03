@@ -27,6 +27,10 @@ Details: [#426](https://github.com/alicevision/meshroom/issues/426)
 # Project Manager/Templates
 [#360](https://github.com/alicevision/meshroom/issues/360)
 
+# Manual image matching (method & GUI)
+[#494](https://github.com/alicevision/meshroom/issues/494)
+[#450](https://github.com/alicevision/meshroom/issues/450)
+
 # Texturing 
 show images as 2D plane in 3d Viewer
 project images from camera position on the object
