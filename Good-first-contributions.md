@@ -51,3 +51,18 @@ build-in client for Meshroom similar to Photoscan
 
 # CPU / non-cuda implementation of the DepthMap node 👑👑👑
 [#439](https://github.com/alicevision/AliceVision/issues/439)
+
+# DeepLearning integration for 3D Reconstruction 👑👑👑👑
+https://groups.google.com/forum/#!topic/alicevision/HQhqtJjGaQ0
+
+GeoDesc replace SIFT
+
+LiXudong found a new algorithm that seems to replace SIFT. This algorithm is called GeoDesc and I don't know if you know this algorithm. Its GITHUB address is: https://github.com/lzx551402/geodesc
+
+# Graph Structure from Motion (GSfM)
+https://groups.google.com/forum/#!topic/alicevision/_5Eo6hqLBS8
+There (on Github) is a more efficient than state-of-the-art open-source SfM system that surpasses the accuracy of OpenMVG (...) at the same time.
+The reconstruction system, named i23dMVS, ranks in the top 10 in tanks and temples dataset.
+Here the link to the project: https://github.com/AIBluefisher/GraphSfM
+Since GraphSfM is partially based on (an early) version of OpenMVG and licensed under BSD 3-Clause,
+It should be possible to include this approach in Meshroom to accelerate large scale reconstructions.
