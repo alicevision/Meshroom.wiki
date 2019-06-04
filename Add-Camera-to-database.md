@@ -30,6 +30,11 @@ _Canon;Canon Digital IXUS 100;6.16_
 
 
 ***
+Contribute to sensor database
+You can create a Pull request for your AliceVision/src/aliceVision/sensorDB/cameraSensors.db
+When adding may devices, use the AliceVision/src/aliceVision/sensorDB/sensorDatabaseSort.py script to sort the list.
+
+***
 
 
 **Exif problems**: 
