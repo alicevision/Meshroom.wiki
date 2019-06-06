@@ -36,6 +36,27 @@ When adding may devices, use the AliceVision/src/aliceVision/sensorDB/sensorData
 
 ***
 
+Meshroom can handle brand and model variations:
+Detected from metadata:
+- image camera brand: Nikon
+- image camera model: D500
+
+found in database:
+    - database camera brand: Nikon
+    - database camera model: Nikon D500
+    - database camera sensor size: 23.5 mm
+
+followed by "[warning] Please check and correct camera model(s) name in the database."
+The goal of the warning is to allow users to check the mapping. In you case the mapping between "Nikon/D500" and "Nikon/Nikon D500" is obviously fine.
+
+This will not impact the result as far as the mapping is correct.
+
+As there is no good way to deal with this mapping, we prefer to keep a warning to ensure that we don't get a border case mapping together 2 completely different cameras.
+
+[#625](https://github.com/alicevision/AliceVision/issues/625#)
+
+***
+
 
 **Exif problems**: 
 ([#289](https://github.com/alicevision/meshroom/issues/289)/
