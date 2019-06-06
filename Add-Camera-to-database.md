@@ -44,6 +44,7 @@ Detected from metadata:
     - image camera model: D500
 
 found in database:
+
     - database camera brand: Nikon
     - database camera model: Nikon D500
     - database camera sensor size: 23.5 mm
