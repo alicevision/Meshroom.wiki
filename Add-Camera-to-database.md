@@ -49,8 +49,13 @@ found in database:
     - database camera model: Nikon D500
     - database camera sensor size: 23.5 mm
 
-followed by "[warning] Please check and correct camera model(s) name in the database."
-The goal of the warning is to allow users to check the mapping. In you case the mapping between "Nikon/D500" and "Nikon/Nikon D500" is obviously fine.
+followed by 
+
+    - "[warning] Please check and correct camera model(s) name in the database."
+
+The goal of the warning is to allow users to check the mapping. 
+
+In this case the mapping between "Nikon/D500" and "Nikon/Nikon D500" is obviously fine.
 
 This will not impact the result as far as the mapping is correct.
 
