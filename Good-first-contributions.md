@@ -54,6 +54,7 @@ build-in client for Meshroom similar to Photoscan
 
 # DeepLearning integration for 3D Reconstruction 👑👑👑👑
 https://groups.google.com/forum/#!topic/alicevision/HQhqtJjGaQ0
+https://groups.google.com/forum/#!searchin/alicevision/project|sort:date/alicevision/CS0Os345kio/APLjJWkDEAAJ
 
 GeoDesc replace SIFT
 
