@@ -37,9 +37,11 @@ When adding may devices, use the AliceVision/src/aliceVision/sensorDB/sensorData
 ***
 
 Meshroom can handle brand and model variations:
+
 Detected from metadata:
-- image camera brand: Nikon
-- image camera model: D500
+
+    - image camera brand: Nikon
+    - image camera model: D500
 
 found in database:
     - database camera brand: Nikon
