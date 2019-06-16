@@ -30,6 +30,7 @@ Details: [#426](https://github.com/alicevision/meshroom/issues/426)
 # Manual image matching (method & GUI)
 [#494](https://github.com/alicevision/meshroom/issues/494)
 [#450](https://github.com/alicevision/meshroom/issues/450)
+View and correct and create tie points
 
 # Texturing 
 show images as 2D plane in 3d Viewer
