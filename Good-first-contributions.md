@@ -21,6 +21,15 @@ Details: [#426](https://github.com/alicevision/meshroom/issues/426)
 
 # Sketchfab uploader
 
+# Group photos that have feature correlation, but are not reconstructed
+[#514](https://github.com/alicevision/meshroom/issues/514)
+
+# Removing a photo from a group leads to redoing feature extraction
+[#510](https://github.com/alicevision/meshroom/issues/510)
+
+# Contribution of single camera on SfM (and visa versa)
+[#512](https://github.com/alicevision/meshroom/issues/512)
+
 # Manage Node Graph variations 
 [#361](https://github.com/alicevision/meshroom/issues/361)
 
@@ -36,6 +45,9 @@ View and correct and create tie points
 show images as 2D plane in 3d Viewer
 project images from camera position on the object
 [#358](https://github.com/alicevision/meshroom/issues/358)
+
+#Camera projection on surface
+[#513](https://github.com/alicevision/meshroom/issues/513)
 
 # Images / Images Viewer / 3D Viewer
 [#272](https://github.com/alicevision/meshroom/issues/272)
