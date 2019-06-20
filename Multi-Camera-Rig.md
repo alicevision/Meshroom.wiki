@@ -1,5 +1,6 @@
-If you have shot your dataset with a rig of cameras (cameras rigidly fixed together with shutter synchronization), you can declare this constraint to the reconstruction algorithm.
-Currently, there is no solution to declare this constraint directly within the UI, but you can use the following file naming convention:
+If you shoot a static dataset with a moving rig of cameras (cameras rigidly fixed together with shutter synchronization), you can declare this constraint to the reconstruction algorithm.
+
+Currently, there is no solution to declare this constraint directly within the Meshroom UI, but you can use the following file naming convention:
 ```
 + rig/  # "rig" folder
 |-+ 0/  # sub-folder with the index of the camera (starting at 0)
