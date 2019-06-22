@@ -67,6 +67,7 @@ As there is no good way to deal with this mapping, we prefer to keep a warning t
 
 If your camera is in the database, check if the sensor width your camera in the cameraSensors.db file is incorrect. In some cases the value might be wrong. By default only the main/front camera of mobile phones is added to the database. In case you captured images with your selfie camera, you need to modify the database accordingly.
 
+***
 
 **Exif problems**: 
 ([#289](https://github.com/alicevision/meshroom/issues/289)/
