@@ -62,6 +62,15 @@ build-in client for Meshroom similar to Photoscan
 # GCP support 👑
 [#230](https://github.com/alicevision/meshroom/issues/230)
 
+# Coordinate System 👑
+https://groups.google.com/forum/#!topic/alicevision/Pd7kwKxfbes
+
+# Image Masking 👑👑
+[#188](https://github.com/alicevision/meshroom/issues/188)
+
+Deeplab based masking 
+https://groups.google.com/forum/#!topic/alicevision/GvX1rDMI3oQ
+
 # CPU / non-cuda implementation of the DepthMap node 👑👑👑
 [#439](https://github.com/alicevision/AliceVision/issues/439)
 
