@@ -55,6 +55,9 @@ project images from camera position on the object
 # Graph Editor
 [#269](https://github.com/alicevision/meshroom/issues/269)
 
+# Camera tracking using SteamVR
+[#529](https://github.com/alicevision/meshroom/issues/529)
+
 # Network processing client 👑
 build-in client for Meshroom similar to Photoscan
 [#357](https://github.com/alicevision/meshroom/issues/357)
