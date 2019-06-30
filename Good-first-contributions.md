@@ -95,6 +95,8 @@ Software list: https://github.com/natowi/masking_tools/blob/master/README.md
 https://groups.google.com/forum/#!topic/alicevision/HQhqtJjGaQ0
 https://groups.google.com/forum/#!searchin/alicevision/project|sort:date/alicevision/CS0Os345kio/APLjJWkDEAAJ
 
+Use neural networks for create depth map https://github.com/alicevision/meshroom/issues/528#
+
 GeoDesc replace SIFT
 
 LiXudong found a new algorithm that seems to replace SIFT. This algorithm is called GeoDesc and I don't know if you know this algorithm. Its GITHUB address is: https://github.com/lzx551402/geodesc
