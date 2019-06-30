@@ -74,6 +74,8 @@ build-in client for Meshroom similar to Photoscan
 # GPS support
 Use GPS for camera positions and model scaling
 
+https://github.com/openMVG/openMVG/issues/547
+
 # Coordinate System 👑
 https://groups.google.com/forum/#!topic/alicevision/Pd7kwKxfbes
 
