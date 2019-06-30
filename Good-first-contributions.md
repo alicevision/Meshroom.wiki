@@ -65,6 +65,9 @@ build-in client for Meshroom similar to Photoscan
 # GCP support 👑
 [#230](https://github.com/alicevision/meshroom/issues/230)
 
+# GPS support
+Use GPS for camera positions and model scaling
+
 # Coordinate System 👑
 https://groups.google.com/forum/#!topic/alicevision/Pd7kwKxfbes
 
