@@ -65,6 +65,11 @@ build-in client for Meshroom similar to Photoscan
 # Coordinate System 👑
 https://groups.google.com/forum/#!topic/alicevision/Pd7kwKxfbes
 
+# Real-time reconstruction using SLAM 👑
+
+There are several software libraries for monocular SLAM that can reconstruct 3D models in real-time while tracking the camera's position. https://github.com/raulmur/ORB_SLAM2
+https://github.com/alicevision/meshroom/issues/232
+
 # Image Masking 👑👑
 [#188](https://github.com/alicevision/meshroom/issues/188)
 
