@@ -60,6 +60,17 @@ project images from camera position on the object
 # Camera tracking using SteamVR
 [#529](https://github.com/alicevision/meshroom/issues/529)
 
+OpenVR-Tracking-Example: 
+A small c++ example on how to access OpenVR tracking data and controller states using IVRInput system
+https://github.com/Omnifinity/OpenVR-Tracking-Example
+
+vive-diy-position-sensor: Code & schematics for position tracking sensor using HTC Vive's Lighthouse system and a Teensy board. https://github.com/ashtuchkin/vive-diy-position-sensor
+
+HTC Vive Tracker Node for ROS 
+https://github.com/moon-wreckers/vive_tracker
+
+
+
 # Orthoimage support
 [#246](https://github.com/alicevision/meshroom/issues/246)
 https://github.com/natowi/orthoimage_software_collection/blob/master/README.md
