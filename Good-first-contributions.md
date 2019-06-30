@@ -58,6 +58,10 @@ project images from camera position on the object
 # Camera tracking using SteamVR
 [#529](https://github.com/alicevision/meshroom/issues/529)
 
+# Orthoimage support
+[#246](https://github.com/alicevision/meshroom/issues/246)
+https://github.com/natowi/orthoimage_software_collection/blob/master/README.md
+
 # Network processing client 👑
 build-in client for Meshroom similar to Photoscan
 [#357](https://github.com/alicevision/meshroom/issues/357)
