@@ -48,6 +48,10 @@ show images as 2D plane in 3d Viewer
 project images from camera position on the object
 [#358](https://github.com/alicevision/meshroom/issues/358)
 
+# PointcloudRegistration
+Combine point clouds using PCL
+https://github.com/alicevision/AliceVision/pull/425
+
 #Camera projection on surface
 [#513](https://github.com/alicevision/meshroom/issues/513)
 
