@@ -5,6 +5,8 @@ Here is a list of various projects you are welcome to contribute:
 
 👑 challenging
 
+https://github.com/alicevision/meshroom/labels/type%3Aenhancement
+
 # Add file picker to add images :octocat:
 [#461](https://github.com/alicevision/meshroom/issues/461)
 
