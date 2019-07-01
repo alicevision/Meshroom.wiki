@@ -79,6 +79,14 @@ https://github.com/moon-wreckers/vive_tracker
 [#246](https://github.com/alicevision/meshroom/issues/246)
 https://github.com/natowi/orthoimage_software_collection/blob/master/README.md
 
+# Real-time Visual Odometry
+Get camera position and path from video footage.
+As alternative to cctags without markers
+Example:
+https://www.youtube.com/watch?v=F3OFzsaPtvI
+https://www.youtube.com/watch?v=2YnIMfw6bJY
+https://github.com/uzh-rpg/rpg_svo
+
 # Network processing client 👑
 build-in client for Meshroom similar to Photoscan
 [#357](https://github.com/alicevision/meshroom/issues/357)
