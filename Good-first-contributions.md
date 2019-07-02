@@ -102,6 +102,7 @@ build-in client for Meshroom similar to Photoscan
 
 # GPS support
 Use GPS for camera positions and model scaling
+Support GPS EXIF tags including pitch/roll/yaw
 
 https://github.com/openMVG/openMVG/issues/547
 
