@@ -16,6 +16,8 @@ Here is a good [Tutorial for Beginners](https://sketchfab.com/blogs/community/tu
 
 For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision)
 
+You can also find Meshroom related discussions on [Reddit](https://www.reddit.com/r/photogrammetry/search/?q=meshroom&restrict_sr=1)
+
 # Bugs/Errors/Problems: 
 Before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems. Please provide all relevant information with your issue:
 _Operating System and Version, graphic card, camera model, settings, error log (attach as txt),..._
