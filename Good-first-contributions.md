@@ -62,10 +62,12 @@ https://github.com/alicevision/AliceVision/pull/425
 # Graph Editor
 [#269](https://github.com/alicevision/meshroom/issues/269)
 
-# IMUI Integration for camera rotation estimation from mobile devices
+# IMU/Gyroscope Integration for camera rotation estimation from mobile devices
 
 https://github.com/rogermm14/rec3D
 http://openaccess.thecvf.com/content_cvpr_2016_workshops/w14/papers/Muratov_3DCapture_3D_Reconstruction_CVPR_2016_paper.pdf
+
+Gyroscope sensor data logger for mobile devices (txt/csv) Example apps: https://github.com/sztyler/sensordatacollector https://github.com/tyrex-team/senslogs https://github.com/e-lab/VideoSensors
 
 # Camera tracking using SteamVR
 [#529](https://github.com/alicevision/meshroom/issues/529)
