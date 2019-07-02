@@ -30,6 +30,7 @@ Details: [#426](https://github.com/alicevision/meshroom/issues/426)
 [#510](https://github.com/alicevision/meshroom/issues/510)
 
 # Contribution of single camera on SfM (and visa versa)
+what cameras have contributed to a single point 
 [#512](https://github.com/alicevision/meshroom/issues/512)
 
 # Manage Node Graph variations 
