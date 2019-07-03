@@ -24,6 +24,7 @@ Details: [#426](https://github.com/alicevision/meshroom/issues/426)
 # Sketchfab uploader
 
 # Group photos that have feature correlation, but are not reconstructed
++ view of an image with matched features visible/highlighted
 [#514](https://github.com/alicevision/meshroom/issues/514)
 
 # Removing a photo from a group leads to redoing feature extraction
@@ -57,8 +58,6 @@ https://github.com/alicevision/AliceVision/pull/425
 provide a node to compute dense point cloud from sparse point cloud
 or implement another solution for dense reconstruction
 - also provided with some SLAM tools
-https://github.com/lhanaf/FlashFusion
-http://www.roboticsproceedings.org/rss14/p06.pdf
 
 # White balance of images
 provide a tool to correct the white balance of the images for a better final texture
