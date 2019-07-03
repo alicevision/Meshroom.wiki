@@ -53,6 +53,10 @@ project images from camera position on the object
 Combine point clouds using PCL
 https://github.com/alicevision/AliceVision/pull/425
 
+# White balance of images
+provide a tool to correct the white balance of the images for a better final texture
+similar to https://lesterbanks.com/2018/12/easycorrect-nuke-gizmo-adjust-images/
+
 #Camera projection on surface
 [#513](https://github.com/alicevision/meshroom/issues/513)
 
