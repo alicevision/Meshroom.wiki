@@ -59,6 +59,10 @@ provide a node to compute dense point cloud from sparse point cloud
 or implement another solution for dense reconstruction
 - also provided with some SLAM tools
 
+# Dense reconstruction from unstructured image collections (Schönberger et al.) **CPU**
+Implementation as part of COLMAP https://github.com/mitjap/pwmvs
+https://demuc.de/papers/schoenberger2016mvs.pdf
+
 # White balance of images
 provide a tool to correct the white balance of the images for a better final texture
 similar to https://lesterbanks.com/2018/12/easycorrect-nuke-gizmo-adjust-images/
