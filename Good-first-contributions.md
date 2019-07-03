@@ -120,6 +120,8 @@ https://groups.google.com/forum/#!topic/alicevision/Pd7kwKxfbes
 There are several software libraries for monocular SLAM that can reconstruct 3D models in real-time while tracking the camera's position. https://github.com/raulmur/ORB_SLAM2
 https://github.com/alicevision/meshroom/issues/232
 
+https://github.com/ethz-asl/maplab
+
 # Image Masking 👑👑
 [#188](https://github.com/alicevision/meshroom/issues/188)
 
