@@ -21,3 +21,6 @@ Yes, but you must use [Draft Meshing](https://github.com/alicevision/meshroom/wi
 
 # Does my GPU support CUDA?
 Check https://developer.nvidia.com/cuda-gpus
+
+# Why CUDA?
+[Background](https://www.quora.com/Why-cant-a-deep-learning-framework-like-TensorFlow-support-all-GPUs-like-a-game-does-Many-games-in-the-market-support-almost-all-GPUs-from-AMD-and-Nvidia-Even-older-GPUs-are-supported-Why-cant-these-frameworks) on why CUDA is more popular than OpenCL/Vulkan
