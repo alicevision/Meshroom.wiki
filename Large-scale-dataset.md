@@ -11,7 +11,7 @@ Nodes that can be computed in parallel on multi-machines are:
 
     FeatureExtraction (CPU)
     FeatureMatching (CPU)
-    DepthMap (GPU)
+    DepthMap (CUDA GPU)
     DepthMapFilter (CPU)
     PrepareDenseScene
 <!--- https://groups.google.com/forum/#!topic/alicevision/Clwpc8UMAIU --->
