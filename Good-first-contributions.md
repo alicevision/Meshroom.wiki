@@ -58,6 +58,7 @@ https://github.com/alicevision/AliceVision/pull/425
 provide a node to compute dense point cloud from sparse point cloud
 or implement another solution for dense reconstruction
 - also provided with some SLAM tools
+https://github.com/alicevision/meshroom/issues/266
 
 # Dense reconstruction from unstructured image collections (Schönberger et al.) **CPU**
 Implementation as part of COLMAP https://github.com/mitjap/pwmvs
