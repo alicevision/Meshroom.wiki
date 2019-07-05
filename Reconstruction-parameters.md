@@ -33,6 +33,8 @@ If you input images are not dense enough or too blurry and you have too many hol
 If you have less than 16G of RAM, you will need to reduce the `Max Points` to fit your RAM limits.
 You may also augment it, to recover a more dense/precise mesh.
 
+([#195](https://github.com/alicevision/meshroom/issues/195))
+
 4. `MeshFiltering`  
 `Filter Large Triangles Factor` can be adjusted to avoid holes or on the other side to limit the number of large triangles.
 `Keep Only The Largest Mesh`: Disable this option if you want to retrieve unconnected fragments that may be useful.
