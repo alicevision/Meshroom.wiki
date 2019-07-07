@@ -80,6 +80,12 @@ similar to https://lesterbanks.com/2018/12/easycorrect-nuke-gizmo-adjust-images/
 # Graph Editor
 [#269](https://github.com/alicevision/meshroom/issues/269)
 
+# Rotate / Scale model in Meshroom
+
+https://github.com/alicevision/meshroom/issues/256
+
+https://github.com/alicevision/meshroom/issues/545
+
 # IMU/Gyroscope Integration for camera rotation estimation from mobile devices
 
 https://github.com/rogermm14/rec3D
