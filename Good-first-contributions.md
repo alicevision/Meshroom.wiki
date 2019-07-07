@@ -54,6 +54,9 @@ project images from camera position on the object
 Combine point clouds using PCL
 https://github.com/alicevision/AliceVision/pull/425
 
+# Dense reconstruction/ dense point cloud Open Source
+[List of open source software](https://github.com/natowi/OSPSL/blob/master/list.csv)
+
 # Dense reconstruction (CPU/(GPU))
 provide a node to compute dense point cloud from sparse point cloud
 or implement another solution for dense reconstruction
