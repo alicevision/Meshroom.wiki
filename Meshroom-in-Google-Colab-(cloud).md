@@ -62,3 +62,8 @@ Link to Gist: https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcf
 ![colabfiles3](https://user-images.githubusercontent.com/8138537/60806416-3300f800-a183-11e9-9b03-c2000cd5ba79.JPG)
 
 
+**Download files:**
+
+https://stackoverflow.com/questions/48774285/how-to-download-file-created-in-colaboratory-workspace
+
+https://towardsdatascience.com/downloading-datasets-into-google-drive-via-google-colab-bcb1b30b0166
