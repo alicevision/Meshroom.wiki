@@ -53,3 +53,10 @@ Link to Gist: https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcf
 
 
 
+Colab File structure:
+
+![colabfiles1](https://user-images.githubusercontent.com/8138537/60806410-309e9e00-a183-11e9-85b5-242d586faa13.JPG)
+![colabfiles2](https://user-images.githubusercontent.com/8138537/60806412-32686180-a183-11e9-8cf3-aa21f140b392.JPG)
+![colabfiles3](https://user-images.githubusercontent.com/8138537/60806416-3300f800-a183-11e9-9b03-c2000cd5ba79.JPG)
+
+
