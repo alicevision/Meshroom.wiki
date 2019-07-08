@@ -5,6 +5,7 @@ Google Colab is a **free** to use Jupyter notebook, that allows you to use free 
 
 ----
 GPU: 1xTesla K80 , having 2496 CUDA cores, compute 3.7,  12GB(11.439GB Usable) GDDR5  VRAM
+(some sources state Google now uses Nvidia T4s)
 
 CPU: 1xsingle core hyper threaded i.e(1 core, 2 threads) Xeon Processors @2.3Ghz (No Turbo Boost) , 45MB Cache
 
