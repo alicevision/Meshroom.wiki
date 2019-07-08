@@ -10,7 +10,7 @@ You NEED to change under Runtime->Change Runtime the selector to GPU. Otherwise 
 ![gpu1](https://user-images.githubusercontent.com/8138537/60805184-ac96e700-a17f-11e9-8f1c-534432f88b86.JPG)
 ![gpu2](https://user-images.githubusercontent.com/8138537/60805183-ac96e700-a17f-11e9-8550-85e46c8a0c1f.JPG)
 
-Here is a basic script by [@donmahallem](https://github.com/alicevision/AliceVision/issues/439#issuecomment-509152177) you can use:
+Here is a basic sample script by [@donmahallem](https://github.com/alicevision/AliceVision/issues/439#issuecomment-509152177) you can use:
 
 `!git clone https://github.com/alicevision/dataset_buddha`
 `!wget -N https://github.com/alicevision/meshroom/releases/download/v2019.1.0/Meshroom-2019.1.0-linux.tar.gz`
@@ -31,12 +31,11 @@ Here is a basic script by [@donmahallem](https://github.com/alicevision/AliceVis
 `!./meshroom/Meshroom-2019.1.0/meshroom_photogrammetry --input ./dataset_buddha/buddha --output ./buddha_out`
 `!tar -czvf meshbuddha.tar.gz ./buddha_out`
 
-
 `files.download('meshbuddha.tar.gz')`
 
 Link to Gist: https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4
 
-
+**If you have written a more sophisticated script, we kindly ask you to share it with the community.**
 
 
 
