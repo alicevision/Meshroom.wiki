@@ -14,6 +14,7 @@ Disk: ~320 GB Available
 
 For every 12hrs or so Disk, RAM, VRAM, CPU cache etc data that is on our alloted virtual machine will get erased
 [*](https://colab.research.google.com/drive/151805XTDg--dgHb3-AXJCpnWaqRhop_2#scrollTo=vEWe-FHNDY3E)
+
 ----
 
 Go to https://colab.research.google.com, login and create a new empty python3 notebook.
