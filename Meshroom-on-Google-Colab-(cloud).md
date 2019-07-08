@@ -30,13 +30,11 @@ Here is a basic sample script by [@donmahallem](https://github.com/alicevision/A
 `for fn in uploaded.keys():`
 
   `print('User uploaded file "{name}" with length {length} bytes'.format(`
-
       `name=fn, length=len(uploaded[fn])))`
 
 `for fn in uploaded.keys():`
 
   `print('User uploaded file "{name}" with length {length} bytes'.format(`
-
       `name=fn, length=len(uploaded[fn])))`
 
 `!mkdir ./buddha_out`
