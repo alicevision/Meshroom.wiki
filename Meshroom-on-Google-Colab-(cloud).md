@@ -1,0 +1,42 @@
+You don´t have a CUDA GPU or not enough Ressources?
+Now you can run Meshroom on Google Colab. The only thing you need is a Google Account.
+
+Google Colab is a **free** to use Jupyter notebook, that allows you to use free Tesla K80 GPU it also gives you a total of 12 GB of ram, and you can use it up to 12 hours in row. [*](https://hackernoon.com/begin-your-deep-learning-project-for-free-free-gpu-processing-free-storage-free-easy-upload-b4dba18abebc)
+
+First steps with Colab: https://towardsdatascience.com/fast-ai-lesson-1-on-google-colab-free-gpu-d2af89f53604
+
+You NEED to change under Runtime->Change Runtime the selector to GPU. Otherwise it won't work!
+
+![gpu1](https://user-images.githubusercontent.com/8138537/60805184-ac96e700-a17f-11e9-8f1c-534432f88b86.JPG)
+![gpu2](https://user-images.githubusercontent.com/8138537/60805183-ac96e700-a17f-11e9-8550-85e46c8a0c1f.JPG)
+
+Here is a basic script by [@donmahallem](https://github.com/alicevision/AliceVision/issues/439#issuecomment-509152177) you can use:
+
+`!git clone https://github.com/alicevision/dataset_buddha`
+`!wget -N https://github.com/alicevision/meshroom/releases/download/v2019.1.0/Meshroom-2019.1.0-linux.tar.gz`
+`!mkdir meshroom`
+`!tar xzf Meshroom-2019.1.0-linux.tar.gz -C ./meshroom`
+`from google.colab import files`
+`# optional upload for the meshfile`
+`uploaded = files.upload()`
+`for fn in uploaded.keys():`
+  `print('User uploaded file "{name}" with length {length} bytes'.format(`
+      `name=fn, length=len(uploaded[fn])))`
+
+`for fn in uploaded.keys():`
+  `print('User uploaded file "{name}" with length {length} bytes'.format(`
+      `name=fn, length=len(uploaded[fn])))`
+`!mkdir ./buddha_out`
+`# use the --pipeline argument to provide a path to the meshfile you created `
+`!./meshroom/Meshroom-2019.1.0/meshroom_photogrammetry --input ./dataset_buddha/buddha --output ./buddha_out`
+`!tar -czvf meshbuddha.tar.gz ./buddha_out`
+
+
+`files.download('meshbuddha.tar.gz')`
+
+Link to Gist: https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4
+
+
+
+
+
