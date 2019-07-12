@@ -10,4 +10,5 @@ The licence agreement can be found here : https://github.com/alicevision/meshroo
 Note that any modifications of the source code that you might create or to which you might contribute, must be under the terms of this same license.
 
 **What data will you keep and how is it protected?**
+
 Meshroom (software) does not collect or share (personal) data that might be associated with the media used or created by Meshroom. How your data is shared is up to you.
