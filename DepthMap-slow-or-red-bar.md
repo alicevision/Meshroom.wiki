@@ -7,3 +7,5 @@ Reducing the number of T cameras (sgmMaxTCams, refineMaxTCams) will directly red
 A minimum value of 3 is necessary, 4 already gives decent results in many cases if the density of your acquisition process regular enough. 
 
 The default value is necessary in large scale environment where it is difficult to have 4 images that cover the same area.([#228](https://github.com/alicevision/meshroom/issues/228#issuecomment-418329506))
+
+Increasing the Downscale factor might resolve a red bar.
