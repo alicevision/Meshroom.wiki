@@ -1,0 +1,11 @@
+# Can I sell/use 3D models created with Meshroom?
+
+Yes.
+
+The intellectual property of media created with Meshroom is not linked to the IP of this standalone software.
+
+# Are there any specific license agreements or restrictions for corporate use?
+
+Meshroom is released under Mozilla Public License Version 2.0.
+The licence agreement can be found here : https://github.com/alicevision/meshroom/blob/develop/LICENSE-MPL2.md
+Note that any modifications of the source code that you might create or to which you might contribute, must be under the terms of this same license.
