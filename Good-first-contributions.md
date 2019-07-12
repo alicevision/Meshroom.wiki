@@ -119,6 +119,9 @@ https://www.youtube.com/watch?v=F3OFzsaPtvI
 https://www.youtube.com/watch?v=2YnIMfw6bJY
 https://github.com/uzh-rpg/rpg_svo
 
+# Sequential Rig (4D)
+(WIP)
+
 # Network processing client 👑
 build-in client for Meshroom similar to Photoscan
 [#357](https://github.com/alicevision/meshroom/issues/357)
