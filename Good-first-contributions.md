@@ -17,6 +17,9 @@ Details: [#268](https://github.com/alicevision/meshroom/issues/268)
 # Node to merge 2 meshes :octocat:
 Details: [#473](https://github.com/alicevision/meshroom/issues/473#issuecomment-493772650)
 
+# Instant Meshes node plugin :octocat:
+similar to https://niklasrosenstein.github.io/houdini-library/assets/nr_instant_meshes/ and https://github.com/knekke/blender_addons/blob/master/B28_InstantMeshesRemesh.py
+
 # Estimate disk & ram space
 (*and remaining processing time)
 Details: [#426](https://github.com/alicevision/meshroom/issues/426)
