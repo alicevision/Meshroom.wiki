@@ -10,7 +10,7 @@ Here is a good [Tutorial for Beginners](https://sketchfab.com/blogs/community/tu
 [Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting)
 
 ## When can we expect a new release?
-"Next release should be around the middle of May 2019." [fabiencastan](https://github.com/alicevision/meshroom/issues/409#issuecomment-480846031) 
+"Summer 2019"
 
 # How to get help
 
