@@ -19,7 +19,8 @@ Details: [#473](https://github.com/alicevision/meshroom/issues/473#issuecomment-
 
 # Instant Meshes node plugin :octocat:
 https://github.com/wjakob/instant-meshes
-similar to https://niklasrosenstein.github.io/houdini-library/assets/nr_instant_meshes/ and https://github.com/knekke/blender_addons/blob/master/B28_InstantMeshesRemesh.py https://blenderartists.org/t/add-on-instant-meshes-remesh/1114982
+
+MR plugin similar to https://niklasrosenstein.github.io/houdini-library/assets/nr_instant_meshes/ and https://github.com/knekke/blender_addons/blob/master/B28_InstantMeshesRemesh.py https://blenderartists.org/t/add-on-instant-meshes-remesh/1114982
 
 # Estimate disk & ram space
 (*and remaining processing time)
