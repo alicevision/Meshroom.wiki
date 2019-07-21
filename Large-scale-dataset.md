@@ -15,3 +15,4 @@ Nodes that can be computed in parallel on multi-machines are:
     DepthMapFilter (CPU)
     PrepareDenseScene
 <!--- https://groups.google.com/forum/#!topic/alicevision/Clwpc8UMAIU --->
+<!--- https://groups.google.com/forum/#!topic/alicevision/cA512xi8MQw --->
