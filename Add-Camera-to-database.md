@@ -23,6 +23,11 @@ _Canon;Canon Digital IXUS 100;6.16_
 
 [Video tutorial](https://www.youtube.com/watch?v=EOc4Utksk2U)
 
+
+Meshroom can estimate the sensor width.
+Remove _model_ and _make_ info from the metadata (to avoid "not found in db"), import the image to Meshroom then hover over the yellow icon.
+![est](https://user-images.githubusercontent.com/8138537/61945809-337df900-afa1-11e9-909a-de98bc89b9dc.JPG)
+
 ***
 [Calculate camera sensor width with known Pixel size in µm](https://www.vision-doctor.com/en/camera-calculations/sensor-diagonal-sensor-ratio.html)
 
