@@ -6,6 +6,7 @@
 [This is a link to the draft documentation](https://docs.google.com/document/d/17HYtYS1tvx053k3_nO6Z2GnP2R3cXMlGMN-1WIe3kJE/edit?usp=sharing) (GoogleDoc), but there is still a lot of work to do.
 
 Here is a good [Tutorial for Beginners](https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/)
+Tutorial on [medium.com](https://medium.com/realities-io/getting-started-with-photogrammetry-d0a6ee40cb72)
 
 [Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting)
 
