@@ -11,7 +11,7 @@ and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/ge
 [Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting)
 
 ## When can we expect a new release?
-"In Summer 2019"
+"In August 2019"
 
 # How to get help
 
