@@ -10,9 +10,6 @@ and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/ge
 
 [Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting)
 
-## When can we expect a new release?
-"In August 2019"
-
 # How to get help
 
 For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision)
