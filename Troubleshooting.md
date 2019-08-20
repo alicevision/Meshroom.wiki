@@ -6,7 +6,7 @@ Things you can check/try:
 
 - make sure your antivirus program does not interfere with Meshroom (([#178](https://github.com/alicevision/meshroom/issues/178))/([#342](https://github.com/alicevision/meshroom/issues/342)))
 
-- are you running Meshroom as Admin? (This will disable drag-and-drop on windows)
+- are you running Meshroom as Admin? (This will disable drag-and-drop on windows) [#599](https://github.com/alicevision/meshroom/issues/599)
 
 - Check your Python installation /reinstall as admin and check the PATH if there are any conflicts
 
