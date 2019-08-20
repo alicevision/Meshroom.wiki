@@ -8,9 +8,10 @@
 Here is a good [Tutorial for Beginners](https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/)
 and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/getting-started-with-photogrammetry-d0a6ee40cb72)
 
-[Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting)
 
 # How to get help
+
+Before posting an issue, check out the [Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting) page
 
 For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision)
 
