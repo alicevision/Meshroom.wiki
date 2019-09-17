@@ -61,6 +61,7 @@ what cameras have contributed to a single point
 [#494](https://github.com/alicevision/meshroom/issues/494)
 [#450](https://github.com/alicevision/meshroom/issues/450)
 View and correct and create tie points
+https://groups.google.com/forum/#!topic/alicevision/DoVpPYzCQz0
 
 # Texturing 
 show images as 2D plane in 3d Viewer
