@@ -2,7 +2,7 @@ You don´t have a CUDA GPU or not enough Ressources?
 Now you can run Meshroom on Google Colab. The only thing you need is a Google Account.
 (+ internet connection with a decent upload rate!)
 
-Note: This solution is a user contribution and not officially supported. For questions and suggestions refer to the original [GIST](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4)
+**Note**: This solution is a user contribution and not officially supported. For questions and suggestions refer to the original [GIST](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4)
 
 Google Colab is a **free** to use Jupyter notebook, that allows you to use free **[Tesla K80 GPU](https://www.nvidia.com/en-gb/data-center/tesla-k80/) (24 GB of GDDR5 memory)** it also gives you a total of **12 GB of ram**, and you can use it up to **12 hours in row**(keep the browser tab open as it will reset sooner otherwise). [*](https://hackernoon.com/begin-your-deep-learning-project-for-free-free-gpu-processing-free-storage-free-easy-upload-b4dba18abebc)
 
