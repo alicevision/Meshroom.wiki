@@ -10,6 +10,13 @@ https://github.com/alicevision/meshroom/labels/type%3Aenhancement
 # Add file picker to add images :octocat:
 [#461](https://github.com/alicevision/meshroom/issues/461)
 
+# check for image validity :octocat:
+Show popup when a corrupted images is detected.
+https://github.com/alicevision/meshroom/issues/630
+https://github.com/alicevision/meshroom/wiki/Images-cannot-be-imported
+https://github.com/alicevision/meshroom/pull/635
+
+
 # Notification sounds :octocat:
 Notification sounds for success and error
 Details: [#268](https://github.com/alicevision/meshroom/issues/268)
@@ -157,8 +164,9 @@ https://github.com/ethz-asl/maplab
 
 # Image Masking 👑👑
 [#188](https://github.com/alicevision/meshroom/issues/188)
+WIP & first DEV version: https://github.com/alicevision/meshroom/issues/566#issuecomment-527822623
 
-Deeplab based masking 
+Deeplab based masking 👑👑👑
 https://groups.google.com/forum/#!topic/alicevision/GvX1rDMI3oQ
 
 Software list: https://github.com/natowi/masking_tools/blob/master/README.md
