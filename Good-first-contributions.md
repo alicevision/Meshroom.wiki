@@ -10,6 +10,11 @@ https://github.com/alicevision/meshroom/labels/type%3Aenhancement
 # Add file picker to add images :octocat:
 [#461](https://github.com/alicevision/meshroom/issues/461)
 
+# Add/Edit Exif info :octocat:
+Manual addition of EXIF data within Meshroom would be a good feature request, with options for selecting 1 or N specific images, or All images, to apply the data to. https://github.com/alicevision/meshroom/issues/642
+
+Maybe add support for ExifTool?
+
 # check for image validity :octocat:
 Show popup when a corrupted images is detected.
 https://github.com/alicevision/meshroom/issues/630
