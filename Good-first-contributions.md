@@ -180,6 +180,8 @@ Software list: https://github.com/natowi/masking_tools/blob/master/README.md
 # CPU / non-cuda implementation of the DepthMap node 👑👑👑
 [#439](https://github.com/alicevision/AliceVision/issues/439)
 
+(hipcl or https://github.com/hughperkins/coriander)
+
 # DeepLearning integration for 3D Reconstruction 👑👑👑👑
 https://groups.google.com/forum/#!topic/alicevision/HQhqtJjGaQ0
 https://groups.google.com/forum/#!searchin/alicevision/project|sort:date/alicevision/CS0Os345kio/APLjJWkDEAAJ
