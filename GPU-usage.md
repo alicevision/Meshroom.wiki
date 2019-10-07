@@ -1,8 +1,8 @@
 # Meshroom does not fully utilize the GPU
 
 The CUDA code is still not fully optimized.
-#250
-#244
+https://github.com/alicevision/meshroom/issues/250
+https://github.com/alicevision/meshroom/issues/244
 
 You can disable force cpu extraction in the feature extraction node to enable GPU extraction (gear icon in the node settings, show advanced parameters)
 
