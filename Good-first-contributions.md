@@ -181,6 +181,7 @@ Software list: https://github.com/natowi/masking_tools/blob/master/README.md
 [#439](https://github.com/alicevision/AliceVision/issues/439)
 
 (hipcl or https://github.com/hughperkins/coriander)
+https://www.iwocl.org/wp-content/uploads/iwocl2017-hugh-perkins-cuda-cl.pdf
 
 # DeepLearning integration for 3D Reconstruction 👑👑👑👑
 https://groups.google.com/forum/#!topic/alicevision/HQhqtJjGaQ0
