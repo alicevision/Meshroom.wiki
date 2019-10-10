@@ -11,6 +11,6 @@ Background: https://github.com/alicevision/meshroom/issues/232#issuecomment-5406
 
 **Workaround:**
 
-- Copy the folder path from of KeyframeExtraction output
+- Copy the folder path from KeyframeExtraction output
 - Set it as the Live Reconsturuction Image Folder Path
 - _Start_ watching the folder and execute the graph.
