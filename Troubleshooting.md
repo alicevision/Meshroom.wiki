@@ -2,6 +2,9 @@ Things you can check/try:
 
 - make sure the downloaded Meshroom files are not corrupted (incomplete/interrupted download)
 
+- you have to extract the archive and not just launch it from the zip viewer.
+If you have a path like this on windows: "C:\Users\DEV\AppData\Local\Temp\meshroom\meshroom\ui\reconstruction.py", you are in the temp folder of the zip viewer. #600
+
 - avoid special characters/non-ASCII characters in Meshroom and images file paths ([#209](https://github.com/alicevision/meshroom/issues/209))
 
 - make sure your antivirus program does not interfere with Meshroom (([#178](https://github.com/alicevision/meshroom/issues/178))/([#342](https://github.com/alicevision/meshroom/issues/342)))
