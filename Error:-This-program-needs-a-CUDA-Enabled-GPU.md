@@ -6,6 +6,8 @@ but Meshroom _is_ running on a computer with an NVIDIA GPU.
 Solution: update/reinstall your drivers
 Details: [#182](https://github.com/alicevision/meshroom/issues/182) [#197](https://github.com/alicevision/meshroom/issues/197) [#203](https://github.com/alicevision/meshroom/issues/203)
 
+For laptops: make sure the NVIDIA GPU is set as primary GPU (sometimes laptops use Intel HD graphics chip to save power)
+
 # This Error message on a computer _without_ NVIDIA GPU
 
 The depth map computation is implemented with CUDA and requires an NVIDIA GPU.
