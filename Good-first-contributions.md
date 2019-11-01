@@ -77,6 +77,10 @@ project images from camera position on the object
 Combine point clouds using PCL
 https://github.com/alicevision/AliceVision/pull/425
 
+# Visualize point cloud density (sparse and dense)
+similar to https://www.cloudcompare.org/doc/wiki/index.php?title=Density
+PCL could be used http://www.pcl-users.org/Extract-Point-Density-td4045275.html
+
 # Dense reconstruction/ dense point cloud Open Source
 [List of open source software](https://github.com/natowi/OSPSL/blob/master/list.csv)
 
@@ -96,6 +100,10 @@ similar to https://lesterbanks.com/2018/12/easycorrect-nuke-gizmo-adjust-images/
 
 # Camera projection on surface
 [#513](https://github.com/alicevision/meshroom/issues/513)
+
+# 3D Features viewer
+similar to 2d features viewer but in 3d
+similar to depth map viewer
 
 # Images / Images Viewer / 3D Viewer
 [#272](https://github.com/alicevision/meshroom/issues/272)
