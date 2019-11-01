@@ -17,3 +17,7 @@ Overall presentation of the protogrammetry practice with Meshroom and detailed p
 * [Meshroom Survival Guide](https://www.youtube.com/watch?v=eiEaHLNJJ94) by [Moviola](https://moviola.com)
 
 Presentation of the Meshroom software with a focus on using it for Match Moving.
+
+* [Outdoor photogrammetry](https://eleccelerator.com/outdoor-photogrammetry-adventures/)
+
+* [Outdoor Photogrammetry: How to Take images](https://www.vertexlibrary.com/guide-to-3d-scanning-outdoor-photogrammetry-tips)
