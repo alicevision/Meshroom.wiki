@@ -12,7 +12,7 @@ Overall presentation of the protogrammetry practice with Meshroom.
 
 * [How to 3D Photoscan Easy and Free! by ](https://www.youtube.com/watch?v=k4NTf0hMjtY) by [CG Geek](https://www.youtube.com/channel/UCG8AxMVa6eutIGxrdnDxWpQ)
 
-Overall presentation of the protogrammetry practice with Meshroom and detailed presentation how to do the retolopogy in Blender.
+Overall presentation of the photogrammetry practice with Meshroom and detailed presentation how to do the retolopogy in Blender.
 
 * [Meshroom Survival Guide](https://www.youtube.com/watch?v=eiEaHLNJJ94) by [Moviola](https://moviola.com)
 
@@ -21,3 +21,6 @@ Presentation of the Meshroom software with a focus on using it for Match Moving.
 * [Outdoor photogrammetry](https://eleccelerator.com/outdoor-photogrammetry-adventures/)
 
 * [Outdoor Photogrammetry: How to Take images](https://www.vertexlibrary.com/guide-to-3d-scanning-outdoor-photogrammetry-tips)
+
+[Location Photogrammetry](https://www.youtube.com/watch?v=Ezf1NFVE93Y)
+Meshroom and Maya
