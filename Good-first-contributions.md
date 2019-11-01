@@ -5,13 +5,13 @@ Here is a list of various projects you are welcome to contribute:
 
 👑 challenging
 
-https://github.com/alicevision/meshroom/labels/type%3Aenhancement
+https://github.com/alicevision/meshroom/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature+request%22
 
 # Add file picker to add images :octocat:
 [#461](https://github.com/alicevision/meshroom/issues/461)
 
 # Add/Edit Exif info :octocat:
-Manual addition of EXIF data within Meshroom would be a good feature request, with options for selecting 1 or N specific images, or All images, to apply the data to. https://github.com/alicevision/meshroom/issues/642
+Manual addition of EXIF data within Meshroom would be a good first contribution, with options for selecting 1 or N specific images, or All images, to apply the data to. https://github.com/alicevision/meshroom/issues/642
 
 Maybe add support for ExifTool?
 
@@ -20,7 +20,6 @@ Show popup when a corrupted images is detected.
 https://github.com/alicevision/meshroom/issues/630
 https://github.com/alicevision/meshroom/wiki/Images-cannot-be-imported
 https://github.com/alicevision/meshroom/pull/635
-
 
 # Notification sounds :octocat:
 Notification sounds for success and error
