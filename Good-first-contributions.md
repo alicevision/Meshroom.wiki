@@ -79,7 +79,8 @@ https://github.com/alicevision/AliceVision/pull/425
 
 # Visualize point cloud density (sparse and dense)
 similar to https://www.cloudcompare.org/doc/wiki/index.php?title=Density
-PCL could be used http://www.pcl-users.org/Extract-Point-Density-td4045275.html
+https://github.com/CloudCompare/CloudCompare
+PCL could also be used http://www.pcl-users.org/Extract-Point-Density-td4045275.html
 
 # Dense reconstruction/ dense point cloud Open Source
 [List of open source software](https://github.com/natowi/OSPSL/blob/master/list.csv)
