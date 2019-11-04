@@ -24,6 +24,10 @@ Yes, but you have to use [Draft Meshing](https://github.com/alicevision/meshroom
 # Run Meshroom in the cloud
 [Meshroom-on-Google-Colab](https://github.com/alicevision/meshroom/wiki/Meshroom-in-Google-Colab-\(cloud\))
 
+or
+
+[Amazon Web Service](https://github.com/alicevision/meshroom/wiki/Meshroom-on-AWS)
+
 # Does my GPU support CUDA?
 Check https://developer.nvidia.com/cuda-gpus
 
