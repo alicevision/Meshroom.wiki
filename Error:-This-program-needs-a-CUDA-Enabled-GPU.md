@@ -31,3 +31,11 @@ Check https://developer.nvidia.com/cuda-gpus
 [Background](https://www.quora.com/Why-cant-a-deep-learning-framework-like-TensorFlow-support-all-GPUs-like-a-game-does-Many-games-in-the-market-support-almost-all-GPUs-from-AMD-and-Nvidia-Even-older-GPUs-are-supported-Why-cant-these-frameworks) on why CUDA is more popular than OpenCL/Vulkan
 
 [CUDA vs. OpenCL](https://medium.com/@stevenn.hansen/what-are-we-actually-doing-on-cuda-and-opencl-1020553bfcdb)
+
+# CUDA on Linux
+
+Read https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
+
+On Debian installing nvidia-cuda-dev is known to work:
+
+$ sudo apt install nvidia-cuda-dev
