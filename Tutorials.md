@@ -24,3 +24,5 @@ Presentation of the Meshroom software with a focus on using it for Match Moving.
 
 [Location Photogrammetry](https://www.youtube.com/watch?v=Ezf1NFVE93Y)
 Meshroom and Maya
+
+[Photogrammetry - Using a turntable for 3D scanning](https://www.youtube.com/watch?v=nWh51Ipp5Sc)
