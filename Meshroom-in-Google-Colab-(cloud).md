@@ -31,7 +31,7 @@ You NEED to change under Runtime->Change Runtime the selector to GPU. Otherwise 
 
 Here is a demo Colab Jupyter [notebook](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4) by [@donmahallem](https://github.com/alicevision/AliceVision/issues/439#issuecomment-509152177).
 
-For an easy to use step-by-step workflow without any required code modifications use [this notebook.](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)
+For an easy to use step-by-step workflow without any code modifications required use [this notebook.](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)
 
 **If you have written a more sophisticated script, we kindly ask you to share it with the community.**
 
