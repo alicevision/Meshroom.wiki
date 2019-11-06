@@ -1,5 +1,5 @@
 You don´t have a CUDA GPU or not enough Ressources?
-Now you can run Meshroom on Google Colab. The only thing you need is a Google Account.
+Now you can run Meshroom on Google Colab (in CLI mode only, no GUI). The only thing you need is a Google Account.
 (+ internet connection with a decent upload rate!)
 
 **Note**: This solution is a user contribution and not officially supported. For questions and suggestions refer to the original [GIST](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4)
