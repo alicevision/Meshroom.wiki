@@ -10,6 +10,7 @@ and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/ge
 
 [More tutorials](https://github.com/alicevision/meshroom/wiki/Tutorials)
 
+[Chinese Version of the Wiki (2018)](github.com/zjbcool/meshroom-wiki-cn/wiki)
 
 # How to get help
 
