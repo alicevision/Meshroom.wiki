@@ -35,20 +35,7 @@ For an easy to use step-by-step workflow without any code modifications required
 
 **If you have written a more sophisticated script, we kindly ask you to share it with the community.**
 
-
-
-
-
-**Colab File structure:**
-
-![colabfiles1](https://user-images.githubusercontent.com/8138537/60806410-309e9e00-a183-11e9-85b5-242d586faa13.JPG)
-
-![colabfiles2](https://user-images.githubusercontent.com/8138537/60806412-32686180-a183-11e9-8cf3-aa21f140b392.JPG)
-
-![colabfiles3](https://user-images.githubusercontent.com/8138537/60806416-3300f800-a183-11e9-9b03-c2000cd5ba79.JPG)
-
-
-**Download files:**
+Note: It is possible to connect your Google Drive for input / output:
 
 https://stackoverflow.com/questions/48774285/how-to-download-file-created-in-colaboratory-workspace
 
