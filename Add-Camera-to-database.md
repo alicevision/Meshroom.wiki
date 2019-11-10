@@ -20,7 +20,7 @@ Canon Digital IXUS 100 Sensor:  1/2.3" (~**6.16** x 4.62mm)
 
 Insert the following line to the database:
 
-_Canon;Canon Digital IXUS 100;6.16_
+_Canon;Canon Digital IXUS 100;6.16;digicamdb_
 
 (Camera maker and model have to match your EXIF data)
 
