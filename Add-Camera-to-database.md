@@ -1,8 +1,11 @@
-The import fails? ([#179](https://github.com/alicevision/meshroom/issues/179)/[#287](https://github.com/alicevision/meshroom/issues/287)) You can add your own Camera and Sensor by adding a new line to the camerasensor.db located in ..\Meshroom-2018.1.0\aliceVision\share\aliceVision\ (you can use any text editor).
+The import fails? ([#179](https://github.com/alicevision/meshroom/issues/179)/[#287](https://github.com/alicevision/meshroom/issues/287)) 
+You can add your own Camera and Sensor by adding a new line to the camerasensor.db located in ..\Meshroom-2018.1.0\aliceVision\share\aliceVision\ (you can use any text editor).
 Before editing the database, close Meshroom. Edit and save the edited file.
 
 The format is:
 CameraMaker;CameraModel;SensorWidth(mm)
+
+![cdb](https://user-images.githubusercontent.com/8138537/68544721-88197880-03c6-11ea-8c3a-baaa957a690f.jpg)
 
 Example:
 You have a Canon Digital IXUS 100.
