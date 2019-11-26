@@ -170,6 +170,9 @@ https://github.com/openMVG/openMVG/issues/547
 # Coordinate System 👑
 https://groups.google.com/forum/#!topic/alicevision/Pd7kwKxfbes
 
+# Real world coordinates
+convert using https://proj.org/about.html
+
 # Real-time reconstruction using SLAM 👑
 
 There are several software libraries for monocular SLAM that can reconstruct 3D models in real-time while tracking the camera's position. https://github.com/raulmur/ORB_SLAM2
