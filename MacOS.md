@@ -4,3 +4,8 @@ To build it yourself, you should follow the precise explanation from Ryan Bauman
 https://ryanfb.github.io/etc/2018/08/17/alicevision_and_meshroom_on_mac_os_x.html
 
 Please contact us if you are successfully building it and are ready to contribute to an official release for MacOS.
+
+
+Note:
+CUDA 10.2 (Toolkit and NVIDIA driver) is the **last release to support macOS** for developing and running CUDA applications. Support for macOS will not be available starting with the next release of CUDA.
+https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html 
