@@ -21,7 +21,8 @@ For general questions, please use the [AliceVision Forum on Google Groups](https
 You can also find Meshroom related discussions on [Reddit](https://www.reddit.com/r/photogrammetry/search/?q=meshroom&restrict_sr=1)
 
 # Bugs/Errors/Problems: 
-Before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems. Please provide all relevant information with your issue:
+Before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems and do some research of your own. 
+Please provide all relevant information with your issue:
 _Operating System and Version, graphic card, camera model, settings, error log (attach as txt),..._
 
 Common problems are collected in this Wiki.
