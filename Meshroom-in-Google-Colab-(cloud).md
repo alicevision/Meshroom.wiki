@@ -34,9 +34,3 @@ Here is a demo Colab Jupyter [notebook](https://gist.github.com/donmahallem/2213
 **For an easy to use step-by-step workflow without any code modifications required use [this notebook.](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)**
 
 **If you have written a more sophisticated script, we kindly ask you to share it with the community.**
-
-Note: It is possible to connect your Google Drive for input / output:
-
-https://stackoverflow.com/questions/48774285/how-to-download-file-created-in-colaboratory-workspace
-
-https://towardsdatascience.com/downloading-datasets-into-google-drive-via-google-colab-bcb1b30b0166
