@@ -2,7 +2,7 @@ You don´t have a CUDA GPU or not enough Ressources?
 Now you can run Meshroom on Google Colab (in CLI mode only, no GUI). The only thing you need is a Google Account.
 (+ internet connection with a decent upload rate!)
 
-**Note**: This solution is a user contribution and not officially supported. For questions and suggestions refer to the original [GIST](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4)
+**Note**: This solution is a user contribution and not officially supported.
 
 Google Colab is a **free** to use Jupyter notebook, that allows you to use free **[Tesla K80 GPU](https://www.nvidia.com/en-gb/data-center/tesla-k80/) (24 GB of GDDR5 memory)** it also gives you a total of **12 GB of ram**, and you can use it up to **12 hours in row**(keep the browser tab open as it will reset sooner otherwise). [*](https://hackernoon.com/begin-your-deep-learning-project-for-free-free-gpu-processing-free-storage-free-easy-upload-b4dba18abebc)
 
@@ -31,7 +31,7 @@ You NEED to change under Runtime->Change Runtime the selector to GPU. Otherwise 
 
 Here is a demo Colab Jupyter [notebook](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4) by [@donmahallem](https://github.com/alicevision/AliceVision/issues/439#issuecomment-509152177).
 
-For an easy to use step-by-step workflow without any code modifications required use [this notebook.](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)
+**For an easy to use step-by-step workflow without any code modifications required use [this notebook.](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)**
 
 **If you have written a more sophisticated script, we kindly ask you to share it with the community.**
 
