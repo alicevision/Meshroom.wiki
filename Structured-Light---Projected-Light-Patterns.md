@@ -1,0 +1,15 @@
+Using _Structured Light / Projected Light Patterns_ can drastically improve the quality of the reconstruction (especially for featureless or single coloured surfaces).
+
+Use projectors or other light sources to produce patterns on your object of interest.
+Capture two images from each perspective. One with the pattern, one without for texturing.
+Use a tripod or camera rig, as both images need to be in the same position. 
+
+Place the two image sets in different folders and rename the files so both corresponding images have the same file name.
+
+Import the images with the light patterns in Meshroom. Set the image dataset _without_ the light patterns in the PrepareDenseScene node (_Images Folders_ (+) ). 
+
+![im1](https://user-images.githubusercontent.com/8138537/72688055-136c6400-3b04-11ea-9e5c-e6dfba01cdf8.JPG)
+
+Here are some [sample datasets](http://www.pi3dscan.com/index.php/download/category/sample-scan-files)
+
+
