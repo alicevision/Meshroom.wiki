@@ -15,4 +15,6 @@ Import the images with the light patterns in Meshroom. Set the image dataset _wi
 Now you can start the reconstruction. 
 (The images with patterns will be used for the reconstruction. For texturing the images set in the PrepareDenseScene node (Images Folders) will be used.)
 
+Summary:
+![anl](https://user-images.githubusercontent.com/8138537/72749885-8b499580-3bbb-11ea-990d-3838597d07e9.jpg)
 
