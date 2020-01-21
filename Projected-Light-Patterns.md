@@ -9,7 +9,7 @@ Place the two image sets in different folders and rename the files so both corre
 Here are some [sample datasets](http://www.pi3dscan.com/index.php/download/category/sample-scan-files)
 
 Import the images with the light patterns in Meshroom. 
-Duplicate the PrepareDenseScene node and connect the output to the Texturing input. Set the image dataset _without_ the light patterns in the PrepareDenseScene node (_Images Folders_ (+) ). 
+Duplicate the PrepareDenseScene node and connect the output to the Texturing input. Set the image dataset _without_ the light patterns in the new PrepareDenseScene node (_Images Folders_ (+) ). 
 
 ![image](https://user-images.githubusercontent.com/8138537/72788125-88898780-3c31-11ea-93c6-840413461a55.png)
 
