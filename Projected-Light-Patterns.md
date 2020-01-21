@@ -8,13 +8,12 @@ Do not change / move the light pattern or the object of interest while capturing
 Place the two image sets in different folders and rename the files so both corresponding images have the same file name.
 Here are some [sample datasets](http://www.pi3dscan.com/index.php/download/category/sample-scan-files)
 
-Import the images with the light patterns in Meshroom. Set the image dataset _without_ the light patterns in the PrepareDenseScene node (_Images Folders_ (+) ). 
+Import the images with the light patterns in Meshroom. 
+Duplicate the PrepareDenseScene node and connect the output to the Texturing input. Set the image dataset _without_ the light patterns in the PrepareDenseScene node (_Images Folders_ (+) ). 
 
-![im1](https://user-images.githubusercontent.com/8138537/72688055-136c6400-3b04-11ea-9e5c-e6dfba01cdf8.JPG)
+![image](https://user-images.githubusercontent.com/8138537/72788125-88898780-3c31-11ea-93c6-840413461a55.png)
 
 Now you can start the reconstruction. 
 (The images with patterns will be used for the reconstruction. For texturing the images set in the PrepareDenseScene node (Images Folders) will be used.)
 
-Summary:
-![anl](https://user-images.githubusercontent.com/8138537/72749885-8b499580-3bbb-11ea-990d-3838597d07e9.jpg)
 
