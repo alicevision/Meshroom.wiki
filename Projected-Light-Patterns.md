@@ -1,14 +1,19 @@
 Using _Structured Light / Projected Light Patterns_ can drastically improve the quality of the reconstruction (especially for featureless or single coloured surfaces).
 
+(The following examples are based on 19 images of the "[dog](http://www.pi3dscan.com/index.php/download/item/example-model-dog)" dataset.)
+
 ![comp](https://user-images.githubusercontent.com/8138537/73062331-6fd0da00-3e9c-11ea-9d8b-a93cc826aed1.jpg)
 
 Use projectors or other light sources to produce patterns on your object of interest.
-Capture two images from each perspective. One with the pattern, one without for texturing.
-Use a tripod or camera rig, as both images need to be in the same position.
+
+![pat](https://user-images.githubusercontent.com/8138537/73062545-f71e4d80-3e9c-11ea-97ea-6914443cdbd7.JPG)
+
+Capture two images from each perspective. One with the pattern, one without pattern for texturing.
+Use a tripod or camera rig, as _both images need to be in the same position_.
 Do not change / move the light pattern or the object of interest while capturing.
 
 Place the two image sets in different folders and rename the image files so **corresponding images have the same file name**.
-Here are some [sample datasets](http://www.pi3dscan.com/index.php/download/category/sample-scan-files). The following example is based on 19 images of the "[dog](http://www.pi3dscan.com/index.php/download/item/example-model-dog)" dataset.
+Here are some [sample datasets](http://www.pi3dscan.com/index.php/download/category/sample-scan-files). 
 
 Import the images with the light patterns in Meshroom. 
 Duplicate the PrepareDenseScene node and connect the output to the Texturing ImageFolder input. Set the image dataset _without_ the light patterns in the new PrepareDenseScene node (_Images Folders_ (+) ). 
