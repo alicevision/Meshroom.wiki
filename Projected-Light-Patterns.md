@@ -13,7 +13,6 @@ Duplicate the PrepareDenseScene node and connect the outputUndistorted (or outpu
 
 ![gra](https://user-images.githubusercontent.com/8138537/73061432-752d2500-3e9a-11ea-8fc2-2b824df45d71.JPG)
 
-![scr](https://user-images.githubusercontent.com/8138537/73061434-752d2500-3e9a-11ea-8bd4-ccf218a5f4b2.JPG)
 
 Now you can start the reconstruction. 
 (The images with patterns will be used for the reconstruction. For texturing the images set in the PrepareDenseScene node (Images Folders) will be used.)
