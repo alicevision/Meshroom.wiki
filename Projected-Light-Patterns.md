@@ -9,7 +9,7 @@ Place the two image sets in different folders and rename the files so both corre
 Here are some [sample datasets](http://www.pi3dscan.com/index.php/download/category/sample-scan-files). The following example is based on 19 images of the "[dog](http://www.pi3dscan.com/index.php/download/item/example-model-dog)" dataset.
 
 Import the images with the light patterns in Meshroom. 
-Duplicate the PrepareDenseScene node and connect the outputUndistorted (or output when using MR2019.1) to the Texturing ImageFolder input. Set the image dataset _without_ the light patterns in the new PrepareDenseScene node (_Images Folders_ (+) ). 
+Duplicate the PrepareDenseScene node and connect the output to the Texturing ImageFolder input. Set the image dataset _without_ the light patterns in the new PrepareDenseScene node (_Images Folders_ (+) ). 
 
 ![gra](https://user-images.githubusercontent.com/8138537/73061432-752d2500-3e9a-11ea-8fc2-2b824df45d71.JPG)
 
