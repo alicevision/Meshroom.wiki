@@ -20,6 +20,7 @@ Now you can start the reconstruction.
 Example:
 
 Without light pattern:
+
 ![wo](https://user-images.githubusercontent.com/8138537/73061429-74948e80-3e9a-11ea-9635-de91706589a8.JPG)
 
 With light pattern:
