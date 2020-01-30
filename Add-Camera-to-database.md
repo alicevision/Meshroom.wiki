@@ -32,9 +32,17 @@ Remove _model_ and _make_ info from the metadata (to avoid "not found in db"), i
 ![est](https://user-images.githubusercontent.com/8138537/61945809-337df900-afa1-11e9-909a-de98bc89b9dc.JPG)
 
 ***
-[Calculate camera sensor width with known Pixel size in µm](https://www.vision-doctor.com/en/camera-calculations/sensor-diagonal-sensor-ratio.html)
+Some in some cases the pixel size is provided. With the maximum image resolution it can be used to calculate the sensor width. 
 
-[Sensor Width Formula](http://vfxcamdb.com/film-back-calculator/)
+Example: The Xiaomi Redmi Note 8 uses a [isocell bright gm2](https://www.samsung.com/semiconductor/minisite/isocell/mobile-image-sensors/isocell-bright-gm2/) sensor for the _main camera_.
+
+From the manufacturer we get the resolution (8000x6000) and pixel size (0.8μm).
+
+[This calculator can be used to calculate the sensor length](https://www.vision-doctor.com/en/camera-calculations/sensor-diagonal-sensor-ratio.html), but basically you can use this formula: 
+
+xresolution*μmvalue/1000=mmwidth so 8000*0.8/1000=6.4
+
+[Another Sensor Width Formula](http://vfxcamdb.com/film-back-calculator/)
 
 
 ***
