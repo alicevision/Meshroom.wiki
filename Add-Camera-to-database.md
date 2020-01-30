@@ -40,7 +40,7 @@ From the manufacturer we get the resolution (8000x6000) and pixel size (0.8μm).
 
 [This calculator can be used to calculate the sensor length](https://www.vision-doctor.com/en/camera-calculations/sensor-diagonal-sensor-ratio.html), but basically you can use this formula: 
 
-xresolution***μmvalue/1000=mmwidth so 8000***0.8/1000=6.4
+xresolution * μmvalue/1000=mmwidth *that is* 8000 * 0.8/1000=6.4
 
 [Another Sensor Width Formula](http://vfxcamdb.com/film-back-calculator/)
 
