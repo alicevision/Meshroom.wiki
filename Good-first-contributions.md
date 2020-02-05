@@ -41,9 +41,13 @@ Also: http://bakemyscan.org/ https://github.com/norgeotloic/BakeMyScan
 # Estimate disk & ram space
 (*and remaining processing time)
 Details: [#426](https://github.com/alicevision/meshroom/issues/426)
+https://github.com/alicevision/meshroom/pull/778
+
+#  Visual interface for node statistics #564 
+Add overheat protection for local computations (pause computation for cooldown)
 
 # Sketchfab uploader
-(WIP) https://github.com/alicevision/meshroom/pull/712
+IMPLEMENTED https://github.com/alicevision/meshroom/pull/712
 
 # Group photos that have feature correlation, but are not reconstructed
 + view of an image with matched features visible/highlighted
