@@ -25,3 +25,5 @@ Duplicate the PrepareDenseScene node and connect the output to the Texturing Ima
 
 Now you can start the reconstruction. 
 (The images with patterns will be used for the reconstruction. For texturing the images set in the PrepareDenseScene node (Images Folders) will be used.)
+
+Note: The same workflow could also be used when taking polarised and unpolarized photos.
