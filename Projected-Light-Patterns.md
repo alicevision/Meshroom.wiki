@@ -14,7 +14,7 @@ Do not change / move the light pattern or the object of interest while capturing
 
 Place the two image sets in different folders and rename the image files so **corresponding images have the same file name**.
 
-For testing, the [sample datasets by pi3dscan](http://www.pi3dscan.com/index.php/download/category/sample-scan-files) or the dataset ["American Rodeo Cowboy"](https://www.dropbox.com/sh/rbegeqgihpp6xwj/AAAWZFLvBCG5PlPIk059vVJpa?dl=0) provided by Meshroom user _hargrovecompany_ can be used. 
+For testing, the [sample datasets](http://www.pi3dscan.com/index.php/download/category/sample-scan-files) by _pi3dscan_ or the dataset ["American Rodeo Cowboy"](https://www.dropbox.com/sh/rbegeqgihpp6xwj/AAAWZFLvBCG5PlPIk059vVJpa?dl=0) provided by Meshroom user _hargrovecompany_ can be used. 
 
 Import the images with the projected light patterns in Meshroom. 
 Duplicate the PrepareDenseScene node and connect the output to the Texturing ImageFolder input. Set the image dataset _without_ the light patterns in the new PrepareDenseScene node (_Images Folders_ (+) ). 
