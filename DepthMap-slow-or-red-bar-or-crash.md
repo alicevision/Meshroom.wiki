@@ -24,5 +24,5 @@ https://github.com/alicevision/meshroom/issues/741#issuecomment-583902412
 Solution:
 [GPU drivers crash with long computations (TDR crash)](https://docs.substance3d.com/spdoc/gpu-drivers-crash-with-long-computations-128745489.html)
 
-Possible causes of TDR issues: overclocked components, incorrect component compatibility and settings (especially memory configuration and timings), defective parts (memory modules, motherboards, etc.), insufficient system cooling, and insufficient system power. https://community.amd.com/thread/217905
+_Possible_ causes of TDR issues: overclocked components, incorrect component compatibility and settings (especially memory configuration and timings), defective parts (memory modules, motherboards, etc.), insufficient system cooling, and insufficient system power. https://community.amd.com/thread/217905
 
