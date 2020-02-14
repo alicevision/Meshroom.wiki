@@ -25,8 +25,8 @@ https://github.com/alicevision/meshroom/pull/635
 Notification sounds for success and error
 Details: [#268](https://github.com/alicevision/meshroom/issues/268)
 
-# Set relative paths #472 :octocat:
-Change absolute paths to relative paths within Meshroom. Same for the Input and Output paths of the nodes
+# Set relative paths :octocat:
+Change absolute paths to relative paths within Meshroom. Same for the Input and Output paths of the nodes #472
 
 # Node to merge 2 meshes :octocat:
 Details: [#473](https://github.com/alicevision/meshroom/issues/473#issuecomment-493772650)
