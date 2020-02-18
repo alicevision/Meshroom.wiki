@@ -1,4 +1,4 @@
-**Method A - modify the cameraInit.sfm**
+**Method A - modifying existing cameraInit.sfm**
 
 1) Compute the default pipeline with a set of images to the SFM node.
 2) Open thw SFM node folder
