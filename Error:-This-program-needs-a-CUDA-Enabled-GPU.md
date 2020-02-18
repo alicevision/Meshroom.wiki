@@ -8,6 +8,9 @@ Details: [#182](https://github.com/alicevision/meshroom/issues/182) [#197](https
 
 For laptops: make sure the NVIDIA GPU is set as primary GPU (sometimes laptops use Intel HD graphics chip to save power)
 
+# Does my GPU support CUDA?
+Check https://developer.nvidia.com/cuda-gpus
+
 # This Error message on a computer _without_ NVIDIA GPU
 
 The depth map computation is implemented with CUDA and requires an NVIDIA GPU.
@@ -28,8 +31,6 @@ or
 
 [Amazon Web Service](https://github.com/alicevision/meshroom/wiki/Meshroom-on-AWS)
 
-# Does my GPU support CUDA?
-Check https://developer.nvidia.com/cuda-gpus
 
 # Why CUDA?
 [Background](https://www.quora.com/Why-cant-a-deep-learning-framework-like-TensorFlow-support-all-GPUs-like-a-game-does-Many-games-in-the-market-support-almost-all-GPUs-from-AMD-and-Nvidia-Even-older-GPUs-are-supported-Why-cant-these-frameworks) on why CUDA is more popular than OpenCL/Vulkan
