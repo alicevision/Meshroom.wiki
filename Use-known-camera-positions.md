@@ -2,7 +2,7 @@
 
 1) Compute the default pipeline with a set of images to the SFM node.
 2) Open thw SFM node folder
-3) Inspect the cameras.sfm file (you can compare it to the cameraInit.sfm to see what lines need to be added with your known camera positions. Create a cameraInit.sfm file
+3) Inspect the cameras.sfm file (you can compare it to the cameraInit.sfm to see what lines need to be added with your known camera positions. Create a new cameraInit.sfm file with your known camera data.
 4) Create a new project, import your images and run the CameraInit node only.
 5) Replace the cameraInit.sfm file with your own file
 6) Now change the pipeline as follows:
