@@ -1,6 +1,6 @@
 # This error message on a computer _with_ NVIDIA GPU
 
-[error] This program needs a CUDA-Enabled GPU (with at least compute capability 2.0),
+_[error] This program needs a CUDA-Enabled GPU (with at least compute capability 2.0)_,
 but Meshroom _is_ running on a computer with an NVIDIA GPU. 
 
 Solution: update/reinstall your drivers
