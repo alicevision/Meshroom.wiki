@@ -1,4 +1,4 @@
-WIP !
+WIP
 
 **modifying existing cameras.sfm file**
 
