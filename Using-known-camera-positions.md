@@ -18,8 +18,7 @@ remove the input connection for the SfM node and paste the path to your new sfm 
 
 in the SfM node settings, activate "Lock Scene Previously reconstructed" and "Force Lock of all Intrinsic camera.."
 
+![new1](https://user-images.githubusercontent.com/8138537/74839780-23a37900-5326-11ea-8b16-f423c5f7fbb3.JPG)
+
 References:
 #399, #740, #453, #475, #300
-
-(Note: pose and rotation values may change from the 16+ digits after the decimal point)
-![comp1](https://user-images.githubusercontent.com/8138537/74833744-5d6e8280-531a-11ea-8f50-b2d8a662a81a.JPG)
