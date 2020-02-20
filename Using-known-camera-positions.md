@@ -22,3 +22,5 @@ in the SfM node settings, activate "Lock Scene Previously reconstructed" and "Fo
 
 References:
 #399, #740, #453, #475, #300
+
+(Note: pose and rotation values may change from the 16+ digits after the decimal point)
