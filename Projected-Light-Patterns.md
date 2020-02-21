@@ -26,4 +26,7 @@ Duplicate the PrepareDenseScene node and connect the output to the Texturing Ima
 Now you can start the reconstruction. 
 (The images with patterns will be used for the reconstruction. For texturing the images set in the PrepareDenseScene node (Images Folders) will be used.)
 
-Note: The same workflow could also be used when taking polarised and unpolarized photos.
+Note: The same workflow could also be used when taking polarised and unpolarized photos. See [763#issuecomment-583904068](https://github.com/alicevision/meshroom/issues/763#issuecomment-583904068) for a detailed comparison.
+
+Using polarized photos, with unpolarized photos used for texturing with a new PrepareDenseScene node:
+![combined2](https://user-images.githubusercontent.com/49287303/74112096-bd825d80-4b91-11ea-9483-2a3532c369c5.jpg)
