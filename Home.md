@@ -3,7 +3,7 @@
 
 # Welcome to the Meshroom wiki!
 
-[This is a link to the new manual (WIP)](https://github.com/alicevision/meshroom-manual)
+[This is a link to the new manual (WIP)](https://meshroom-manual.readthedocs.io/en/latest/)
 
 Here is a good [Tutorial for Beginners](https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/)
 and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/getting-started-with-photogrammetry-d0a6ee40cb72)
