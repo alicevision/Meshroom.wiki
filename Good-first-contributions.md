@@ -97,6 +97,10 @@ https://github.com/limjiayi/RECONSTRUCT
 
 https://github.com/menandro/opensor
 
+https://github.com/menandro/sor
+
+https://www.cvl.iis.u-tokyo.ac.jp/data/uploads/papers/Menandro_OpticalFlow_WACV2018.pdf
+
 https://docs.opencv.org/3.4/d4/dee/tutorial_optical_flow.html
 
 https://nanonets.com/blog/optical-flow/
