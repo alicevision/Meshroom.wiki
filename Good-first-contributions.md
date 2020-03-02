@@ -75,9 +75,11 @@ what cameras have contributed to a single point
 View and correct and create tie points
 https://groups.google.com/forum/#!topic/alicevision/DoVpPYzCQz0
 
-# optical flow
+# Optical flow
 
 reconstruction based on optical flow
+
+https://github.com/alicevision/meshroom/issues/232#issuecomment-593305597
 
 http://lmi.bwh.harvard.edu/papers/pdfs/gunnar/farnebackICPR00.pdf
 
