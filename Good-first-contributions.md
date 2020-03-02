@@ -75,6 +75,34 @@ what cameras have contributed to a single point
 View and correct and create tie points
 https://groups.google.com/forum/#!topic/alicevision/DoVpPYzCQz0
 
+# optical flow
+
+reconstruction based on optical flow
+
+http://lmi.bwh.harvard.edu/papers/pdfs/gunnar/farnebackICPR00.pdf
+
+https://vision.in.tum.de/research/optical_flow_estimation
+
+https://www.mia.uni-saarland.de/Publications/schneevoigt-gcpr14.pdf
+
+https://github.com/ipa-mah/3D-Reconstruction-using-Dense-Optical-Flow
+
+https://github.com/jswulff/pcaflow
+
+https://github.com/menandro/Reconflow
+
+https://github.com/limjiayi/RECONSTRUCT
+
+https://github.com/menandro/opensor
+
+https://docs.opencv.org/3.4/d4/dee/tutorial_optical_flow.html
+
+https://nanonets.com/blog/optical-flow/
+
+https://www.researchgate.net/publication/228543845_3D_RECONSTRUCTION_FROM_OPTICAL_FLOW_GENERATED_BY_AN_UNCALIBRATED_CAMERA_UNDERGOING_UNKNOWN_MOTION
+
+
+
 # Texturing 
 show images as 2D plane in 3d Viewer
 project images from camera position on the object
