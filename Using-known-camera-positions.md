@@ -1,4 +1,4 @@
-WIP
+WIP (experimental feature)
 
 **modifying existing cameras.sfm file**
 
