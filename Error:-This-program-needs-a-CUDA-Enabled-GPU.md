@@ -35,9 +35,9 @@ Yes, but you have to use [Draft Meshing](https://github.com/alicevision/meshroom
 
 Read https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
-On Debian installing nvidia-cuda-dev is known to work:
+On Debian installing nvidia-cuda-dev is known to work: https://github.com/alicevision/meshroom/issues/624#issuecomment-549392265
 
-$ sudo apt install nvidia-cuda-dev
+
 
 # Run Meshroom in the cloud
 [Meshroom-on-Google-Colab](https://github.com/alicevision/meshroom/wiki/Meshroom-in-Google-Colab-\(cloud\))
