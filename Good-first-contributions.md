@@ -250,6 +250,6 @@ LiXudong found a new algorithm that seems to replace SIFT. This algorithm is cal
 https://groups.google.com/forum/#!topic/alicevision/_5Eo6hqLBS8
 There (on Github) is a more efficient than state-of-the-art open-source SfM system that surpasses the accuracy of OpenMVG (...) at the same time.
 The reconstruction system, named i23dMVS, ranks in the top 10 in tanks and temples dataset.
-Here the link to the project: https://github.com/AIBluefisher/GraphSfM
+Here the link to the project: https://github.com/AIBluefisher/EGSfM
 Since GraphSfM is partially based on (an early) version of OpenMVG and licensed under BSD 3-Clause,
 It should be possible to include this approach in Meshroom to accelerate large scale reconstructions.
