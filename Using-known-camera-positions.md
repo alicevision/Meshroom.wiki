@@ -18,6 +18,8 @@ remove the input connection for the SfM node and paste the path to your new sfm 
 
 in the SfM node settings, activate "Lock Scene Previously reconstructed" and "Force Lock of all Intrinsic camera.."
 
+(It should also be possible to set matchFromKnownCameraPoses attribute to True in the FeatureMatching node, but you need to build meshroom from source to get this fix https://github.com/alicevision/AliceVision/pull/748 )
+
 References:
 #399, #740, #453, #475, #300, #787, #788, #747, #807, #, #721, #725, #829
 
