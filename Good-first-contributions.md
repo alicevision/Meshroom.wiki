@@ -31,8 +31,9 @@ Change absolute paths to relative paths within Meshroom. Same for the Input and 
 # Node to merge 2 meshes :octocat:
 Details: [#473](https://github.com/alicevision/meshroom/issues/473#issuecomment-493772650)
 
-# "advanced" values for choice param in Meshroom.
+# Hide "advanced" values for choice param in Meshroom.
 hide "advanced" values for choice param in Meshroom. Example to hide: sift_ocv
+This could work well with alicevision/meshroom#676 (comment)
 
 # Remeshing & Retopology :octocat:
 Meshroom has its own Remeshing/Simplification nodes. 
