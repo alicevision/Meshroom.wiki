@@ -25,3 +25,5 @@ If you have a path like this on windows: "C:\Users\DEV\AppData\Local\Temp\meshro
 - Sometimes the pipeline is corrupted. Clear the cache for the node (and following nodes) with the error. Sometimes restarting the application / the computer might help. #201
 
 - [check your images](https://github.com/alicevision/meshroom/wiki/Images-cannot-be-imported) for problems 
+
+- Windows 10 stores your Pictures folder in your user profile. You may get problems copying this path. Use another folder and copy the full path.
