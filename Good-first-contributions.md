@@ -31,11 +31,14 @@ Change absolute paths to relative paths within Meshroom. Same for the Input and 
 # Node to merge 2 meshes :octocat:
 Details: [#473](https://github.com/alicevision/meshroom/issues/473#issuecomment-493772650)
 
+# "advanced" values for choice param in Meshroom.
+hide "advanced" values for choice param in Meshroom. Example to hide: sift_ocv
+
 # Remeshing & Retopology :octocat:
 Meshroom has its own Remeshing/Simplification nodes. 
 However, the following packages are more specialized.
 
-https://github.com/wjakob/instant-meshes
+https://github.com/wjakob/instant-meshes [IMPLEMENTED (external)]
 
 MR plugin similar to https://niklasrosenstein.github.io/houdini-library/assets/nr_instant_meshes/ and https://github.com/knekke/blender_addons/blob/master/B28_InstantMeshesRemesh.py https://blenderartists.org/t/add-on-instant-meshes-remesh/1114982
 
