@@ -18,7 +18,7 @@ also set "locked": "0" to "locked": "1"
 Create a new cameras.sfm file with your known camera data in a new folder somewhere.
 
 
-- in the new cameras.sfm completely remove "featuresFolders": [""], "matchesFolders": [""], (leaving this in the sfm file messes up the paths)
+- in the new cameras.sfm completely remove "featuresFolders": [""], "matchesFolders": [""], (leaving this in the sfm file messes up the paths). Make sure your new sfm file uses the correct syntax and you did not miss any quotation marks (...).
 - disconnect CameraInit and FeatureExtraction
 - Input newcameras.sfm in FeatureExtraction
 - make sure the node shows advanced settings (click on ... in the upper right border of the node settings)
