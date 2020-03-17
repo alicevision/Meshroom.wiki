@@ -11,17 +11,17 @@ In most of the cases this is only useful for research.
 
 When creating your own sfm file, remove
 
-`"featuresFolders":... and "matchesFolders":
+`"featuresFolders":... and "matchesFolders": 
+(leaving this in the sfm file messes up the paths).
 
 also set "locked": "0" to "locked": "1"
 
 Create a new cameras.sfm file with your known camera data in a new folder somewhere.
 [Rotation format](https://github.com/alicevision/meshroom/issues/300#issuecomment-573386855)
+Make sure your new sfm file uses the correct syntax and you did not miss any quotation marks (...).
 
-
-- in the new cameras.sfm completely remove "featuresFolders": [""], "matchesFolders": [""], (leaving this in the sfm file messes up the paths). Make sure your new sfm file uses the correct syntax and you did not miss any quotation marks (...).
 - disconnect CameraInit and FeatureExtraction
-- Input newcameras.sfm in FeatureExtraction
+- Input the new cameras.sfm in FeatureExtraction
 - make sure the node shows advanced settings (click on ... in the upper right border of the node settings)
 - in FeatureMatching you can now select "Match from known camera poses" (only in MR2020.x)
 - in StructureFromMotion "Lock Scene previously reconstructed" and "Force Lock of all Intrinsic Camera Parameters"
