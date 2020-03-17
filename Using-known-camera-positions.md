@@ -16,6 +16,7 @@ When creating your own sfm file, remove
 also set "locked": "0" to "locked": "1"
 
 Create a new cameras.sfm file with your known camera data in a new folder somewhere.
+[Rotation format](https://github.com/alicevision/meshroom/issues/300#issuecomment-573386855)
 
 
 - in the new cameras.sfm completely remove "featuresFolders": [""], "matchesFolders": [""], (leaving this in the sfm file messes up the paths). Make sure your new sfm file uses the correct syntax and you did not miss any quotation marks (...).
