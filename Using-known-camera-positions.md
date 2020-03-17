@@ -1,5 +1,8 @@
 WIP (experimental feature)
 
+In most of the cases this is only useful for research.
+
+
 **modifying existing cameras.sfm file**
 
 1) Compute the default pipeline with a set of images to the SFM node.
@@ -14,13 +17,19 @@ also set "locked": "0" to "locked": "1"
 
 Create a new cameras.sfm file with your known camera data in a new folder somewhere.
 
-remove the input connection for the SfM node and paste the path to your new sfm file.
 
-in the SfM node settings, activate "Lock Scene Previously reconstructed" and "Force Lock of all Intrinsic camera.."
+- in the new cameras.sfm completely remove "featuresFolders": [""], "matchesFolders": [""], (leaving this in the sfm file messes up the paths)
+- disconnect CameraInit and FeatureExtraction
+- Input newcameras.sfm in FeatureExtraction
+- make sure the node shows advanced settings (click on ... in the upper right border of the node settings)
+- in FeatureMatching you can now select "Match from known camera poses" (only in MR2020.x)
+- in StructureFromMotion "Lock Scene previously reconstructed" and "Force Lock of all Intrinsic Camera Parameters"
 
-(It should also be possible to set matchFromKnownCameraPoses attribute to True in the FeatureMatching node, but you need to build meshroom from source to get this fix https://github.com/alicevision/AliceVision/pull/748 )
 
-References:
-#399, #740, #453, #475, #300, #787, #788, #747, #807, #, #721, #725, #829
+(to set matchFromKnownCameraPoses attribute to True in the FeatureMatching node, you need to build Meshroom from source with this fix https://github.com/alicevision/AliceVision/pull/748 - [Here is a build for you](https://github.com/natowi/meshroom_external_plugins/releases/download/av-dev2020.0.1/Meshroom2020.0.1a.zip) Does not include latest qtAlicevision or QtOIIO, so no preview of features or models!))
+
+References: latest #829
+
+#399, #740, #453, #475, #300, #787, #788, #747, #807, #, #721, #725, 
 
 (Note: pose and rotation values may change from the 16+ digits after the decimal point)
