@@ -26,7 +26,7 @@ Create a new cameras.sfm file with your known camera data in a new folder somewh
 - in StructureFromMotion "Lock Scene previously reconstructed" and "Force Lock of all Intrinsic Camera Parameters"
 
 
-(to set matchFromKnownCameraPoses attribute to True in the FeatureMatching node, you need to build Meshroom from source with this fix https://github.com/alicevision/AliceVision/pull/748 - [Here is a build for you](https://github.com/natowi/meshroom_external_plugins/releases/download/av-dev2020.0.1/Meshroom2020.0.1a.zip) Does not include latest qtAlicevision or QtOIIO, so no preview of features or models!))
+(to set matchFromKnownCameraPoses attribute to True in the FeatureMatching node, not available yet in the official release. [Here is an unofficial, experimental build for you](https://github.com/natowi/meshroom_external_plugins/releases/download/av-dev2020.0.1/Meshroom2020.0.1a.zip) Does not include latest qtAlicevision or QtOIIO, so no preview of features or models!))
 
 References: latest #829
 
