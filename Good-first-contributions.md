@@ -46,9 +46,11 @@ MR plugin similar to https://niklasrosenstein.github.io/houdini-library/assets/n
 Also: http://bakemyscan.org/ https://github.com/norgeotloic/BakeMyScan
 
 # Estimate disk & ram space
-(*and remaining processing time)
+(*and remaining processing time WIP: https://github.com/alicevision/meshroom/pull/842)
 Details: [#426](https://github.com/alicevision/meshroom/issues/426)
 https://github.com/alicevision/meshroom/pull/778
+
+
 
 #  Visual interface for node statistics #564 
 Add overheat protection for local computations (pause computation for cooldown)
