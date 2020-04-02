@@ -1,4 +1,5 @@
 With the KeyframeSelection node, images can be extracted from videos.
+It supports Sharpness selection and Sparse Distance selection.
 
 In the node settings, click on the (+) icon for Media Paths.
 
