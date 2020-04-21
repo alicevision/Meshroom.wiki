@@ -10,6 +10,8 @@ Open the NVIDia Control Center and go to the left panel 3D Settings / Manage 3D 
 
 For laptops: make sure the NVIDIA GPU is set as primary GPU (sometimes laptops use Intel HD graphics chip to save power)
 
+**More**: https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash
+
 **With FeatureExtraction**
 
 Force CPU extraction disabled (experimental)
