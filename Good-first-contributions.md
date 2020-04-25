@@ -8,7 +8,7 @@ Here is a list of various projects you are welcome to contribute:
 https://github.com/alicevision/meshroom/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature+request%22
 
 # Add file picker to add images :octocat:
-[#461](https://github.com/alicevision/meshroom/issues/461)
+[#461](https://github.com/alicevision/meshroom/issues/461) (pull request: #867)
 
 # Add/Edit Exif info :octocat:
 Manual addition of EXIF data within Meshroom would be a good first contribution, with options for selecting 1 or N specific images, or All images, to apply the data to. https://github.com/alicevision/meshroom/issues/642
