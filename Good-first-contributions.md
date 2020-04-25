@@ -29,6 +29,7 @@ Details: [#268](https://github.com/alicevision/meshroom/issues/268)
 Change absolute paths to relative paths within Meshroom. Same for the Input and Output paths of the nodes [#472](https://github.com/alicevision/meshroom/issues/472)
 
 # Node to merge 2 meshes :octocat:
+https://github.com/alicevision/meshroom/issues/864
 Details: [#473](https://github.com/alicevision/meshroom/issues/473#issuecomment-493772650)
 
 # Hide "advanced" values for choice param in Meshroom.
