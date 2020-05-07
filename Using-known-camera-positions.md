@@ -27,7 +27,7 @@ Make sure your new sfm file uses the correct syntax and you did not miss any quo
 - in StructureFromMotion "Lock Scene previously reconstructed" and "Force Lock of all Intrinsic Camera Parameters"
 
 
-(to set matchFromKnownCameraPoses attribute to True in the FeatureMatching node, not available yet in the official release. (You can use a Snapshot build)
+(matchFromKnownCameraPoses in the FeatureMatching node is not available yet in the 2019 release. (You can use a Snapshot build)
 
 References: latest [#829](https://github.com/alicevision/meshroom/issues/829)
 
