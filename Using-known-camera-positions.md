@@ -27,7 +27,7 @@ Make sure your new sfm file uses the correct syntax and you did not miss any quo
 - in StructureFromMotion "Lock Scene previously reconstructed" and "Force Lock of all Intrinsic Camera Parameters"
 
 
-(to set matchFromKnownCameraPoses attribute to True in the FeatureMatching node, not available yet in the official release. [Here is an unofficial, experimental build for you](https://github.com/natowi/meshroom_external_plugins/releases/download/av-dev2020.0.1/Meshroom2020.0.1a.zip). _It does not include latest qtAlicevision or QtOIIO, so no preview of features or models!_)
+(to set matchFromKnownCameraPoses attribute to True in the FeatureMatching node, not available yet in the official release. (You can use a Snapshot build)
 
 References: latest #829
 
