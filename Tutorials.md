@@ -26,3 +26,7 @@ Presentation of the Meshroom software with a focus on using it for Match Moving.
 Meshroom and Maya
 
 [Photogrammetry - Using a turntable for 3D scanning](https://www.youtube.com/watch?v=nWh51Ipp5Sc)
+
+* Good general Tutorial on capturing images for photogrammetry
+
+https://journalists.org/resources/a-guide-to-photogrammetry-photography/
