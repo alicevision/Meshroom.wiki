@@ -3,6 +3,8 @@ Here is a list of various projects you are welcome to contribute:
 
 :octocat: good first contribution
 
+:star: special
+
 👑 challenging
 
 https://github.com/alicevision/meshroom/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature+request%22
@@ -92,7 +94,9 @@ https://groups.google.com/forum/#!topic/alicevision/DoVpPYzCQz0
 # Line reconstruction :octocat: :star:
 
 It would be great to improve edges on Meshes
-https://github.com/manhofer/Line3Dpp (MPL2) :star:
+
+https://github.com/manhofer/Line3Dpp (MPL2) :star: (Many thanks to manhofer for changing the license)
+
 https://github.com/ySalaun/LineSfM (MPL2&others)
 
 # Optical flow
