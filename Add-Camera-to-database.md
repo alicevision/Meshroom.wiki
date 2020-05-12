@@ -42,6 +42,12 @@ From the manufacturer we get the resolution (8000x6000) and pixel size (0.8μm).
 
 xresolution * μmvalue/1000=mmwidth *that is* 8000 * 0.8/1000=6.4
 
+Lists of commonly used sensors:
+
+https://en.wikipedia.org/wiki/Exmor
+
+https://en.wikipedia.org/wiki/Samsung_CMOS
+
 
 ***
 Contribute to sensor database
