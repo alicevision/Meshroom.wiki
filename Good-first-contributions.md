@@ -97,6 +97,8 @@ It would be great to improve edges on Meshes
 
 https://github.com/manhofer/Line3Dpp (MPL2) :star: (Many thanks to manhofer for changing the license)
 
+https://github.com/abignoli/EdgeGraph3D (GNU) newer
+
 https://github.com/ySalaun/LineSfM (MPL2&others)
 
 # Optical flow
