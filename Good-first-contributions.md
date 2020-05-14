@@ -92,7 +92,7 @@ View and correct and create tie points
 https://groups.google.com/forum/#!topic/alicevision/DoVpPYzCQz0
 
 # Line reconstruction :octocat: :star:
-
+(WIP, internal)
 It would be great to improve edges on Meshes
 
 https://github.com/manhofer/Line3Dpp (MPL2) :star: (Many thanks to manhofer for changing the license)
