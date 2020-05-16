@@ -19,3 +19,7 @@ Do you run Meshroom as admin? If yes, that's the cause. Windows disables drag an
 --
 
 Note: avoid special characters/non-ASCII characters in Meshroom and images file paths ([#209](https://github.com/alicevision/meshroom/issues/209))
+
+--
+
+Windows 10 stores your Pictures folder in your user profile. You may get problems copying this path. Use another folder and copy the full path.
