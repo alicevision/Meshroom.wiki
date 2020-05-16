@@ -51,8 +51,8 @@ https://en.wikipedia.org/wiki/Samsung_CMOS
 
 ***
 Contribute to sensor database
-You can create a Pull request for your AliceVision/src/aliceVision/sensorDB/cameraSensors.db
-When adding may devices, use the AliceVision/src/aliceVision/sensorDB/sensorDatabaseSort.py script to sort the list.
+You can create a Pull request for your [AliceVision/src/aliceVision/sensorDB/cameraSensors.db](https://github.com/alicevision/AliceVision/blob/develop/src/aliceVision/sensorDB/cameraSensors.db)
+When adding may devices, use the [AliceVision/src/aliceVision/sensorDB/sensorDatabaseSort.py](https://github.com/alicevision/AliceVision/blob/develop/src/aliceVision/sensorDB/sensorDatabaseSort.py) script to sort the list.
 
 ***
 
