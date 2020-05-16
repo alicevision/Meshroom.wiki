@@ -1,6 +1,8 @@
 **drag and drop of images does not work** ([#149](https://github.com/alicevision/meshroom/issues/149))
 mouse over the with any photos the cursor is disabled and dropping photos into the viewport has no effect.
 
+- Could also be missing C++ redistributable:If you don’t have it installed already, you need to install the Microsoft Visual C++ Redistributable Package 2015, 2017 and 2019 available on [Microsoft’s Support portal](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads.).
+
 - Do you run Meshroom as admin? If yes, that's the cause. Windows disables drag and drop on applications being run as admin.
 
 - avoid special characters/non-ASCII characters in Meshroom and images file paths ([#209](https://github.com/alicevision/meshroom/issues/209))
