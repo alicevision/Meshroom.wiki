@@ -5,7 +5,9 @@ mouse over the with any photos the cursor is disabled and dropping photos into t
 
 - avoid special characters/non-ASCII characters in Meshroom and images file paths ([#209](https://github.com/alicevision/meshroom/issues/209))
 
-- Windows 10 stores your Pictures folder in your user profile. You may get problems copying this path. Use another folder and copy the full path.
+- Windows 10 stores your Pictures folder in your user profile. You may get problems copying this path (access restrictions). Use another folder and copy the full path.
+
+- remote drives may not work in some cases
 
 --
 
