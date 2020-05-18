@@ -1,5 +1,7 @@
 Things you can check/try:
 
+(you don´t need to do everything, just what might be related to your problem)
+
 - make sure the downloaded Meshroom files are not corrupted (incomplete/interrupted download)
 
 - you have to extract the archive and not just launch it from the zip viewer.
