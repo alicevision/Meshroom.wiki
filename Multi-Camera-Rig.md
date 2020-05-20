@@ -16,11 +16,11 @@ When you drop the _rig sub-folders_ into Meshroom, this constraint will be recog
 
 **Requirements:**
 
-The _serial number_ for each image set are required to be different.
+The EXIF _serial number_ for each image set are required to be different.
 
 Example: 
 
-For a rig with two cameras (Front, Back), images from the front camera are required to have a different _serial number_ than the images from the back camera. 
+For a rig with two cameras (Front, Back), images from the Front camera are required to have a different EXIF _serial number_ than the images from the Back camera. 
 
 
 
