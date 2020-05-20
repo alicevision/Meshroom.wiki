@@ -14,7 +14,7 @@ All images with the same name in different "rig/cameraIndex" folder will be decl
 
 When you drop your images into Meshroom, this constraint will be recognized and you will be able to see it in the `CameraInit` node (see `Rig` and `Rig Sub-Pose` of the `Viewpoints` parameter).
 
-Requirements:
+**Requirements:**
 
 The _serial number_ for each image set are required to be different.
 
