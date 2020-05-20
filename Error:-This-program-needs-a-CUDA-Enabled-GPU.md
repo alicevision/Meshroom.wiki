@@ -1,16 +1,18 @@
 # This error message on a computer _with_ NVIDIA GPU
 
-_[error] This program needs a CUDA-Enabled GPU (with at least compute capability 2.0)_,
+> _[error] This program needs a CUDA-Enabled GPU (with at least compute capability 2.0)_,
+
 but Meshroom _is_ running on a computer with an NVIDIA GPU. 
 
-Solution: update/reinstall your drivers
-Details: [#182](https://github.com/alicevision/meshroom/issues/182) [#197](https://github.com/alicevision/meshroom/issues/197) [#203](https://github.com/alicevision/meshroom/issues/203)
+**Solution**: update/reinstall your drivers
 
-Open the NVIDia Control Center and go to the left panel 3D Settings / Manage 3D Settings. In the right panel use the Program Setting Tab to Add Meshroom. In the Feature List set CUDA - GPUs to All.
+* Open the NVIDia Control Center and go to the left panel 3D Settings / Manage 3D Settings. In the right panel use the Program Setting Tab to Add Meshroom. In the Feature List set CUDA - GPUs to All.
 
-For laptops: make sure the NVIDIA GPU is set as primary GPU (sometimes laptops use Intel HD graphics chip to save power)
+* For laptops: make sure the NVIDIA GPU is set as primary GPU (sometimes laptops use Intel HD graphics chip to save power)
 
-**More**: https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash
+More details: [#182](https://github.com/alicevision/meshroom/issues/182) [#197](https://github.com/alicevision/meshroom/issues/197) [#203](https://github.com/alicevision/meshroom/issues/203)
+
+**Also**: https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash
 
 **With FeatureExtraction**
 
