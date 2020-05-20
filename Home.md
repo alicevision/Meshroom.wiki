@@ -18,9 +18,9 @@ Before posting an issue, check out the [Troubleshooting](https://github.com/alic
 
 For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision) Public mailing list: alicevision@googlegroups.com
 
-alicevision-team@googlegroups.com is the _private_ mailing list. It can be used for questions or content you do not want to share in the public Google Group or on Github. Please do not use this for general questions.
-
 You can also find Meshroom related discussions on [Reddit](https://www.reddit.com/r/photogrammetry/search/?q=meshroom&restrict_sr=1)
+
+alicevision-team@googlegroups.com is the _private_ mailing list. It can be used for questions or content you do not want to share in the public Google Group or on Github. Please do not use this for general questions.
 
 # Bugs/Errors/Problems: 
 Before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems and do some research of your own. 
