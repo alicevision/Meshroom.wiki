@@ -33,7 +33,7 @@ Meshroom can estimate the sensor width.
 Remove _model_ and _make_ info from the metadata (to avoid "not found in db"), import the image to Meshroom then hover over the yellow icon.
 ![est](https://user-images.githubusercontent.com/8138537/61945809-337df900-afa1-11e9-909a-de98bc89b9dc.JPG)
 
-The "Warning: SerialNumber metadata missing (...) is only important when using a camera [Rig](https://github.com/alicevision/meshroom/wiki/Multi-Camera-Rig)
+The "Warning: SerialNumber metadata missing (...) is only important when using a camera [Rig](https://github.com/alicevision/meshroom/wiki/Multi-Camera-Rig) or when using images from different camera models.
 
 ***
 In some cases the pixel size is provided. With the maximum image resolution it can be used to calculate the sensor width. 
