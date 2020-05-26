@@ -11,6 +11,9 @@ Meshroom (software) does not collect or share (personal) data that might be asso
 Meshroom is released under Mozilla Public License Version 2.0.
 The licence agreement can be found here : https://github.com/alicevision/meshroom/blob/develop/LICENSE-MPL2.md
 
+Here you can found a more practical explanation of what you can do with this licence
+https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2)
+
 Note that any modifications of the source code that you might create or to which you might contribute, must be under the terms of this same license.
 
 
