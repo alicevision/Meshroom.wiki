@@ -25,6 +25,8 @@ No, you do not need to give credit to Meshroom for media created with the softwa
 If you like the software you are free to credit it in you work.
 
 
+
+
 - If you use this project (Alicevision) for research, please cite:
 
     P. Moulon, P. Monasse and R. Marlet. Adaptive Structure from Motion with a contrario model estimation. ACCV 2012.
