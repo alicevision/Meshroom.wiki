@@ -10,4 +10,4 @@ Note:
 CUDA 10.2 (Toolkit and NVIDIA driver) is the **last release to support macOS** for developing and running CUDA applications. Support for macOS will not be available starting with the next release of CUDA.
 https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html 
 
-Apple ditched Nvidia support, so most Macs won´t even have a Nvidia GPU.
+Apple ditched Nvidia support, so most Macs don`t have a Nvidia GPU and even NVIDIA eGPUs are not supported.
