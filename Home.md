@@ -38,3 +38,10 @@ please close the issue by selecting the close button in the comment box.
 - [Contributing to AliceVision](https://github.com/alicevision/AliceVision/blob/199a75f52d02cc2ce2a3ff267ae9881cc8ae365b/CONTRIBUTING.md)
 - [Contributor Covenant Code of Conduct](https://github.com/alicevision/AliceVision/blob/a7f70e688a88c91ddf478c956d34c096a458755d/CODE_OF_CONDUCT.md)
 
+# When can we expect the next binary release?
+
+Meshroom will be released when it is ready. A specific release date is not set.
+
+You can check the milestones to see the progress:
+https://github.com/alicevision/AliceVision/milestone/31
+https://github.com/alicevision/meshroom/milestone/10
