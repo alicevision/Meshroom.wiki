@@ -18,6 +18,10 @@ Overall presentation of the photogrammetry practice with Meshroom and detailed p
 
 Presentation of the Meshroom software with a focus on using it for Match Moving.
 
+* [How to use 3D scanning for CAD modeling ](http://lellep.xyz/blog/how-to-use-3d-scanning-for-cad-modeling.html)
+
+Scan of a computer mouse, Google COLAB example.
+
 * [Outdoor photogrammetry](https://eleccelerator.com/outdoor-photogrammetry-adventures/)
 
 * [Outdoor Photogrammetry: How to Take images](https://www.vertexlibrary.com/guide-to-3d-scanning-outdoor-photogrammetry-tips)
