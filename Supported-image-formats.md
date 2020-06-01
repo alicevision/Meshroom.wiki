@@ -38,3 +38,10 @@ Webp (*.webp)
 Zfile (*.zfile)
 
 See: https://github.com/OpenImageIO/oiio/blob/b4e422c5d7a81a0fb7c4a707c851dfbf8d09af25/src/iv/imageviewer.cpp#L57
+
+
+
+----
+Recommendation:
+
+[Does shooting raw or jpg make a difference? (by Peter Falkingham)](https://peterfalkingham.com/2020/05/22/photogrammetry-does-shooting-raw-or-jpg-make-a-difference/)
