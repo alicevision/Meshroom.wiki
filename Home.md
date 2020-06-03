@@ -44,4 +44,4 @@ Meshroom will be released when it is ready. A specific release date is not set.
 
 You can check the milestones to see the progress:
 [AliceVision Milestones](https://github.com/alicevision/AliceVision/milestone/31)
-[Meshroom Milestones](https://github.com/alicevision/meshroom/milestone/10)
+& [Meshroom Milestones](https://github.com/alicevision/meshroom/milestone/10)
