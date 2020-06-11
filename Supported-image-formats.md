@@ -10,6 +10,7 @@ Problem: [Images-cannot-be-imported](https://github.com/alicevision/meshroom/wik
 
 
 OpenImageIO supports reading the following file formats:
+
 #: tested to be not supported in Meshroom
 
 #BMP (*.bmp)
