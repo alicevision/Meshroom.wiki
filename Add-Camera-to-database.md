@@ -28,15 +28,8 @@ _Canon;Canon Digital IXUS 100;6.16;digicamdb_
 
 [Video tutorial](https://www.youtube.com/watch?v=EOc4Utksk2U)
 
-# Good to know
+# Calculate sensor width
 
-Meshroom can estimate the sensor width.
-Remove _model_ and _make_ info from the metadata (to avoid "not found in db"), import the image to Meshroom then hover over the yellow icon.
-![est](https://user-images.githubusercontent.com/8138537/61945809-337df900-afa1-11e9-909a-de98bc89b9dc.JPG)
-
-The "Warning: SerialNumber metadata missing (...) is only important when using a camera [Rig](https://github.com/alicevision/meshroom/wiki/Multi-Camera-Rig) or when using images from different camera models.
-
-***
 In some cases the pixel size is provided. With the maximum image resolution it can be used to calculate the sensor width. 
 
 Example: The Xiaomi Redmi Note 8 uses a [isocell bright gm2](https://www.samsung.com/semiconductor/minisite/isocell/mobile-image-sensors/isocell-bright-gm2/) sensor for the _main camera_.
@@ -45,7 +38,7 @@ From the manufacturer we get the resolution (8000x6000) and pixel size (0.8μm).
 
 [This calculator can be used to calculate the sensor length](https://www.vision-doctor.com/en/camera-calculations/sensor-diagonal-sensor-ratio.html), but basically you can use this formula: 
 
-xresolution * μmvalue/1000=mmwidth *that is* 8000 * 0.8/1000=6.4
+````xresolution * μmvalue/1000=mmwidth```` *that is* ````8000 * 0.8/1000=6.4````
 
 Lists of commonly used sensors:
 
@@ -53,6 +46,13 @@ https://en.wikipedia.org/wiki/Exmor
 
 https://en.wikipedia.org/wiki/Samsung_CMOS
 
+# Good to know
+
+Meshroom can estimate the sensor width.
+Remove _model_ and _make_ info from the metadata (to avoid "not found in db"), import the image to Meshroom then hover over the yellow icon.
+![est](https://user-images.githubusercontent.com/8138537/61945809-337df900-afa1-11e9-909a-de98bc89b9dc.JPG)
+
+The "Warning: SerialNumber metadata missing (...) is only important when using a camera [Rig](https://github.com/alicevision/meshroom/wiki/Multi-Camera-Rig) or when using images from different camera models.
 
 ***
 Contribute to sensor database
