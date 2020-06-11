@@ -28,6 +28,7 @@ _Canon;Canon Digital IXUS 100;6.16;digicamdb_
 
 [Video tutorial](https://www.youtube.com/watch?v=EOc4Utksk2U)
 
+# Good to know
 
 Meshroom can estimate the sensor width.
 Remove _model_ and _make_ info from the metadata (to avoid "not found in db"), import the image to Meshroom then hover over the yellow icon.
