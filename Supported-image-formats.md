@@ -10,31 +10,32 @@ Problem: [Images-cannot-be-imported](https://github.com/alicevision/meshroom/wik
 
 
 OpenImageIO supports reading the following file formats:
+#: tested to be not supported in Meshroom
 
-BMP (*.bmp)
+#BMP (*.bmp)
 Cineon (*.cin)
 Direct Draw Surface (*.dds)
 DPX (*.dpx)
 Field3D (*.f3d)
 FITS (*.fits)
-GIF (*.gif)
+#GIF (*.gif)
 HDR/RGBE (*.hdr)
-ICO (*.ico)
+#ICO (*.ico)
 IFF (*.iff)
 JPEG (*.jpg *.jpe *.jpeg *.jif *.jfif *.jfi)
-JPEG-2000 (*.jp2 *.j2k)
+#JPEG-2000 (*.jp2 *.j2k)
 OpenEXR (*.exr)
 PNG / Portable Network Graphics (*.png)
-PNM / Netpbm (*.pbm *.pgm *.ppm *.pfm)
+#PNM / Netpbm (*.pbm *.pgm *.ppm *.pfm)
 PSD (*.psd *.pdd *.psb)
 Ptex (*.ptex)
 RAW digital camera files (*.crw *.cr2 *.nef *.raf *.dng and others)
 RLA (*.rla)
 SGI (*.sgi *.rgb *.rgba *.bw *.int *.inta)
 Softimage PIC (*.pic)
-Targa (*.tga *.tpic)
+#Targa (*.tga *.tpic)
 TIFF (*.tif *.tiff *.tx *.env *.sm *.vsm)
-Webp (*.webp)
+#Webp (*.webp)
 Zfile (*.zfile)
 
 See: https://github.com/OpenImageIO/oiio/blob/b4e422c5d7a81a0fb7c4a707c851dfbf8d09af25/src/iv/imageviewer.cpp#L57
