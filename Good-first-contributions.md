@@ -239,6 +239,9 @@ https://groups.google.com/forum/#!topic/alicevision/Pd7kwKxfbes
 
 # Real world coordinates
 convert using https://proj.org/about.html
+https://proj4.org
+
+GDAL + CGAL
 
 # Real-time reconstruction using SLAM 👑
 
