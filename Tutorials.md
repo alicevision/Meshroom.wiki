@@ -14,6 +14,8 @@ Overall presentation of the protogrammetry practice with Meshroom.
 
 Overall presentation of the photogrammetry practice with Meshroom and detailed presentation how to do the retolopogy in Blender.
 
+*https://3dwithus.com/photoscan-mobile-phone-camera-photogrammetry*
+
 * [Meshroom Survival Guide](https://www.youtube.com/watch?v=eiEaHLNJJ94) by [Moviola](https://moviola.com)
 
 Presentation of the Meshroom software with a focus on using it for Match Moving.
