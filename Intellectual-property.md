@@ -52,7 +52,7 @@ If you like the software you are free to credit it in you work.
     }
 ````
 
-    M. Jancosek, T. Pajdla. Multi-view reconstruction preserving weakly-supported surfaces. CVPR 2011.
+M. Jancosek, T. Pajdla. Multi-view reconstruction preserving weakly-supported surfaces. CVPR 2011.
 
 ````
     @inproceedings{Jancosek2011,
