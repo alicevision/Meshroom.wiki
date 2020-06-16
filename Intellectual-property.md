@@ -39,6 +39,7 @@ If you like the software you are free to credit it in you work.
 - If you use this project (Alicevision) for research, please cite:
 
     P. Moulon, P. Monasse and R. Marlet. Adaptive Structure from Motion with a contrario model estimation. ACCV 2012.
+
 ````
     @inproceedings{Moulon2012,
       doi = {10.1007/978-3-642-37447-0_20},
