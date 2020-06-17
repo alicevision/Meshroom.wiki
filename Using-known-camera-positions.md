@@ -25,7 +25,7 @@ Make sure your new sfm file uses the correct syntax and you did not miss any quo
 - disconnect CameraInit and FeatureExtraction
 - Input the new cameras.sfm in FeatureExtraction
 - make sure the node shows advanced settings (click on ... in the upper right border of the node settings)
-- in FeatureMatching you can now select "Match from known camera poses" (only in MR2020.x)
+- in FeatureMatching you can now select "Match from known camera poses" (**only in MR2020.x**)
 - in StructureFromMotion "Lock Scene previously reconstructed" and "Force Lock of all Intrinsic Camera Parameters"
 
 
