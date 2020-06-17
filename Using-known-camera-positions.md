@@ -2,7 +2,7 @@ WIP (**experimental feature**)
 
 (matchFromKnownCameraPoses in the FeatureMatching node is not available in the 2019 release. )
 
-In most of the cases this is only useful for research.
+In most of the cases this is only useful for research. If you are looking for a way to improve accuracy: your own calculated camera poses are probably not precise enough. Using previously computed Meshroom sfm files will work though.
 
 
 **modifying existing cameras.sfm file**
