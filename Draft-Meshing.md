@@ -13,5 +13,5 @@ This is the resulting node sequence:
 
 **Quality comparison:**
 
-
+(default reconstruction = with DepthMap)
 ![mesh](https://user-images.githubusercontent.com/8138537/84123762-94d47c80-aa3a-11ea-83ee-482de47f310e.jpg)
