@@ -10,3 +10,8 @@ This is the resulting node sequence:
 ![](https://user-images.githubusercontent.com/32775248/63215416-eb747100-c11d-11e9-8f0b-62b673d284cd.png)
 
 **You should use the HIGH preset on the FeatureExtraction node to get enough density for the Meshing.** See [Reconstruction-parameters](https://github.com/alicevision/meshroom/wiki/Reconstruction-parameters)
+
+**Quality comparison:**
+
+
+![mesh](https://user-images.githubusercontent.com/8138537/84123762-94d47c80-aa3a-11ea-83ee-482de47f310e.jpg)
