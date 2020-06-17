@@ -15,4 +15,4 @@ This is the resulting node sequence:
 
 (default reconstruction = with DepthMap)
 ![mesh](https://user-images.githubusercontent.com/8138537/84123762-94d47c80-aa3a-11ea-83ee-482de47f310e.jpg)
-If you have only a few images, not selecting AKAZE in the SFM node _can_ increase the point cloud density. 
+If you have only a few images, not selecting AKAZE in the SFM node _can_ increase the point cloud density. Adjust Describer Preset in FeatureExtraction if necessary.
