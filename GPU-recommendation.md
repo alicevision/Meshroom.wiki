@@ -1,4 +1,4 @@
-# I don´t have a NVIDIA GPU. Can you recommend one?
+**I don´t have a NVIDIA GPU. Can you recommend one?**
 
 This primarily depends on your budget.
 If you are looking for a used/new GPU, the price range is ~60$-600$.
