@@ -9,7 +9,7 @@ _Known supported file types:_ .mp4, ...
 
 If your output folder is empty, you need to adjust the default settings.
 This can be the case for blurry videos for example where many frames may get dismissed and the min. frames value is too high.
-You can try disabling Use Sparse Distance and Use Sharpness.
+You can try disabling/adjusting Use Sparse Distance and Use Sharpness.
 
 
 ---
