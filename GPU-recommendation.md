@@ -21,7 +21,7 @@ Older models may also have [TDR issues](https://github.com/alicevision/meshroom/
 The following GPUs have been tested by various users and are known to work with Meshroom.
 This list is not complete.
 
-GeForce 840M, GeForce GTX 970, GeForce GTX 980, GeForce GTX 1050Ti, GeForce GTX 1060, GeForce GTX 1070, ...
+GeForce 840M, 2x GeForce GTX 560 Ti, GeForce GTX 970, GeForce GTX 980, GeForce GTX 1050Ti, GeForce GTX 1060, GeForce GTX 1070, ...
 
 https://github.com/alicevision/meshroom/issues/932#issuecomment-640553748
 
