@@ -8,7 +8,7 @@ If you are looking for a used/new GPU, the price range is ~60$-600$.
 
 You can find a list with Compute Capability versions and Nvidia Models [here](https://en.wikipedia.org/wiki/CUDA)
 
-- _If money is an issue_, one of the cheapest and oldest supported graphics cards would be the GeForce GTX 460 with 1GB, 384 Cuda cores and Compute Capability 2.1 from 2011. However it´s only recommended to use such old GPUs if you can´t afford newer ones. (Note: We did not personally test such old GPUs for compatibility. Also the computation time will me longer than with a newer GPU)
+- _If money is an issue_, one of the cheapest and oldest supported graphics cards would be the GeForce GTX 460 with 1GB, 384 Cuda cores and Compute Capability 2.1 from 2011. However it´s only recommended to use such old GPUs if you can´t afford newer ones. (Note: We did not personally test such old GPUs for compatibility. Newer CUDA drivers are probably no longer supported for many older GPUs. Also the computation time will me longer than with a newer GPU)
 
   "Some good cheaper options could be the GTX 650, 660, 750, 760, 950, 960, which should give acceptable performance. While the 500   series meets the minimum CUDA compute capability, it's no longer supported by the latest Nvidia drivers. The 600 series is still   fully supported, but who knows for how much longer." https://github.com/alicevision/meshroom/issues/932#issuecomment-640994597
 
