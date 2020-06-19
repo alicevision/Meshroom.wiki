@@ -3,7 +3,7 @@
 This primarily depends on your budget.
 If you are looking for a used/new GPU, the price range is ~60$-600$.
 
-- The DepthMap node requires a minimum Nvidia Compute Capability version is **2.1**.
+- The DepthMap node requires a minimum Nvidia Compute Capability version is **2.0**.
 - If you want to use GPU Feature Extraction the minimum Compute Capability version is **5.2**.
 
 You can find a list with Compute Capability versions and Nvidia Models [here](https://en.wikipedia.org/wiki/CUDA)
