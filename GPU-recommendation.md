@@ -12,6 +12,8 @@ You can find a list with Compute Capability versions and Nvidia Models [here](ht
 
 "Some good cheaper options could be the GTX 650, 660, 750, 760, 950, 960, which should give acceptable performance. While the 500 series meets the minimum CUDA compute capability, it's no longer supported by the latest Nvidia drivers. The 600 series is still fully supported, but who knows for how much longer." https://github.com/alicevision/meshroom/issues/932#issuecomment-640994597
 
+Older models may also have TDR issues.
+
 - For ~150$ one can get a still decent NVIDIA GeForce GTX 1050Ti (released in 2016) with 4GB, 768 Cuda cores and Compute Capability 6.1 for example) or the better GTX 1060 (used $120-140).
 
 # Tested GPUs
@@ -19,7 +21,7 @@ You can find a list with Compute Capability versions and Nvidia Models [here](ht
 The following GPUs have been tested by various users and are known to work with Meshroom.
 This list is not complete.
 
-GeForce GTX 970, GeForce GTX 980, GeForce GTX 1050Ti, GeForce GTX 1060, GeForce GTX 1070, ...
+GeForce 840M, GeForce GTX 970, GeForce GTX 980, GeForce GTX 1050Ti, GeForce GTX 1060, GeForce GTX 1070, ...
 
 https://github.com/alicevision/meshroom/issues/932#issuecomment-640553748
 
