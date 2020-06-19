@@ -10,9 +10,9 @@ You can find a list with Compute Capability versions and Nvidia Models [here](ht
 
 - If money is an issue, one of the cheapest and oldest supported graphics cards would be the GeForce GTX 460 with 1GB, 384 Cuda cores and Compute Capability 2.1 from 2011. However I would not go for such an old GPU if you don´t have to. (Note: We did not personally test such old GPUs for compatibility. Also the computation time will me longer than with a newer GPU)
 
-"Some good cheaper options could be the GTX 650, 660, 750, 760, 950, 960, which should give acceptable performance. While the 500 series meets the minimum CUDA compute capability, it's no longer supported by the latest Nvidia drivers. The 600 series is still fully supported, but who knows for how much longer." https://github.com/alicevision/meshroom/issues/932#issuecomment-640994597
+  "Some good cheaper options could be the GTX 650, 660, 750, 760, 950, 960, which should give acceptable performance. While the 500   series meets the minimum CUDA compute capability, it's no longer supported by the latest Nvidia drivers. The 600 series is still   fully supported, but who knows for how much longer." https://github.com/alicevision/meshroom/issues/932#issuecomment-640994597
 
-Older models may also have [TDR issues](https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash#depthmap-crash--freeze)
+  Older models may also have [TDR issues](https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash#depthmap-crash--freeze)
 
 - For ~150$ one can get a still decent NVIDIA GeForce GTX 1050Ti (released in 2016) with 4GB, 768 Cuda cores and Compute Capability 6.1 for example) or the better GTX 1060 (used $120-140).
 
