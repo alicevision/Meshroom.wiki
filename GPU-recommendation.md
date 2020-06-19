@@ -15,6 +15,7 @@ You can find a list with Compute Capability versions and Nvidia Models [here](ht
   Older models may also have [TDR issues](https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash#depthmap-crash--freeze)
 
 - For ~150$ one can get a still decent NVIDIA GeForce GTX 1050Ti (released in 2016) with 4GB, 768 Cuda cores and Compute Capability 6.1 for example) or the better GTX 1060 (used $120-140).
+GPUs with Maxwell architecture or newer should work well.
 
 # GPUs of Meshroom users
 
