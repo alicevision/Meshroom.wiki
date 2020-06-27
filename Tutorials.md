@@ -36,3 +36,5 @@ Meshroom and Maya
 * Good general Tutorial on capturing images for photogrammetry
 
 https://journalists.org/resources/a-guide-to-photogrammetry-photography/
+
+https://www.3dscanstore.com/blog/3d-scanning-reflective-objects
