@@ -22,7 +22,7 @@ If you have a path like this on windows: "C:\Users\DEV\AppData\Local\Temp\meshro
 - set your NVIDIA GPU as primary GPU for Meshroom. (NVIDIA Control Panel->Manage 3D Settings)
 
 - Try the Meshroom 2018.1 release; when using windows 7 try the corresponding release
-(Meshroom 2019.1 has some problems with Texturing [#449](https://github.com/alicevision/meshroom/issues/449), DepthMap and some photo datasets which worked in 2018.1 [#409](https://github.com/alicevision/meshroom/issues/409). These problems will be addressed in the next release)
+(Meshroom 2019.1 has some problems with Texturing [#449](https://github.com/alicevision/meshroom/issues/449), DepthMap and some photo datasets which worked in 2018.1 [#409](https://github.com/alicevision/meshroom/issues/409). These problems should be resolved in 2019.2)
 
 - Test Meshroom with the [Monstree](https://github.com/alicevision/dataset_monstree) dataset
 
