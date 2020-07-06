@@ -40,3 +40,5 @@ Meshroom and Maya
 https://journalists.org/resources/a-guide-to-photogrammetry-photography/
 
 https://www.3dscanstore.com/blog/3d-scanning-reflective-objects
+
+Photogrammetry aircraft mission with just a few clicks, Faulhorn 2680m https://www.youtube.com/watch?v=GvZ6j9boXQc
