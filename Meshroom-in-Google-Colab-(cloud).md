@@ -29,9 +29,9 @@ You NEED to change under Runtime->Change Runtime the selector to GPU. Otherwise 
 ![gpu1](https://user-images.githubusercontent.com/8138537/60805184-ac96e700-a17f-11e9-8f1c-534432f88b86.JPG)
 ![gpu2](https://user-images.githubusercontent.com/8138537/60805183-ac96e700-a17f-11e9-8550-85e46c8a0c1f.JPG)
 
-Here is a demo Colab Jupyter [notebook](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4) by [@donmahallem](https://github.com/alicevision/AliceVision/issues/439#issuecomment-509152177).
+[MeshroomColab.ipynb](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)
 
-[Demo 2](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)
+Here is another Colab [notebook](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4) by [@donmahallem](https://github.com/alicevision/AliceVision/issues/439#issuecomment-509152177).
 
 Here you can find a short overview of the [CLI-Parameters](https://github.com/alicevision/AliceVision/wiki/CLI-Parameters)
 
