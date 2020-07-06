@@ -20,16 +20,15 @@ For every 12hrs or so Disk, RAM, VRAM, CPU cache etc data that is on our alloted
 [*](https://colab.research.google.com/drive/151805XTDg--dgHb3-AXJCpnWaqRhop_2#scrollTo=vEWe-FHNDY3E)
 
 ----
+Go to https://colab.research.google.com and login.
 
-Go to https://colab.research.google.com, login and create a new empty python3 notebook.
-([First steps with Colab](https://towardsdatascience.com/fast-ai-lesson-1-on-google-colab-free-gpu-d2af89f53604))
-
-You NEED to change under Runtime->Change Runtime the selector to GPU. Otherwise it won't work!
+You can open this ready to use [MeshroomColab.ipynb](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)
+Before you can compute your own dataset, you NEED to change under Runtime->Change Runtime the selector to GPU. Otherwise it won't work!
 
 ![gpu1](https://user-images.githubusercontent.com/8138537/60805184-ac96e700-a17f-11e9-8f1c-534432f88b86.JPG)
 ![gpu2](https://user-images.githubusercontent.com/8138537/60805183-ac96e700-a17f-11e9-8550-85e46c8a0c1f.JPG)
 
-You can run this ready to use [MeshroomColab.ipynb](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)
+To write your own Colab notebook, read ([First steps with Colab](https://towardsdatascience.com/fast-ai-lesson-1-on-google-colab-free-gpu-d2af89f53604))
 
 Here is another Colab [notebook](https://gist.github.com/donmahallem/22134574382b7bd8a67c1550734fcfc4) by [@donmahallem](https://github.com/alicevision/AliceVision/issues/439#issuecomment-509152177).
 
