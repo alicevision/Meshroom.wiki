@@ -8,7 +8,7 @@ Please contact us if you are successfully building it and are ready to contribut
 To avoid build problems, best use the source code from the 2019.2 release (https://github.com/alicevision/meshroom/archive/v2019.2.0.zip / https://github.com/alicevision/AliceVision/archive/v2.2.0.zip)
 
 
-Note:
+**Note:**
 CUDA 10.2 (Toolkit and NVIDIA driver) is the **last release to support macOS** for developing and running CUDA applications. Support for macOS will not be available starting with the next release of CUDA.
 https://docs.nvidia.com/cuda/cuda-toolkit-release-notes/index.html 
 
