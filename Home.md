@@ -1,5 +1,16 @@
 ![image2](https://raw.githubusercontent.com/alicevision/meshroom/develop/docs/logo/banner-meshroom.png)
 
+# News
+
+Join us at the [**open-source-days**, a virtual conference hosted by the Academy Software Foundation](https://events.linuxfoundation.org/open-source-days/program/schedule/) 
+
+>>Registration is required to attend. [Register here](https://events.linuxfoundation.org/open-source-days/register/)
+Users will be invited to discuss AliceVision, an open source Photogrammetric Computer Vision framework and Meshroom, that allow artists and scientists to customize 3D reconstruction and camera tracking pipelines.
+We will be sharing with the community the latest evolutions of Meshroom: the improvements of the 3D reconstruction and the UI as well as the new HDRI pipeline.
+
+Thursday, August 20 • 9:00am - 10:00am - Pacific Daylight Time (PDT) UTC -7. (Zoom conference)
+
+
 
 # Welcome to the Meshroom wiki!
 
