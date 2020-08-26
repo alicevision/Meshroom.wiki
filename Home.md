@@ -11,6 +11,8 @@ and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/ge
 
 [Chinese Version of the Wiki (2018)](https://github.com/zjbcool/meshroom-wiki-cn/wiki)
 
+**Latest News** https://www.youtube.com/watch?v=oa_FofFYiYo
+
 # How to get help
 
 Before posting an issue, check out the [Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting) page
