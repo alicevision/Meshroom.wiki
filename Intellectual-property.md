@@ -16,7 +16,7 @@ https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2)
 
 Note that any modifications of the source code that you might create or to which you might contribute, must be under the terms of this same license.
 
-**Do I need to give credits?**
+**Do I need to give credits? / Logo / How to cite**
 
 - For media created in Meshroom:
 
