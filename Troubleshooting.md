@@ -4,7 +4,7 @@ Things you can check/try:
 
 - make sure the downloaded Meshroom files are not corrupted (incomplete/interrupted download)
 
-- you have to extract the archive and not just launch it from the zip viewer.
+- you have to _extract the archive_ and not just launch it from the zip viewer.
 If you have a path like this on windows: "C:\Users\DEV\AppData\Local\Temp\meshroom\", you are in the temp folder of the zip viewer. #600
 
 - using remote drives under windows or access restrictions may cause unexpected GUI problems. Place the Meshroom binaries in a directory without special restrictions (If you are not familiar with folder permissions, on windows the "My documents" folder is known to work.)
