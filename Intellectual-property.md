@@ -24,7 +24,7 @@ No, you do not need to give credit to Meshroom for media created with the softwa
 
 If you like the software you are free to credit it in you work.
 
-- If you are enthusiastic about Meshroom and want to give credit (in film credits for example) you may do so. You may use the [Meshroom logo](https://github.com/alicevision/meshroom/tree/develop/docs/logo) ([HQ](https://github.com/alicevision/alicevision.github.io/blob/master/img/meshroom/logo_meshroom.png)). If you use the AliceVision (and not the Meshroom GUI), you may use the [AV logo](https://github.com/alicevision/AliceVision/tree/develop/docs/logo). We´d be happy to hear from you on how you make use of our software. You can post it to https://groups.google.com/forum/#!forum/alicevision
+- If you are enthusiastic about Meshroom and want to give credit (in film credits for example) you may do so. You may use the [Meshroom logo](https://github.com/alicevision/meshroom/tree/develop/docs/logo) ([HQ](https://github.com/alicevision/alicevision.github.io/blob/master/img/meshroom/logo_meshroom.png)). If you use the AliceVision (and not the Meshroom GUI), you may use the [AV logo](https://github.com/alicevision/AliceVision/tree/develop/docs/logo). We´d be happy to hear from you on how you make use of our software. You can post your use case to https://groups.google.com/forum/#!forum/alicevision
 
   **Restriction**: The logo may not be used in any way that suggests that AliceVison/Meshroom is affiliated with, sponsors, approves or endorses you, your organization, your websites, your products or your services, unless such a relationship exists. 
 
