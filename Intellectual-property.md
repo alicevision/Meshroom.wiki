@@ -8,7 +8,7 @@ If you really like Meshroom or even use it commercially, consider becoming a [sp
 
 **What data will you keep and how is it protected?**
 
-Meshroom (software) does not collect or share (personal) data that might be associated with the media used or created by Meshroom. How your data is shared is up to you.
+AliceVision Meshroom (software) does not collect or share (personal) data that might be associated with the media used or created by Meshroom. How your data is shared is up to you.
 
 **Are there any specific license agreements or restrictions for corporate use?**
 
