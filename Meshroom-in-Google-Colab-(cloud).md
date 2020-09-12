@@ -36,3 +36,5 @@ Here you can find a short overview of the [CLI-Parameters](https://github.com/al
 
 
 **If you have written a more sophisticated script, we kindly ask you to share it with the community.**
+
+You can watch a video tutorial here: https://www.youtube.com/watch?v=xcN_UaZUKew
