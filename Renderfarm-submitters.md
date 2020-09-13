@@ -18,6 +18,7 @@ https://materialsproject.github.io/fireworks
 # CGRU / AFANASY
 
 https://github.com/alicevision/meshroom/issues/1039
+https://www.youtube.com/watch?v=OYVZvlXdBsg (reference)
 
 # OpenCue
 
