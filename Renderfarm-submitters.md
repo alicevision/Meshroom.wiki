@@ -38,4 +38,7 @@ https://github.com/sergiy-nazarenko/hafarm/blob/master/slurm_job.schema
 
 slurmFarmSubmitter.py needs to be placed in meshroom/submitters/slurmFarmSubmitter.py
 
+# Amazon S3
+
+reference: https://www.youtube.com/watch?v=_Oqo383uviw
 
