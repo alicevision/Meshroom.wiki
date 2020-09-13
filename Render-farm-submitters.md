@@ -1,8 +1,12 @@
 **WIP**
 
-# RenderMan
+# Pixar RenderMan - Tractor
 
--
+https://renderman.pixar.com/tractor
+https://renderman.pixar.com/forum/download.php
+
+meshroom/submitters/simpleFarmSubmitter.py
+meshroom/submitters/simpleFarmConfig.json
 
 # Fireworks
 
