@@ -1,0 +1,32 @@
+# RenderMan
+
+-
+
+# Fireworks
+
+https://github.com/alicevision/meshroom/pull/81
+https://materialsproject.github.io/fireworks
+
+# CGRU / AFANASY
+
+https://github.com/alicevision/meshroom/issues/1039
+
+# OpenCue
+
+https://github.com/alicevision/meshroom/pull/992
+
+
+# Slurm farm HPC
+
+https://github.com/alicevision/meshroom/issues/357#issuecomment-535851216
+
+- slurm on render farm
+
+Slurm needs bash script to load jobs with specific comments such #SBATCH (https://support.ceci-hpc.be/doc/_contents/QuickStart/SubmittingJobs/SlurmTutorial.html) . 
+
+[slurmFarmSubmitter](https://raw.githubusercontent.com/sergiy-nazarenko/hafarm/0.3.3/scripts/meshroom/submitters/slurmFarmSubmitter.py) converts the Meshroom nodes to those scripts through python + jinja template
+https://github.com/sergiy-nazarenko/hafarm/blob/master/slurm_job.schema
+
+slurmFarmSubmitter.py needs to be placed in meshroom/submitters/slurmFarmSubmitter.py
+
+
