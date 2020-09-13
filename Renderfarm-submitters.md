@@ -8,6 +8,8 @@ https://renderman.pixar.com/forum/download.php
 meshroom/submitters/simpleFarmSubmitter.py
 meshroom/submitters/simpleFarmConfig.json
 
+https://alicevision.org/img/meshroom/renderfarm.png
+
 # Fireworks
 
 https://github.com/alicevision/meshroom/pull/81
