@@ -40,7 +40,11 @@ slurmFarmSubmitter.py needs to be placed in meshroom/submitters/slurmFarmSubmitt
 
 # Amazon Web Services
 
+https://github.com/alicevision/meshroom/wiki/Meshroom-on-AWS
+
 leverage AWS SQS (Simple Queue Service), S3 (Simple Storage Service) and boto https://github.com/boto/boto
+
+to do: submitter
 
 reference: https://www.youtube.com/watch?v=_Oqo383uviw
 
