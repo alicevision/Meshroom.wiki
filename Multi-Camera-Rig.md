@@ -27,3 +27,4 @@ For a rig with two cameras (Front, Back), images from the Front camera are requi
 
 https://github.com/alicevision/meshroom/issues/527
 https://github.com/alicevision/meshroom/issues/905
+https://github.com/alicevision/meshroom/issues/1068
