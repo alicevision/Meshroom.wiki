@@ -46,6 +46,12 @@ https://en.wikipedia.org/wiki/Exmor
 
 https://en.wikipedia.org/wiki/Samsung_CMOS
 
+Sometimes you can guess from the image resolution and a specific feature like BSI the sensor from the wiki list that is likely used in your model.
+
+Example: A smartphone camera with 8MP, 3264 x 2448 Samsung sensor with BSI
+
+In [this list](https://en.wikipedia.org/wiki/Samsung_CMOS)  the only sensor with BSI & 3264 x 2448 is the ISOCELL 4H5 with 1.12 μm.
+
 # Good to know
 
 Meshroom can estimate the sensor width.
