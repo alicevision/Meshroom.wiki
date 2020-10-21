@@ -11,7 +11,7 @@ Problem: [Images-cannot-be-imported](https://github.com/alicevision/meshroom/wik
 
 OpenImageIO supports reading the following file formats:
 
-#: not supported in Meshroom 2019.2 (all formats will be supported in Meshroom 2020.1)
+All formats are now supported in Meshroom 2020.1 (not supported in Meshroom 2019.2)
 
 #BMP (*.bmp)
 Cineon (*.cin)
