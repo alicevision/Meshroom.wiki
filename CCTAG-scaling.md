@@ -14,7 +14,8 @@ Measure the distance between the to Marker centre points. (Best use a distance o
   (The Coord. scale is 100mm per unit. In addition with the _Additional Scale_  (multiplicand) other distances can be set).
   The origin of the coordinate system is set in the centre of the first Marker.
 
-![cctag](https://user-images.githubusercontent.com/8138537/96725470-2f61a680-13b1-11eb-9f2a-81fda6e88e4a.JPG)
+![cctag](https://user-images.githubusercontent.com/8138537/96728148-1a3a4700-13b4-11eb-9caf-a1e4645a23d9.JPG)
+
 
 
 - To apply the correct model orientation use a new _SfMTranform_ node with _Transformation Method_ [manual transformation](https://github.com/alicevision/meshroom/issues/256#issuecomment-709983331) or _Transformation Method_ "From_Single_Camera".
