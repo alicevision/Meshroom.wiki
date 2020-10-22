@@ -24,6 +24,8 @@ https://www.youtube.com/watch?v=OYVZvlXdBsg (reference)
 
 https://github.com/alicevision/meshroom/pull/992
 
+https://www.youtube.com/watch?v=uOi3azKJ3Xs (reference)
+
 
 # Slurm farm HPC
 
