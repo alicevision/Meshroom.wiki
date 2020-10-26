@@ -13,6 +13,8 @@ mouse over the with any photos the cursor is disabled and dropping photos into t
 
 --
 
+**You probably have a corrupted image within the images that you are trying to import.**
+
 The import module from AliceVision has problems parsing corrupted image files.
 Some mobile phone cameras and action cams/small cameras like the CGO3+ from Yuneec produce images which are not valid. Most image viewers and editing software can handle minor inconsistencies. 
 
