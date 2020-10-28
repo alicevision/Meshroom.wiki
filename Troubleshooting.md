@@ -31,3 +31,8 @@ If you have a path like this on windows: "C:\Users\DEV\AppData\Local\Temp\meshro
 - [check your images](https://github.com/alicevision/meshroom/wiki/Images-cannot-be-imported) for problems 
 
 - Windows 10 stores your Pictures folder in your user profile. You may get problems copying this path. Use another folder and copy the full path.
+
+- Install  [Visual Studio 2015, 2017 and 2019](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) to solve the VCOMP140.dll not found error [#840](https://github.com/alicevision/meshroom/issues/840)
+
+- Windows N version (which is used in most Azure VMs) does not contain the [Windows Media Feature Pack](https://www.microsoft.com/en-us/software-download/mediafeaturepack). You need to install it to solve this error "The code execution cannot proceed because MFPlat.DLL was not found."
+[#1108](https://github.com/alicevision/meshroom/issues/1108) 
