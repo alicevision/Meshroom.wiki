@@ -1,4 +1,4 @@
-**WIP** Sorry, there is no tutorial or guide for this at the moment.
+**WIP** Sorry, there is no detailed tutorial or guide for this at the moment.
 Basically you need to set up one of the following Render Farm environments, and create a suitable submitter.
 If the referenced Render Farm Submitter is detected, Meshroom will show an additional button.
 Setting up the environment can be complicated, so it is nothing for the casual user.
