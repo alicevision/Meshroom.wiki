@@ -32,6 +32,14 @@ https://github.com/alicevision/meshroom/pull/992
 https://www.youtube.com/watch?v=uOi3azKJ3Xs (reference)
 https://www.youtube.com/watch?v=Vk-huejruG0 (reference for local setup)
 
+1. Get the Meshroom OpenCue Submitter https://github.com/alicevision/meshroom/pull/992
+2. Place it in the Meshroom Submitters folder
+3. The Meshroom Submitter is using _OpenCue PyOutline_.
+4. Cuebot server with OpenCue database, RQD Render Agents on the target machines, PyCue and PyOutline installed on the primary machine are required.
+https://www.opencue.io/docs/concepts/opencue-overview/
+5. Set up OpenCue as described here: https://www.opencue.io/docs/getting-started/
+
+
 
 # Slurm farm HPC
 
