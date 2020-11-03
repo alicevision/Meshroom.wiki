@@ -26,11 +26,7 @@ https://github.com/alicevision/meshroom/issues/1039
 https://www.youtube.com/watch?v=OYVZvlXdBsg (reference)
 
 # OpenCue
-
-https://github.com/alicevision/meshroom/pull/992
-
-https://www.youtube.com/watch?v=uOi3azKJ3Xs (reference)
-https://www.youtube.com/watch?v=Vk-huejruG0 (reference for local setup)
+[Experimental]
 
 1. Get the Meshroom OpenCue Submitter https://github.com/alicevision/meshroom/pull/992
 2. Place it in the Meshroom Submitters folder
@@ -41,6 +37,10 @@ https://www.opencue.io/docs/concepts/opencue-overview/
 6. RQD can now run a submitted Meshroom Job on the render-farm machines
 
 This can be theoretically be setup in the Google Cloud environment as described here: https://cloud.google.com/solutions/creating-a-render-farm-on-gcp-using-opencue
+
+
+https://www.youtube.com/watch?v=uOi3azKJ3Xs (reference)
+https://www.youtube.com/watch?v=Vk-huejruG0 (reference for local setup)
 
 Note: This has not been tested
 
