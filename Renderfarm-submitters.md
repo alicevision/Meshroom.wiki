@@ -38,6 +38,7 @@ https://www.youtube.com/watch?v=Vk-huejruG0 (reference for local setup)
 4. Cuebot server with OpenCue database, RQD Render Agents on the target machines, PyCue and PyOutline on the primary machine are required to be set up.
 https://www.opencue.io/docs/concepts/opencue-overview/
 5. The process is described here: https://www.opencue.io/docs/getting-started/
+6. RQD can now run a submitted Meshroom Job on the render-farm machines
 
 Note: This has not been tested
 
