@@ -39,6 +39,7 @@ https://www.youtube.com/watch?v=Vk-huejruG0 (reference for local setup)
 https://www.opencue.io/docs/concepts/opencue-overview/
 5. The process is described here: https://www.opencue.io/docs/getting-started/
 
+Note: This has not been tested
 
 
 # Slurm farm HPC
