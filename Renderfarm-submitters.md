@@ -40,6 +40,8 @@ https://www.opencue.io/docs/concepts/opencue-overview/
 5. The process is described here: https://www.opencue.io/docs/getting-started/
 6. RQD can now run a submitted Meshroom Job on the render-farm machines
 
+This can be theoretically be setup in the Google Cloud environment as described here: https://cloud.google.com/solutions/creating-a-render-farm-on-gcp-using-opencue
+
 Note: This has not been tested
 
 
