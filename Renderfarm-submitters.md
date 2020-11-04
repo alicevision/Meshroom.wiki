@@ -9,6 +9,7 @@ There will be a tutorial or guide on this in the future, but for now you are on 
 
 https://renderman.pixar.com/tractor
 https://renderman.pixar.com/forum/download.php
+https://renderman.pixar.com/store
 
 meshroom/submitters/simpleFarmSubmitter.py
 meshroom/submitters/simpleFarmConfig.json
