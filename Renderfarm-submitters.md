@@ -65,6 +65,12 @@ python subprocess module to submit a Slurm sbatch job:
 
 https://github.com/alicevision/meshroom/blob/dev/slurm/meshroom/submitters/slurmSubmitter.py
 
+Details on Slurm:
+
+https://vsoch.github.io/lessons/slurm/ (good overview and tutorials)
+
+https://slurm.schedmd.com/
+
 # Amazon Web Services
 
 https://github.com/alicevision/meshroom/wiki/Meshroom-on-AWS
