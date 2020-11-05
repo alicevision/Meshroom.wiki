@@ -59,6 +59,10 @@ https://github.com/sergiy-nazarenko/hafarm/blob/master/slurm_job.schema
 
 slurmFarmSubmitter.py needs to be placed in meshroom/submitters/slurmFarmSubmitter.py
 
+--
+
+https://github.com/alicevision/meshroom/blob/dev/slurm/meshroom/submitters/slurmSubmitter.py
+
 # Amazon Web Services
 
 https://github.com/alicevision/meshroom/wiki/Meshroom-on-AWS
