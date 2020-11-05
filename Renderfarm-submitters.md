@@ -71,11 +71,11 @@ https://vsoch.github.io/lessons/slurm/ (good overview and tutorials)
 
 https://slurm.schedmd.com/
 
-% https://aws.amazon.com/de/hpc/parallelcluster/ %
+https://aws.amazon.com/de/hpc/parallelcluster/
 
-% https://docs.aws.amazon.com/parallelcluster/latest/ug/schedulers.slurm.html %
+https://docs.aws.amazon.com/parallelcluster/latest/ug/schedulers.slurm.html
 
-% https://cloud.google.com/blog/products/gcp/easy-hpc-clusters-on-gcp-with-slurm %
+https://cloud.google.com/blog/products/gcp/easy-hpc-clusters-on-gcp-with-slurm
 
 # Amazon Web Services
 
