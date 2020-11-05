@@ -59,7 +59,9 @@ https://github.com/sergiy-nazarenko/hafarm/blob/master/slurm_job.schema
 
 slurmFarmSubmitter.py needs to be placed in meshroom/submitters/slurmFarmSubmitter.py
 
---
+---
+
+python subprocess module to submit a Slurm sbatch job:
 
 https://github.com/alicevision/meshroom/blob/dev/slurm/meshroom/submitters/slurmSubmitter.py
 
