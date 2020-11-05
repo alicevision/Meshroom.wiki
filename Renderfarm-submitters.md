@@ -77,6 +77,8 @@ https://docs.aws.amazon.com/parallelcluster/latest/ug/schedulers.slurm.html
 
 https://cloud.google.com/blog/products/gcp/easy-hpc-clusters-on-gcp-with-slurm
 
+https://cloud.google.com/solutions/deploying-slurm-cluster-compute-engine
+
 # Amazon Web Services
 
 https://github.com/alicevision/meshroom/wiki/Meshroom-on-AWS
