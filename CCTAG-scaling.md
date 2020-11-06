@@ -30,3 +30,8 @@ Measure the distance between the to Marker centre points. (Best use a distance o
 - To apply the correct model orientation use a new _SfMTranform_ node with _Transformation Method_ [manual transformation](https://github.com/alicevision/meshroom/issues/256#issuecomment-709983331) or _Transformation Method_ "From_Single_Camera".
 
 - CCTAGs can also be used to align two models using the SFMAlignment node
+
+
+---
+https://groups.google.com/forum/#!topic/alicevision/t4kcSceAFD4
+Similar to https://github.com/alicevision/meshroom/issues/1135
