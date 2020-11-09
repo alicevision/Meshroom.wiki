@@ -50,3 +50,5 @@ https://www.joadhughes.com/blog/my-photogrammetry-setup-and-workflow
 Scanning in the Void - A short video on good turntable setups https://www.youtube.com/watch?v=Il6LVXqSlRg
 
 IT https://360.fluido.tv/course/corso-introduttivo-di-fotogrammetria-con-meshroom/
+
+https://www.youtube.com/watch?v=XAUc831V-Nk
