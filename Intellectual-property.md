@@ -18,7 +18,7 @@ The licence agreement can be found here: https://github.com/alicevision/meshroom
 Here you can find a more practical explanation of what you can do with this licence
 https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2)
 
-Note that any modifications of the source code that you might create or to which you might contribute, must be under the terms of this same license.
+If you make money from or save money by using Meshroom, please consider giving back to the community. You can become a [sponsor](https://github.com/sponsors/alicevision), place a [one-time donation](https://alicevision.org/association/#donate) or contribute code. This will help to maintain and improve AliceVision Meshroom. Thank you.
 
 **Do I need to give credits? / Logo / How to cite**
 
