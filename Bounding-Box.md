@@ -1,5 +1,7 @@
 This feature is now available with the 2020 release.
 
+0) You may want to apply the correct [model orientation](https://github.com/alicevision/meshroom/wiki/Model-orientation) first
+
 1) compute all nodes (at least up to the Meshing node)
 
 2) right-click on the Meshing node and select "Duplicate Nodes from Here"
