@@ -1,4 +1,4 @@
-To apply the correct model orientation use a new SfMTranform node with Transformation Method manual transformation or Transformation Method "From_Single_Camera".
+To apply the correct model orientation use a new SfMTranform node with Transformation Method manual transformation or Transformation Method "From_Single_Camera". You should use a camera that is correctly aligned and oriented.
 
 With the 2020 release you can now manually adjust the orientation of your model.
 
