@@ -1,2 +1,20 @@
 This feature is now available with the 2020 release.
 
+1) compute all nodes
+
+2) right-click on the Meshing node and select "Duplicate Nodes from Here"
+(this is required to avoid the invalidation of the Meshing node, and we need the Mesh as a reference)
+
+![bb1](https://user-images.githubusercontent.com/8138537/98962062-88cb7a00-2506-11eb-8c1b-18de2ae9fb0a.JPG)
+
+3) In the new Meshing node, enable the "Custom Bounding Box" checkbox
+
+4) Double click on the Meshing node to load the Bounding box. It will be visible in the 3D Viewer.
+
+![bb](https://user-images.githubusercontent.com/8138537/98961892-5883db80-2506-11eb-96aa-bb2f53ccf779.JPG)
+
+5) Now you can use the original Meshing node as reference and adjust the Bounding box for the Meshing2 node.
+It is recommended to disable the Bounding Box Gizmo once the Bounding box is positioned to avoid accidentally changes!
+
+6) Compute the duplicated nodes with the adjusted bounding box. Disable the old Meshe/Texture to see your cropped results.
+
