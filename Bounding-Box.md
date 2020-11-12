@@ -3,7 +3,7 @@ This feature is now available with the 2020 release.
 1) compute all nodes (at least up to the Meshing node)
 
 2) right-click on the Meshing node and select "Duplicate Nodes from Here"
-(this is required to avoid the invalidation of the Meshing node, and we need the Mesh as a reference)
+(this is required to avoid the invalidation of the Meshing node. We need the Mesh as a reference to position the Bounding Box later)
 
 ![bb1](https://user-images.githubusercontent.com/8138537/98962062-88cb7a00-2506-11eb-8c1b-18de2ae9fb0a.JPG)
 
