@@ -7,9 +7,9 @@ This feature is now available with the 2020 release.
 
 ![bb1](https://user-images.githubusercontent.com/8138537/98962062-88cb7a00-2506-11eb-8c1b-18de2ae9fb0a.JPG)
 
-3) In the new Meshing node, enable the "Custom Bounding Box" checkbox
+3) In the new Meshing2 node, enable the "Custom Bounding Box" checkbox
 
-4) Double click on the Meshing node to load the Bounding box. It will be visible in the 3D Viewer.
+4) Double click on the Meshing2 node to load the Bounding box. It will be visible in the 3D Viewer.
 
 ![bb](https://user-images.githubusercontent.com/8138537/98961892-5883db80-2506-11eb-96aa-bb2f53ccf779.JPG)
 
