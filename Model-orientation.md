@@ -14,4 +14,8 @@ With the 2020 release you can now manually adjust the orientation of your model.
 
 ![transform-1](https://user-images.githubusercontent.com/8138537/96251681-19b74000-0fb1-11eb-8bcc-7685befce2db.JPG)
 
+**OR**
+
+![sfmt2](https://user-images.githubusercontent.com/8138537/97085292-eca40680-161c-11eb-8961-12c02cd5c065.JPG)
+
 https://github.com/alicevision/meshroom/issues/256#issuecomment-709983331
