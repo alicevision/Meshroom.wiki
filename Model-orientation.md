@@ -13,3 +13,5 @@ With the 2020 release you can now manually adjust the orientation of your model.
 (The SfmTransform node can be placed after the StructureFromMotion node (output) and the Meshing node (output).)
 
 ![transform-1](https://user-images.githubusercontent.com/8138537/96251681-19b74000-0fb1-11eb-8bcc-7685befce2db.JPG)
+
+https://github.com/alicevision/meshroom/issues/256#issuecomment-709983331
