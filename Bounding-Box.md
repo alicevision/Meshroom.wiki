@@ -16,5 +16,7 @@ This feature is now available with the 2020 release.
 5) Now you can use the original Meshing node as reference and adjust the Bounding box for the Meshing2 node.
 It is recommended to disable the Bounding Box Gizmo once the Bounding box is positioned to avoid accidentally changes!
 
-6) Compute the duplicated nodes with the adjusted bounding box. Disable the old Meshe/Texture to see your cropped results.
+6) Compute the duplicated nodes with the adjusted bounding box. Disable the old Mesh to see your cropped results.
+
+![bb3](https://user-images.githubusercontent.com/8138537/98962771-40608c00-2507-11eb-917e-52a9b2f0cb70.JPG)
 
