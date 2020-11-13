@@ -4,9 +4,8 @@ With the 2020 release you can now manually adjust the orientation of your model.
 
 1) add a SfmTransform node
 
-2) change the mode to manual & compute the node
-
-3) double click on the SfmTransform node to load the pointscloud it in the 3D viewer
+2) change the mode to manual and double click on the SfmTransform node to load the pointscloud it in the 3D viewer
+(if this does not work compute the node first)
 
 4) click on the 3D gizmo icon
 
