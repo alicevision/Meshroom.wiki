@@ -38,3 +38,22 @@ Here you can find a short overview of the [CLI-Parameters](https://github.com/al
 **If you have written a more sophisticated script, we kindly ask you to share it with the community.**
 
 You can watch a video tutorial here: https://www.youtube.com/watch?v=xcN_UaZUKew
+
+---
+
+Here is a workflow shared by @vinayadatta
+
+This solution was tested on **Google Colab** using a script from [AB3D-Studio](https://github.com/ab3d-studio/colab-notebooks). Download the _"RunMeshroom.ipynb"_ script file. You can check out the YouTube tutorial [here](https://youtu.be/xcN_UaZUKew) for the complete setup.
+
+**Steps:**
+1. Open your local Meshroom GUI and set up all the nodes and their parameters as per your desired requirements.
+2. Save your file as _MyMESH.mg_ and copy it to your Google Drive (My Drive/Documents for example).
+3. Open Google Colab, upload the notebook script _"RunMeshroom.ipynb"_ and follow the instructions to mount your google drive.
+4. Copy your input files to your folder in Google Drive.
+5. Copy the file paths of _MyMesh.mg_ and your input files from Colab and replace all the file paths inside your _MyMesh.mg_ file. You might have to be careful while doing this. Make sure you have completely replaced all the local paths to the Colab's reference paths. For example inputs > _path: "C:\Users\USER_NAME\Documents\"_ to _path: "/content/drive/My Drive/Documents/"_.
+6. If you haven't set a custom output folder in your Publish Node, the output is saved in the default cache folder.
+
+7. Now run this command under 'Meshing' after you have performed the above steps correctly:
+`!./meshroom/Meshroom-2020.1.0/meshroom_compute --forceCompute /content/drive/My Drive/Documents/MyMesh.mg`
+
+https://github.com/alicevision/meshroom/issues/851#issuecomment-727176535
