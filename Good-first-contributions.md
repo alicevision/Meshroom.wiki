@@ -282,3 +282,7 @@ The reconstruction system, named i23dMVS, ranks in the top 10 in tanks and templ
 Here the link to the project: https://github.com/AIBluefisher/EGSfM
 Since GraphSfM is partially based on (an early) version of OpenMVG and licensed under BSD 3-Clause,
 It should be possible to include this approach in Meshroom to accelerate large scale reconstructions.
+
+
+---
+Polarimetric Multi-View Stereo http://alumni.media.mit.edu/~shiboxin/files/Cui_CVPR17.pdf
