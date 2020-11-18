@@ -208,6 +208,8 @@ https://github.com/moon-wreckers/vive_tracker
 
 WIP https://vimeo.com/411076799
 
+https://github.com/alicevision/meshroom/issues/928
+
 https://en.wikipedia.org/wiki/Photometric_stereo
 
 
