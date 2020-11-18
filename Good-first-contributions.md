@@ -204,6 +204,12 @@ vive-diy-position-sensor: Code & schematics for position tracking sensor using H
 HTC Vive Tracker Node for ROS 
 https://github.com/moon-wreckers/vive_tracker
 
+# Photometric_stereo
+
+WIP https://vimeo.com/411076799
+
+https://en.wikipedia.org/wiki/Photometric_stereo
+
 
 
 # Orthoimage support
