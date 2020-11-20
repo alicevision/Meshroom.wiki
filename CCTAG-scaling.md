@@ -1,6 +1,11 @@
 CCTAGs can now be used to scale a model. (MR v.2020)
 
-Note on CCTAG Markers: cctag ids go from 0-31 https://github.com/alicevision/CCTag/issues/141
+**Notes on CCTAG Markers:** 
+- cctag 3 markers https://github.com/alicevision/CCTag/tree/develop/markersToPrint
+  note that cctag ids go from 0-31 https://github.com/alicevision/CCTag/issues/141 so 00001.pdf = cctag id 0
+- cctag generator https://github.com/alicevision/CCTag/tree/develop/markersToPrint/generators
+- cctag usage https://cctag.readthedocs.io/en/doc-first/markers/markers.html
+
 
 - Place two markers in your scene and capture the dataset (you should know the two marker IDs, as they can not be shown in the GUI at the moment)
 Measure the distance between the to Marker centre points. (Best use a distance of 10, 20,..., 100, ... mm)
