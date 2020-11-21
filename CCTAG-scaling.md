@@ -68,8 +68,11 @@ In the FromMarker settings you now set the XYZ coordinates for the markers. Sinc
 clockwise (id0-3)
 
 id0 -> X1 Y0 Z1
+
 id1 -> X-1 Y0 Z1
+
 id2 -> X-1 Y0 Z-1
+
 id3 -> X1 Y0 Z-1
 
 This will place the object in the middle of the area surrounded by the four cctags in the centre of the coordinate system.
