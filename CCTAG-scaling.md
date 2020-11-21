@@ -57,7 +57,8 @@ It is recommended to print markers with centre point and id or manually add the 
 
 3D viewer axis: x=red y=green z=blue line=positive direction
 
-For this to work the CCTAG markers need to be positioned in a known distance.
+For the scaling and orientation to work, the CCTAG markers need to be positioned in a known distance.
+
 Example for four markers on a paper sheet:
 
 cctag3: id0, id1, id2, id3, placed in a square with an equal distance of 100mm
