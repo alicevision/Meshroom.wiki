@@ -55,11 +55,9 @@ It is required to select CCTAG describer in FeatureExtration, FeatureMatching an
 At the moment it is not possible to display the marker ID in the Meshroom GUI.
 It is recommended to print markers with centre point and id or manually add the marker id on the paper as reference.
 
-3D viewer axis: x=red y=green z=blue line=positive direction
-
 For the scaling and orientation to work, the CCTAG markers need to be positioned in a known distance.
 
-Example for four markers on a paper sheet:
+Example for four markers on a paper sheet, placed in a square, clockwise, with object of interest in the middle:
 
 cctag3: id0, id1, id2, id3, placed in a square with an equal distance of 100mm
 
@@ -74,5 +72,7 @@ id1 -> X-1 Y0 Z1
 id2 -> X-1 Y0 Z-1
 
 id3 -> X1 Y0 Z-1
+
+(3D viewer axis: x=red y=green z=blue line=positive direction)
 
 This will place the object in the middle of the area surrounded by the four cctags in the centre of the coordinate system.
