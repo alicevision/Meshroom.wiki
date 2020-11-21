@@ -76,3 +76,5 @@ id3 -> X1 Y0 Z-1
 (3D viewer axis: x=red y=green z=blue line=positive direction)
 
 This will place the object in the middle of the area surrounded by the four cctags in the centre of the coordinate system.
+
+![cctag222](https://user-images.githubusercontent.com/8138537/99889290-e7ee6480-2c53-11eb-92b0-8ca3b25c652d.JPG)
