@@ -43,3 +43,32 @@ Measure the distance between the to Marker centre points. (Best use a distance o
 ---
 https://groups.google.com/forum/#!topic/alicevision/t4kcSceAFD4
 Similar to https://github.com/alicevision/meshroom/issues/1135
+
+---
+
+**Using multiple markers for scaling and orientation**
+
+It is possible to use multiple markers for orientation and scaling. This is for advanced users.
+
+It is required to select CCTAG describer in FeatureExtration, FeatureMatching and StructureFromMotion.
+
+At the moment it is not possible to display the marker ID in the Meshroom GUI.
+It is recommended to print markers with centre point and id or manually add the marker id on the paper as reference.
+
+3D viewer axis: x=red y=green z=blue line=positive direction
+
+For this to work the CCTAG markers need to be positioned in a known distance.
+Example for four markers on a paper sheet:
+
+cctag3: id0, id1, id2, id3, placed in a square with an equal distance of 100mm
+
+In the FromMarker settings you now set the XYZ coordinates for the markers. Since the markers are placed on a flat paper, placed on a desk, the workplane is the XZ plane, therefore Y=0
+
+clockwise (id0-3)
+
+id0 -> X1 Y0 Z1
+id1 -> X-1 Y0 Z1
+id2 -> X-1 Y0 Z-1
+id3 -> X1 Y0 Z-1
+
+This will place the object in the middle of the area surrounded by the four cctags in the centre of the coordinate system.
