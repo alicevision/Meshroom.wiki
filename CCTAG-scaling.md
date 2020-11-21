@@ -49,8 +49,8 @@ Similar to https://github.com/alicevision/meshroom/issues/1135
 **Using multiple markers for scaling and orientation**
 
 It is possible to use multiple markers for orientation and scaling. This is for advanced users.
-
-It is required to select CCTAG describer in FeatureExtration, FeatureMatching and StructureFromMotion.
+Before you try this, make sure the reconstruction works with the default graph. Then enable CCTAG3 on all required nodes:
+CCTAG describer in FeatureExtration, FeatureMatching, StructureFromMotion and SFMTransform. Check in the Feature viewer that enough CCTAG markers are detected. You may need to set FeatureExtraction to High or Ultra in difficult scenes.
 
 At the moment it is not possible to display the marker ID in the Meshroom GUI.
 It is recommended to print markers with centre point and id or manually add the marker id on the paper as reference.
