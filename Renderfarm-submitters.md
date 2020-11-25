@@ -89,3 +89,8 @@ to do: submitter
 
 reference: https://www.youtube.com/watch?v=_Oqo383uviw
 
+# Autodesk Backburner
+
+Untested. Starting point: https://www.jigsaw24.com/articles/use-backburner-to-queue-renders-from-non-autodesk-software
+
+
