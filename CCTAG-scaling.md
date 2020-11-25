@@ -79,3 +79,14 @@ id3 -> X1 Y0 Z-1
 This will place the object in the middle of the area surrounded by the four cctags in the centre of the coordinate system.
 
 ![cctag222](https://user-images.githubusercontent.com/8138537/99889290-e7ee6480-2c53-11eb-92b0-8ca3b25c652d.JPG)
+
+
+---------
+**Improve CCTAG detection**
+
+As the CCTag encodes a unique ID, avoid the geometric validation on the FeatureMatching by using a different FeatureMatching node to perform the matching of the CCTags on which you could disable the geometric validation.
+Then connect the output of the 2 FeatureMatching nodes (one with CCTag and the other one with SIFT&AKAZE) on the input of the StructureFromMotion node. (https://groups.google.com/g/alicevision/c/t4kcSceAFD4)
+
+![cctag44](https://user-images.githubusercontent.com/8138537/100210775-a851a200-2f0b-11eb-9802-48a5a8a3825c.jpg)
+
+
