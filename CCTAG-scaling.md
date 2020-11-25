@@ -88,5 +88,5 @@ As the CCTag encodes a unique ID, avoid the geometric validation on the FeatureM
 Then connect the output of the 2 FeatureMatching nodes (one with CCTag and the other one with SIFT&AKAZE) on the input of the StructureFromMotion node. (https://groups.google.com/g/alicevision/c/t4kcSceAFD4)
 
 ![cctag44](https://user-images.githubusercontent.com/8138537/100210775-a851a200-2f0b-11eb-9802-48a5a8a3825c.jpg)
-
+(Create a new node or duplicate the existing node)
 
