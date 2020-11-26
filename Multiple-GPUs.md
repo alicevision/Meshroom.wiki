@@ -12,3 +12,11 @@ Adding the older GPU will not speed up rebuilding.
 #244
 
 https://github.com/alicevision/meshroom/issues/644
+
+Q: We have multi-GPU render machines (4 GPU max). I've been looking online but don't see a way to make use of all four in one machine.
+
+You could change the chunk size of the DepthMap node. It's good to have small chunks on renderfarm to compute across many machines but it should be bigger if you have multiple GPUs on each machine.
+It's here, blockSize is 3 by default (so we compute 3 depth maps per chunk which is quite bad if you have 2 GPUs..):
+https://github.com/alicevision/meshroom/blob/develop/meshroom/nodes/aliceVision/DepthMap.py#L10
+
+https://groups.google.com/g/alicevision/c/fAKsrSEcbxE
