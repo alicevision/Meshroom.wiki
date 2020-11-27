@@ -9,7 +9,7 @@ In most of the cases using known camera positions is only useful for research. I
 
 1) Compute the default pipeline with a set of images to the SFM node.
 2) Open the SFM node folder
-3) Inspect the cameras.sfm file (you can compare it to the cameraInit.sfm to see what lines need to be added with your known camera positions.) Create a new cameras.sfm file with your known camera data in a new folder somewhere.
+3) Inspect the cameras.sfm file (you can compare it to the cameraInit.sfm to see what lines need to be added with your known camera positions.) **Create a new cameras.sfm file with your known camera data** in a new folder somewhere.
 
 When creating your own sfm file, remove
 
