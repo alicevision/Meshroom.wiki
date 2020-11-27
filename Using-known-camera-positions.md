@@ -1,4 +1,4 @@
-WIP (**experimental feature**)
+WIP (**experimental feature, don´t expect it to work right away. Some tinkering is required.**)
 
 (matchFromKnownCameraPoses in the FeatureMatching node is not available in the 2019 release. )
 
