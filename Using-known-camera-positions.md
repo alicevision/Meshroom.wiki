@@ -28,6 +28,7 @@ Make sure your new sfm file uses the correct syntax and you did not miss any quo
 - in _FeatureMatching_ you can now select "Match from known camera poses" (**only in MR2020.x**)
 - in _StructureFromMotion_ "Lock Scene previously reconstructed" and "Force Lock of all Intrinsic Camera Parameters"
 
+![knownc](https://user-images.githubusercontent.com/8138537/100478293-ff619d80-30ea-11eb-83d5-c54c52b01cbb.jpg)
 
 
 
