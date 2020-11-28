@@ -32,7 +32,7 @@ Make sure your new sfm file uses the correct syntax and you did not miss any quo
 
 
 
-References: latest [#829](https://github.com/alicevision/meshroom/issues/829)
+References: latest [#829](https://github.com/alicevision/meshroom/issues/829) [#1167](https://github.com/alicevision/meshroom/issues/1167)
 
 [#399](https://github.com/alicevision/meshroom/issues/399), [#740](https://github.com/alicevision/meshroom/issues/740), [#453](https://github.com/alicevision/meshroom/issues/453), [#475](https://github.com/alicevision/meshroom/issues/475), [#300](https://github.com/alicevision/meshroom/issues/300), [#787](https://github.com/alicevision/meshroom/issues/787), [#788](https://github.com/alicevision/meshroom/issues/788), [#747](https://github.com/alicevision/meshroom/issues/747), [#807](https://github.com/alicevision/meshroom/issues/807), [#721](https://github.com/alicevision/meshroom/issues/721), [#725](https://github.com/alicevision/meshroom/issues/725), 
 [#1128](https://github.com/alicevision/meshroom/issues/1128)
