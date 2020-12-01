@@ -57,3 +57,7 @@ This solution was tested on **Google Colab** using a script from [AB3D-Studio](h
 `!./meshroom/Meshroom-2020.1.0/meshroom_compute --forceCompute /content/drive/My Drive/Documents/MyMesh.mg`
 
 https://github.com/alicevision/meshroom/issues/851#issuecomment-727176535
+
+**How to save Meshroom files of Google Colab, so you can run it afterwards (the 12 hour time limit)**
+
+https://github.com/alicevision/meshroom/issues/767#issuecomment-736286949
