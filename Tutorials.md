@@ -52,3 +52,5 @@ Scanning in the Void - A short video on good turntable setups https://www.youtub
 IT https://360.fluido.tv/course/corso-introduttivo-di-fotogrammetria-con-meshroom/
 
 https://www.youtube.com/watch?v=XAUc831V-Nk
+
+Structure from Motion (SfM) Photogrammetry Field Methods Manual for Students https://d32ogoqmya1dw8.cloudfront.net/files/getsi/teaching_materials/high-rez-topo/sfm_field_methods_manual.v2.pdf
