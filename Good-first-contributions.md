@@ -38,6 +38,10 @@ Details: [#473](https://github.com/alicevision/meshroom/issues/473#issuecomment-
 hide "advanced" values for choice param in Meshroom. Example to hide: sift_ocv
 This could work well with alicevision/meshroom#676 (comment)
 
+# Camera calibration Lensefun 
+
+We could use the existing Lensefun database to get the distortion parameters for over 1000 lenses. The database is licensed under CC_BY-SA_3.0 and could be integrated similar to the sensor database. https://github.com/lensfun/lensfun https://wilson.bronger.org/lensfun_coverage.html
+
 # Remeshing & Retopology :octocat:
 
 WIP https://github.com/alicevision/meshroom/issues/774
