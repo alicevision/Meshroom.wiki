@@ -41,6 +41,7 @@ This could work well with alicevision/meshroom#676 (comment)
 # Camera calibration Lensefun 
 
 We could use the existing Lensefun database to get the distortion parameters for over 1000 lenses. The database is licensed under CC_BY-SA_3.0 and could be integrated similar to the sensor database. https://github.com/lensfun/lensfun https://wilson.bronger.org/lensfun_coverage.html
+(dropped 2016 https://github.com/alicevision/AliceVision/issues/10)
 
 # Remeshing & Retopology :octocat:
 
