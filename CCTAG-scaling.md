@@ -32,7 +32,7 @@ Measure the distance between the to Marker centre points. (Best use a distance o
   (The Coord. scale is 100mm per unit. In addition with the _Additional Scale_  (multiplicand) other distances can be set).
   The origin of the coordinate system is set in the centre of the first Marker.
 
-![cctag](https://user-images.githubusercontent.com/8138537/104477557-89919280-55c1-11eb-976d-aff352f6c57a.JPG)
+![cctag](https://user-images.githubusercontent.com/8138537/96728148-1a3a4700-13b4-11eb-9caf-a1e4645a23d9.JPG)
 
 
 
