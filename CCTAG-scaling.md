@@ -9,7 +9,7 @@ CCTAGs can now be used to scale a model. (MR v.2020)
 
 
 **CCTAG scaling**
-- Place two markers in your scene and capture the dataset (you should know the two marker IDs, as they can not be shown in the GUI at the moment)
+- Place _two_ markers in your scene and capture the dataset (you should know the two marker IDs, as they can not be shown in the GUI at the moment)
 Measure the distance between the to Marker centre points. (Best use a distance of 10, 20,..., 100, ... mm)
 
 - Enable the DescriberType "CCTAG (3)" in _FeatureExtraction_ (Do not disable SIFT here, it is still required)
