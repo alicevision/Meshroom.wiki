@@ -32,7 +32,7 @@ Measure the distance between the to Marker centre points. (Best use a distance o
   (The Coord. scale is 100mm per unit. In addition with the _Additional Scale_  (multiplicand) other distances can be set).
   The origin of the coordinate system is set in the centre of the first Marker.
 
-![cctag](https://user-images.githubusercontent.com/8138537/96728148-1a3a4700-13b4-11eb-9caf-a1e4645a23d9.JPG)
+![cctag](https://user-images.githubusercontent.com/8138537/104477557-89919280-55c1-11eb-976d-aff352f6c57a.JPG)
 
 
 
@@ -62,7 +62,7 @@ Example for four markers on a paper sheet, placed in a square, clockwise, with o
 
 cctag3: id0, id1, id2, id3, placed in a square with an equal distance of 200mm
 
-In the FromMarker settings you now set the XYZ coordinates for the markers. Since the markers are placed on a flat paper, placed on a desk, the workplane is the XZ plane, therefore Y=0
+In the FromMarker settings you now set the XYZ coordinates for the markers. Since the markers are placed on a flat paper, placed on a desk, **the workplane is the XZ plane**, therefore Y=0
 
 clockwise (id0-3)
 
@@ -75,6 +75,9 @@ id2 -> X-1 Y0 Z-1
 id3 -> X1 Y0 Z-1
 
 (3D viewer axis: x=red y=green z=blue line=positive direction)
+
+![cct](https://user-images.githubusercontent.com/8138537/104478342-74693380-55c2-11eb-9838-ffd60d5e965d.jpg)
+
 
 This will place the object in the middle of the area surrounded by the four cctags in the centre of the coordinate system.
 
