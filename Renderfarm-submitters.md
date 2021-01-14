@@ -97,3 +97,13 @@ Untested. Starting point: https://www.jigsaw24.com/articles/use-backburner-to-qu
 
 It means that an instance is planning to compute this node.
 For instance, if you open multiple Meshroom on the same files (usually from multiple machines sharing a storage). It is important when you submit a job on a renderfarm that will manage the scheduling on multiple machines. (https://github.com/alicevision/meshroom/issues/1165#issuecomment-733601561)
+
+
+---
+
+Other Render Managers to evaluate: 
+
+https://coalition.readthedocs.io/en/latest/
+https://www.flamenco.io/
+https://prism-pipeline.com/pandora/
+https://github.com/chadmv/plow
