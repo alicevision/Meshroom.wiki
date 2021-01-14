@@ -23,8 +23,11 @@ https://materialsproject.github.io/fireworks
 
 # CGRU / AFANASY
 
+No MR submitter so far...
+
 https://github.com/alicevision/meshroom/issues/1039
 https://www.youtube.com/watch?v=OYVZvlXdBsg (reference)
+http://ramellij.blogspot.com/2015/06/how-to-build-open-source-renderfarm.html
 
 # OpenCue
 [Experimental]
