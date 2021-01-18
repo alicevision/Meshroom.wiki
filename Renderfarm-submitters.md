@@ -53,7 +53,7 @@ Note: This has not been tested
 
 https://github.com/alicevision/meshroom/issues/357#issuecomment-535851216
 
-- slurm on render farm
+- slurm on High-Performance-Computing-Cluster / render farm
 
 Slurm needs bash script to load jobs with specific comments such #SBATCH (https://support.ceci-hpc.be/doc/_contents/QuickStart/SubmittingJobs/SlurmTutorial.html) . 
 
