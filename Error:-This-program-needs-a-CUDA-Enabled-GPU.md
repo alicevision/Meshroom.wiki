@@ -1,6 +1,8 @@
+Note: Meshroom 2020 requires at least compute capability 3. Take a look at this table to find your device https://en.wikipedia.org/wiki/CUDA
+
 # This error message on a computer _with_ NVIDIA GPU
 
-> _[error] This program needs a CUDA-Enabled GPU (with at least compute capability 2.0)_,
+> _[error] This program needs a CUDA-Enabled GPU (with at least compute capability 3.0)_,
 
 but Meshroom _is_ running on a computer with an NVIDIA GPU. 
 
