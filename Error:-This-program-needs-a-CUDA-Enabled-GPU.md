@@ -1,4 +1,4 @@
-Note: Meshroom 2020 requires at least compute capability 3. Take a look at this table to find your device https://en.wikipedia.org/wiki/CUDA
+Meshroom 2020 requires at least compute capability 3 (built with [CUDA SDK 10](https://en.wikipedia.org/wiki/CUDA#GPUs_supported)).  Take a look at this table to find your device https://en.wikipedia.org/wiki/CUDA. Otherwise you can use Meshroom 2019 which requires compute capability 2.
 
 # This error message on a computer _with_ NVIDIA GPU
 
