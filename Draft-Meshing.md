@@ -17,4 +17,5 @@ This is the resulting node sequence:
 Default reconstruction = with DepthMap  
 ![mesh](https://user-images.githubusercontent.com/8138537/99301114-c2292000-284d-11eb-9377-2ee6637bc0fa.jpg)
 
+Check draft reconstruction with the [41 images dataset](https://github.com/alicevision/dataset_monstree/tree/master/full) : https://skfb.ly/6YsKH  
 If you have only a few images, not selecting AKAZE in the SFM node _can_ increase the point cloud density. Adjust Describer Preset in FeatureExtraction if necessary.
