@@ -48,6 +48,7 @@ Read https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html
 
 On Debian installing nvidia-cuda-dev is known to work: https://github.com/alicevision/meshroom/issues/624#issuecomment-549392265
 
+On Ubuntu, installing `sudo ubuntu-drivers autoinstall` is know to work (tested on fresh Ubuntu 20 LTS)
 
 
 # Run Meshroom in the cloud
