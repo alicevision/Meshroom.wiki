@@ -1,4 +1,4 @@
-As of version 2019.1.0 of meshroom, it is possible to do a reconstruction without using the Depthmap node ([depthmap requires CUDA](https://github.com/alicevision/meshroom/wiki/Error:-This-program-needs-a-CUDA-Enabled-GPU)). It is much faster than depth map but the resulting mesh is low quality, so it is still recommended that the depthmap is used to generate the mesh if possible. 
+As of version 2019.1.0 of meshroom, it is possible to do a reconstruction without using the Depthmap node and thus without the need to use a Nvidia graphic card ([depthmap requires CUDA](https://github.com/alicevision/meshroom/wiki/Error:-This-program-needs-a-CUDA-Enabled-GPU)). It is much faster than depth map but the resulting mesh is low quality, so it is still recommended that the depthmap is used to generate the mesh if possible. 
 
 To set up the node sequence for draft meshing do the following:
 1. Delete the nodes `PrepareDenseScene`, `Depthmap` and `DepthmapFilter`
@@ -13,7 +13,8 @@ This is the resulting node sequence:
 
 **Quality comparison:**
 
-(default reconstruction = with DepthMap)
+[Monstree dataset](https://github.com/alicevision/dataset_monstree)  
+Default reconstruction = with DepthMap  
 ![mesh](https://user-images.githubusercontent.com/8138537/99301114-c2292000-284d-11eb-9377-2ee6637bc0fa.jpg)
 
 If you have only a few images, not selecting AKAZE in the SFM node _can_ increase the point cloud density. Adjust Describer Preset in FeatureExtraction if necessary.
