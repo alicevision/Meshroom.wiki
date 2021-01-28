@@ -31,6 +31,7 @@ Make sure your new sfm file uses the correct syntax and you did not miss any quo
 ![knownc](https://user-images.githubusercontent.com/8138537/100478293-ff619d80-30ea-11eb-83d5-c54c52b01cbb.jpg)
 
 
+-> https://github.com/alicevision/meshroom/issues/1240 
 
 References: latest [#829](https://github.com/alicevision/meshroom/issues/829) [#1167](https://github.com/alicevision/meshroom/issues/1167)
 
