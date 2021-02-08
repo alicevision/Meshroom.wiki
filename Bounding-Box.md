@@ -1,4 +1,4 @@
-This feature is now available with the 2020 release.
+This feature is now available with the 2020 release. It can be used to crop the mesh.
 
 0) You may want to apply the correct [model orientation](https://github.com/alicevision/meshroom/wiki/Model-orientation) first
 
