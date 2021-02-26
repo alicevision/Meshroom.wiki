@@ -26,7 +26,7 @@ alicevision-team@googlegroups.com is the _private_ mailing list. It can be used 
 # Bugs/Errors/Problems: 
 Before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems and do some research of your own. 
 Please provide all relevant information with your issue:
-_Operating System and Version, graphic card, camera model, settings, error log (attach as txt),..._
+_Operating System and Version, graphics card, camera model, settings, error log (attach as txt),..._
 
 Common problems are collected in this Wiki.
 
