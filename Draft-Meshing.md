@@ -19,3 +19,8 @@ Default reconstruction = with DepthMap
 
 Check draft reconstruction with the [41 images dataset](https://github.com/alicevision/dataset_monstree/tree/master/full) : https://skfb.ly/6YsKH  
 If you have only a few images, not selecting AKAZE in the SFM node _can_ increase the point cloud density. Adjust Describer Preset in FeatureExtraction if necessary.
+
+
+Update: improvement of the accuracy of draft meshing with v2021 visualized here:
+
+![draft21](https://user-images.githubusercontent.com/8138537/109703056-52893780-7b95-11eb-8e7a-633b9be621b9.jpg)
