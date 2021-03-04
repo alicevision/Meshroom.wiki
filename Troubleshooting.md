@@ -37,5 +37,5 @@ If you have a path like this on windows: "C:\Users\DEV\AppData\Local\Temp\meshro
 - Windows N version (which is used in most Azure VMs) does not contain the [Windows Media Feature Pack](https://www.microsoft.com/en-us/software-download/mediafeaturepack). You need to install it to solve this error "The code execution cannot proceed because MFPlat.DLL was not found."
 [#1108](https://github.com/alicevision/meshroom/issues/1108) 
 
-- disable all driver/system modifications that could interfere with meshroom, like CPU/GPU overclocking or drivers that interact with the hardware resources. When opening a bug request, please mention this non-standard system modifications. This is an issue that can occur in such a case: https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash#depthmap-crash--freeze
+- disable all driver/system modifications that could interfere with Meshroom, like CPU/GPU overclocking or drivers that interact with the hardware resources. When opening a bug request, please mention this non-standard system modifications. This is an issue that can occur in such a case: https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash#depthmap-crash--freeze
 
