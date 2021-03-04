@@ -21,8 +21,10 @@ Check draft reconstruction with the [41 images dataset](https://github.com/alice
 If you have only a few images, not selecting AKAZE in the SFM node _can_ increase the point cloud density. Adjust Describer Preset in FeatureExtraction if necessary.
 
 
-Update: The default draft meshing with the new 2021 release will give a more complete model. Note that enabling Akaze may lead to a worse result in this version (see https://github.com/alicevision/meshroom/issues/1314):
+Update: The default draft meshing with the new 2021 release will give a more complete mode:
 
 ![draft21](https://user-images.githubusercontent.com/8138537/109703056-52893780-7b95-11eb-8e7a-633b9be621b9.jpg)
+
+Note that enabling Akaze may lead to a worse result in this version with default settings (see https://github.com/alicevision/meshroom/issues/1314)
 
 If that is the case, disconnect the Describer Type node connection between FeatureMatching and StructureFromMotion
