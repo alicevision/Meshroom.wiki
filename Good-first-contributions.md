@@ -12,7 +12,7 @@ https://github.com/alicevision/meshroom/issues?q=is%3Aissue+is%3Aopen+label%3A%2
 # Ways to contribute without software development skills
 - contribute to the https://github.com/alicevision/meshroom-manual (proofreading, feedback, writing own chapters,...) Open a new issue in meshroom-manual to discuss the details
 - create hq illustrations for the documentation or website
-- contribute to the sensordatabase
+- contribute to the [sensordatabase](https://github.com/alicevision/AliceVision/blob/develop/src/aliceVision/sensorDB/cameraSensors.db)
 - (_once the documentation is finalized_: translation)
 - share your own ideas
 
