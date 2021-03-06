@@ -9,6 +9,13 @@ Here is a list of various projects you are welcome to contribute:
 
 https://github.com/alicevision/meshroom/issues?q=is%3Aissue+is%3Aopen+label%3A%22feature+request%22
 
+# Ways to contribute without software development skills
+- contribute to the https://github.com/alicevision/meshroom-manual (proofreading, feedback, writing own chapters,...) Open a new issue in meshroom-manual to discuss the details
+- create hq illustrations for the documentation or website
+- contribute to the sensordatabase
+- (_once the documentation is finalized_: translation)
+- share your own ideas
+
 # Add file picker to add images :octocat:
 [#461](https://github.com/alicevision/meshroom/issues/461) (pull request: https://github.com/alicevision/meshroom/pull/867)
 
