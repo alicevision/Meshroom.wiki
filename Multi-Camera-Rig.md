@@ -16,7 +16,7 @@ When you drop the _rig **sub-folders**_ into Meshroom, this constraint will be r
 
 **Requirements:**
 
-The EXIF _serial number_ (BodySerialNumber) for each image set are required to be different.
+The EXIF _serial number_ (**BodySerialNumber**) for each image set are required to be different.
 
 Example: 
 
