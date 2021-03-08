@@ -10,7 +10,7 @@ Currently, there is no solution to declare this constraint directly within the M
 |---- DSC_0001.JPG
 |---- DSC_0002.JPG
 ```
-All images with the same name in different "rig/cameraIndex" folder will be declared linked together by the same transformation. So in this example, the relative pose between the 2 "DSC_0001.JPG" images from the camera 0 and camera 1 will be the same than between the 2 "DSC_0002.JPG" images.
+All images with the same name in different "rig/cameraIndex" folder will be declared linked together by the same transformation. So in this example, the relative pose between the two "DSC_0001.JPG" images from the camera 0 and camera 1 will be the same than between the two "DSC_0002.JPG" images.
 
 When you drop the _rig **sub-folders**_ into Meshroom, this constraint will be recognized and you will be able to see it in the `CameraInit` node (see `Rig` and `Rig Sub-Pose` of the `Viewpoints` parameter).
 
@@ -20,7 +20,7 @@ The EXIF _serial number_ (BodySerialNumber) for each image set are required to b
 
 Example: 
 
-For a rig with two cameras (Front, Back), images from the Front camera are required to have a different EXIF _serial number_ (BodySerialNumber) than the images from the Back camera. 
+For a rig with two cameras (Front, Back), images from the Front camera are required to have a different EXIF _serial number_ (BodySerialNumber) than the images from the Back camera. (same with right/left or top/down)
 
 
 
