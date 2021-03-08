@@ -18,6 +18,8 @@ When you drop the _rig **sub-folders**_ into Meshroom, this constraint will be r
 
 The EXIF _serial number_ (**BodySerialNumber**) for each image set are required to be different.
 
+Cameras need to move/capture in sync like a stereo rig. In case of a turntable, cameras should capture in sync to the rotation of the turntable from their fixed positions. 
+
 Example: 
 
 For a rig with two cameras (Front, Back), images from the Front camera are required to have a different EXIF _serial number_ (BodySerialNumber) than the images from the Back camera. (same with right/left or top/down)
