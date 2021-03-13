@@ -30,3 +30,10 @@ For a rig with two cameras (Front, Back), images from the Front camera are requi
 https://github.com/alicevision/meshroom/issues/527
 https://github.com/alicevision/meshroom/issues/905
 https://github.com/alicevision/meshroom/issues/1068
+
+The following message will be shown in the cli window when Meshroom detects images that may belong to a rig and or have missing metadata:
+
+`Some image(s) have no serial number to identify the camera/lens device.`
+`This makes it impossible to correctly group the images by device if you have used multiple identical (same model) camera devices.`
+`The reconstruction will assume that only one device has been used, so if 2 images share the same focal length approximation they will share the same internal camera parameters.`
+`1 image(s) are concerned.`
