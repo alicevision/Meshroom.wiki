@@ -1,13 +1,14 @@
 As of version 2019.1.0 of meshroom, it is possible to do a reconstruction without using the Depthmap node and thus without the need to use a Nvidia graphic card ([depthmap requires CUDA](https://github.com/alicevision/meshroom/wiki/Error:-This-program-needs-a-CUDA-Enabled-GPU)). It is much faster than depth map but the resulting mesh is low quality, so it is still recommended that the depthmap is used to generate the mesh if possible. 
 
 To set up the node sequence for draft meshing do the following:
-1. Delete the nodes `PrepareDenseScene`, `Depthmap` and `DepthmapFilter`
-2. Connect `output` from `StructureFromMotion` to `input` on `Meshing`
+1. Delete the nodes `PrepareDenseScene`, `DepthMap` and `DepthMapFilter`
+2. Connect `StructureFromMotion.SfMData` to `Meshing.SfmData`
 3. Press the Auto-Layout button (located in the bottom left)
 
 This is the resulting node sequence:
 
-![](https://user-images.githubusercontent.com/32775248/63215416-eb747100-c11d-11e9-8f0b-62b673d284cd.png)
+![](https://user-images.githubusercontent.com/937836/111083124-2615d980-850c-11eb-89b0-c873f9223acf.png)
+
 
 **You should use the HIGH preset on the FeatureExtraction node to get enough density for the Meshing.** See [Reconstruction-parameters](https://github.com/alicevision/meshroom/wiki/Reconstruction-parameters)
 
