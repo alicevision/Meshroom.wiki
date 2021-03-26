@@ -1,3 +1,5 @@
+Good reference: http://www.archeo3d.net/?page_id=3693 (FR)
+
 CCTAGs can now be used to scale a model. (MR v.2020)
 
 **Notes on CCTAG Markers:** 
