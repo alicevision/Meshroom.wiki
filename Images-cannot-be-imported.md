@@ -13,6 +13,14 @@ mouse over the with any photos the cursor is disabled and dropping photos into t
 
 --
 
+**Images with the same EXIF information are ignored**
+
+If metadata are available and fully identical, we consider that it is the same image. So if you move your images into another folder it will keep the same ID.
+We use the time in milliseconds if available: "Exif:SubsecTimeOriginal"
+[#1353](https://github.com/alicevision/meshroom/issues/1353)
+
+--
+
 **You probably have a corrupted image within the images that you are trying to import.**
 
 The import module from AliceVision has problems parsing corrupted image files.
