@@ -17,6 +17,7 @@ When you drop the _rig **sub-folders**_ into Meshroom, this constraint will be r
 **Requirements:**
 
 The EXIF _serial number_ (**BodySerialNumber**) for each image set are required to be different.
+([Images with the same EXIF information are ignored](https://github.com/alicevision/meshroom/wiki/Images-cannot-be-imported))
 
 Cameras need to move/capture in sync like a stereo rig. In case of a turntable, cameras should capture in sync to the rotation of the turntable from their fixed positions. 
 
