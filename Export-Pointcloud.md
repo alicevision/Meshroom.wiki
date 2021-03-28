@@ -15,3 +15,5 @@ To get the dense point cloud, open the Meshing node folder . You can drag and dr
 
 To convert the .abc file to another format (ply), add a new ConvertSfMFormat node:
 ![exportpcl2](https://user-images.githubusercontent.com/8138537/112762741-a73b9900-9001-11eb-88ee-2398b02e9ccc.JPG)
+
+_unknown_ is required here to export the dense poincloud
