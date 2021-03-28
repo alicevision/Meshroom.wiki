@@ -66,7 +66,13 @@ Also interesting: http://bakemyscan.org/ https://github.com/norgeotloic/BakeMySc
 Details: [#426](https://github.com/alicevision/meshroom/issues/426)
 https://github.com/alicevision/meshroom/pull/778
 
+# dense point cloud computation without meshing
+https://github.com/alicevision/meshroom/issues/1354
 
+# manual gpu selection
+
+# restrict resource consumption
+ram, cpu, gpu usage
 
 #  Visual interface for node statistics #564 
 Add overheat protection for local computations (pause computation for cooldown)
