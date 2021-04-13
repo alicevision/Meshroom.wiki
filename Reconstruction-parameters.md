@@ -43,8 +43,3 @@ You may also augment it, to recover a more dense/precise mesh.
 
 5. `Texturing`  
 You can change the `Texture Downscale` to 1 to improve the texture resolution.
-
-## Describer Types
-You can choose to use one or multiple describer types. If you use multiple types, they will be combined together to help get results in challenging conditions.
-_The values should always be the same between FeatureExtraction, FeatureMatching and StructureFromMotion._
-The only case, you will end up with different values is for testing and comparing results: in that case you will enable all options you want to test on the FeatureExtraction and then use a subset of them in Matching and SfM.
