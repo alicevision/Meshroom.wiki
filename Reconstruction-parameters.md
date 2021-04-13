@@ -13,9 +13,11 @@ This option enables a second stage in the matching procedure. After matching des
 The guided-matching use this geometric information to perform the descriptors matching a second time but with a new constraint to limit the search. This geometry-aware approach prevents early rejection and improves the number of matches in particular with repetitive structures.
 If you really struggle to find matches it could be beneficial to use `BRUTE_FORE_L2` matching, but this is not good in most cases as it is very inefficient.
 
-3. Enable `AKAZE` as `DescriberTypes` on `FeatureExtraction`, `FeatureMatching` and `StructureFromMotion` nodes
+3. Enable `AKAZE` as `DescriberTypes` in the `FeatureExtraction` node (it will auto-apply the setting on `FeatureMatching` and `StructureFromMotion` when using MR2021 or newer).
 It may improve especially on some surfaces (like skin for instance).
 It is also more affine invariant than SIFT and can help to recover connections when you have not enough images in the input.
+
+With Meshroom 2021.0 [dsp-sift](https://arxiv.org/pdf/1412.8556.pdf) has been added. It performs better that SIFT and AKAZE in many cases.
 
 4. To improve the robustness of the initial image pair selection/initial reconstruction, you can use a SfM with `minInputTrackLength` set to 3 or 4 to keep only the most robust matches (and improve the ratio inliers/outliers). Then, you can chain another SfM with the standard parameters, so the second one will try again to localize the cameras not found by the first one but with different parameters.
 This is useful if you have only a few cameras reconstructed within a large dataset.
