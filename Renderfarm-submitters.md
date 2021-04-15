@@ -3,7 +3,7 @@ Basically you need to set up one of the following Render Farm environments, and 
 If the referenced Render Farm Submitter is detected, Meshroom will show an additional button.
 Setting up the environment can be complicated, so it is nothing for the casual user.
 (You would need different servers (physical or virtual) that can distribute and manage the Job to connected machines ([Example](https://www.opencue.io/docs/images/opencue_architecture.svg)).
-There will be a tutorial or guide on this in the future, but for now you are on your own. (So please don´t open a new issue on this)
+There will be a tutorial or guide on this in the future, but for now you are on your own. (So please don´t open a new issue on this just for asking for help)
 
 # Pixar RenderMan - Tractor
 
