@@ -47,7 +47,7 @@ Tetrahedron Neighbors Coherency Nb Iterations=0
 
 4. `MeshFiltering`  
 `Filter Large Triangles Factor` can be adjusted to avoid holes or on the other side to limit the number of large triangles.
-`Keep Only The Largest Mesh`: Disable this option if you want to retrieve unconnected fragments that may be useful.
+`Keep Only The Largest Mesh`: Disable this option if you want to retrieve unconnected fragments that may be useful. (Disabled by default in v2021)
 
 5. `Texturing`  
 You can change the `Texture Downscale` to 1 to improve the texture resolution.
