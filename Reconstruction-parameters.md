@@ -22,6 +22,15 @@ With Meshroom 2021.0 [dsp-sift](https://arxiv.org/pdf/1412.8556.pdf) has been ad
 4. To improve the robustness of the initial image pair selection/initial reconstruction, you can use a SfM with `minInputTrackLength` set to 3 or 4 to keep only the most robust matches (and improve the ratio inliers/outliers). Then, you can chain another SfM with the standard parameters, so the second one will try again to localize the cameras not found by the first one but with different parameters.
 This is useful if you have only a few cameras reconstructed within a large dataset.
 
+
+
+If you notice holes around an object when computing the SfM in 2021.0 that were not there in v2020.1.1, it may come from the new post-processing of the tetrahedralization. To get previous behavior, change the following parameters on the Meshing node (in the advanced params) ([*](https://github.com/alicevision/meshroom/issues/1380#issuecomment-821182738)):
+
+nbSolidAngleFilteringIterations=0
+
+Tetrahedron Neighbors Coherency Nb Iterations=0
+
+
 ## Dense reconstruction
 
 1. `DepthMap`  
