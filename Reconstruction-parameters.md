@@ -23,14 +23,6 @@ With Meshroom 2021.0 [dsp-sift](https://arxiv.org/pdf/1412.8556.pdf) has been ad
 This is useful if you have only a few cameras reconstructed within a large dataset.
 
 
-
-If you notice holes around an object when computing the SfM in 2021.0 that were not there in v2020.1.1, it may come from the new post-processing of the tetrahedralization. To get previous behavior, change the following parameters on the Meshing node (in the advanced params) ([*](https://github.com/alicevision/meshroom/issues/1380#issuecomment-821182738)):
-
-nbSolidAngleFilteringIterations=0
-
-Tetrahedron Neighbors Coherency Nb Iterations=0
-
-
 ## Dense reconstruction
 
 1. `DepthMap`  
@@ -45,6 +37,13 @@ If you have less than 16G of RAM, you will need to reduce the `Max Points` to fi
 You may also augment it, to recover a more dense/precise mesh.
 
 ([#195](https://github.com/alicevision/meshroom/issues/195))
+
+
+If you notice holes around an object in 2021.0 that were not there in v2020.1.1, it may come from the new post-processing of the tetrahedralization. To get previous behavior, change the following parameters on the Meshing node (in the advanced params) ([*](https://github.com/alicevision/meshroom/issues/1380#issuecomment-821182738)):
+
+nbSolidAngleFilteringIterations=0
+
+Tetrahedron Neighbors Coherency Nb Iterations=0
 
 4. `MeshFiltering`  
 `Filter Large Triangles Factor` can be adjusted to avoid holes or on the other side to limit the number of large triangles.
