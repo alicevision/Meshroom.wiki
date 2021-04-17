@@ -26,8 +26,9 @@ Example:
 For a rig with two cameras (Front, Back), images from the Front camera are required to have a different EXIF _serial number_ (BodySerialNumber) than the images from the Back camera. (same with right/left or top/down)
 
 
+Discussion on the topic: https://github.com/alicevision/meshroom/discussions/1382
 
-
+More:
 https://github.com/alicevision/meshroom/issues/527
 https://github.com/alicevision/meshroom/issues/905
 https://github.com/alicevision/meshroom/issues/1068
