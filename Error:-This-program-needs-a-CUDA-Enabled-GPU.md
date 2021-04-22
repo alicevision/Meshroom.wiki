@@ -14,6 +14,8 @@ but Meshroom _is_ running on a computer with an NVIDIA GPU.
 
 More details: [#182](https://github.com/alicevision/meshroom/issues/182) [#197](https://github.com/alicevision/meshroom/issues/197) [#203](https://github.com/alicevision/meshroom/issues/203)
 
+https://github.com/alicevision/meshroom/issues/793#issuecomment-587995464
+
 **Also**: https://github.com/alicevision/meshroom/wiki/DepthMap-slow-or-red-bar-or-crash
 
 **With FeatureExtraction**
