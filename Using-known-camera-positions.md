@@ -39,3 +39,6 @@ References: latest [#829](https://github.com/alicevision/meshroom/issues/829) [#
 [#1128](https://github.com/alicevision/meshroom/issues/1128)
 
 (Note: pose and rotation values may change from the 16+ digits after the decimal point)
+
+**Note:** The creators of scAnt (an open-source platform for thecreation of 3D models of arthropods(and other small objects))
+wrote their own script to create a sfm file with estimated poses. It can be used as reference: https://github.com/evo-biomech/scAnt/blob/master/scripts/estimate_camera_positions.py
