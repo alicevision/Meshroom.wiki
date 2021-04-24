@@ -18,6 +18,7 @@ If you have a path like this on windows: "C:\Users\DEV\AppData\Local\Temp\meshro
 - Check your Python installation /reinstall as admin and check the PATH if there are any conflicts
 
 - update/install latest NVIDIA drivers
+  Sometimes Windows updates mess up Nvidia drivers, replacing the Nvidia driver by a generic driver, causing the DepthMap Node to fail. https://github.com/alicevision/meshroom/issues/1397
 
 - set your NVIDIA GPU as primary GPU for Meshroom. (NVIDIA Control Panel->Manage 3D Settings)
 
