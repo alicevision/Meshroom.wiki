@@ -54,3 +54,6 @@ IT https://360.fluido.tv/course/corso-introduttivo-di-fotogrammetria-con-meshroo
 https://www.youtube.com/watch?v=XAUc831V-Nk
 
 Structure from Motion (SfM) Photogrammetry Field Methods Manual for Students https://d32ogoqmya1dw8.cloudfront.net/files/getsi/teaching_materials/high-rez-topo/sfm_field_methods_manual.v2.pdf
+
+Best practices for capturing buildings (p.7)
+https://iopscience.iop.org/article/10.1088/1742-6596/1418/1/012006/pdf
