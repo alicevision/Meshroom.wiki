@@ -12,7 +12,6 @@ and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/ge
 [Chinese Version of the Wiki (2018)](https://github.com/zjbcool/meshroom-wiki-cn/wiki)
 
 **Latest News** 
-https://youtu.be/ks7xz9RXSPo?t=831 (May 2021)
 https://www.youtube.com/watch?v=oa_FofFYiYo (2020)
 
 # How to get help
