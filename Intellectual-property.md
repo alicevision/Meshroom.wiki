@@ -39,7 +39,7 @@ If you like the software you are free to credit it in you work.
 @Misc{Meshroom,
   Title                    = {{Meshroom: A 3D reconstruction software.}},
   Author                   = {AliceVision},
-  Year                     = {2018},
+  Year                     = {2021},
   url = {https://github.com/alicevision/meshroom}
 }
 ````
