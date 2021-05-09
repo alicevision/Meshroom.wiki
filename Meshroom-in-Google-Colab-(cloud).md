@@ -63,3 +63,5 @@ https://github.com/alicevision/meshroom/issues/851#issuecomment-727176535
 https://github.com/alicevision/meshroom/issues/767#issuecomment-736286949
 
 https://github.com/alicevision/meshroom/issues/1218
+
+https://medium.com/@aj7amigo/build-your-3d-models-with-ease-19078b50dcc
