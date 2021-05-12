@@ -2,13 +2,6 @@
 
 # Welcome to the Meshroom wiki!
 
-[This is a link to the new manual (WIP)](https://meshroom-manual.readthedocs.io/en/latest/)
-
-Here is a good [Tutorial for Beginners](https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners/)
-and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/getting-started-with-photogrammetry-d0a6ee40cb72)
-
-[More tutorials](https://github.com/alicevision/meshroom/wiki/Tutorials)
-
 
 **Latest News (2021)**
 
@@ -19,6 +12,9 @@ and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/ge
 # How to get help
 
 Before posting an issue, check out the [Troubleshooting](https://github.com/alicevision/meshroom/wiki/Troubleshooting) page
+
+You can find more tutorials [here](https://github.com/alicevision/meshroom/wiki/Tutorials)
+and read the manual/documentation (WIP) [here](https://meshroom-manual.readthedocs.io/en/latest/)
 
 For general questions, please use the [AliceVision Forum on Google Groups](https://groups.google.com/forum/#!forum/alicevision) Public mailing list: alicevision@googlegroups.com
 
@@ -45,5 +41,6 @@ please close the issue by selecting the close button in the comment box.
 # When can we expect the next binary release?
 
 Meshroom will be released when it is ready. A specific release date is not set.
+There are usually two releases per year.
 
 
