@@ -10,8 +10,10 @@ and don´t miss [this tutorial on medium.com](https://medium.com/realities-io/ge
 [More tutorials](https://github.com/alicevision/meshroom/wiki/Tutorials)
 
 
-**Latest News** 
-[Official Meshroom 3D reconstruction demo](https://www.youtube.com/watch?v=1U0g_zxVDdg) 2021
+**Latest News (2021)**
+
+[Official Meshroom 3D reconstruction demo](https://www.youtube.com/watch?v=1U0g_zxVDdg)
+
 [Official HDR 360 Panorama demo](https://www.youtube.com/watch?v=WLrB1eiw3Cc)
 
 # How to get help
