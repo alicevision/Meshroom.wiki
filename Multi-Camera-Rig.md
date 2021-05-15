@@ -14,6 +14,10 @@ All images with the same name in different "rig/cameraIndex" folder will be decl
 
 When you drop the _rig **sub-folders**_ into Meshroom, this constraint will be recognized and you will be able to see it in the `CameraInit` node (see `Rig` and `Rig Sub-Pose` of the `Viewpoints` parameter).
 
+In the Images Pane you should now see your images with a chain link icon:
+![chain](https://user-images.githubusercontent.com/8138537/118375250-df526780-b5c0-11eb-90fe-105535f49cf3.JPG)
+
+
 **Requirements:**
 
 The EXIF _serial number_ (**BodySerialNumber**) for each image set are required to be different.
