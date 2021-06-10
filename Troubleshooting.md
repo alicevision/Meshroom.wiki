@@ -1,4 +1,4 @@
-Things you can check/try:
+Things you can check/try (not all things will apply to your issue):
 
 (you don´t need to do everything, just what might be related to your problem)
 
