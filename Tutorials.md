@@ -66,3 +66,6 @@ https://iopscience.iop.org/article/10.1088/1742-6596/1418/1/012006/pdf
 
 Guide to 3D Scanning 15 Outdoor Photogrammetry Tips
 https://www.vertexlibrary.com/guide-to-3d-scanning-outdoor-photogrammetry-tips
+
+Photogrammetry Setup for Indoor 3D Prop Scanning
+https://www.youtube.com/watch?v=REA3XNgUMJg
