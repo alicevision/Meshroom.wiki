@@ -14,3 +14,5 @@ _(optional) You can also set `Padding` to 0 and check `Fill Holes` instead if yo
 
 
 ![image](https://user-images.githubusercontent.com/928124/111540680-be5fc880-876f-11eb-83b0-e5de698b42dd.png)
+
+https://github.com/alicevision/meshroom/issues/236
