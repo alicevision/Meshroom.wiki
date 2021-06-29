@@ -7,7 +7,7 @@ CCTAGs can now be used to scale a model. (MR v.2020)
   note that cctag ids go from 0-31 https://github.com/alicevision/CCTag/issues/141 so 00001.pdf = cctag id 0
 - generated CCTAG3 markers with cross and id can be downloaded here if you are not familiar with python[cctag3-id-cross.zip](https://github.com/alicevision/meshroom/files/5588334/cctag3-id-cross.zip)
 - cctag generator https://github.com/alicevision/CCTag/tree/develop/markersToPrint/generators
-- cctag usage https://cctag.readthedocs.io/en/doc-first/markers/markers.html
+- cctag usage https://cctag.readthedocs.io/en/latest/markers/markers.html
 
 
 **CCTAG scaling**
