@@ -1,5 +1,7 @@
 **Unfortunately there is no official MacOS release.**
 
+Read this issue for a more up to date guide https://github.com/alicevision/AliceVision/issues/1071
+
 To build it yourself, you should follow the precise explanation from Ryan Baumann:
 https://ryanfb.github.io/etc/2018/08/17/alicevision_and_meshroom_on_mac_os_x.html
 
