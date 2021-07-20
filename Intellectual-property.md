@@ -32,6 +32,7 @@ If you like the software you are free to credit it in you work.
 
   **Restriction**: The logo may not be used in any way that suggests that AliceVison/Meshroom is affiliated with, sponsors, approves or endorses you, your organization, your websites, your products or your services, unless such a relationship exists. 
 
+**Note**: AliceVision® is a registered trademark.
 
 - You can cite Meshroom in general:
 
