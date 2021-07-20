@@ -20,6 +20,10 @@ https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2)
 
 If you make money from or save money by using Meshroom, please consider giving back to the community. You can become a [sponsor](https://github.com/sponsors/alicevision), place a [one-time donation](https://alicevision.org/association/#donate) or contribute code. This will help to maintain and improve AliceVision Meshroom. Thank you.
 
+**Can we store the installer or any files of this tool on our file servers or network, and share them with multiple users?**
+The short answer is Yes. For details please read the Mozilla Public License text linked above.
+
+
 **Do I need to give credits? / Logo / How to cite**
 
 - For media created in Meshroom:
