@@ -4,7 +4,7 @@ _Yes_. The intellectual property of _media_ created with Meshroom belongs to you
 
 **Can I support Meshroom financially?**
 
-If you really like Meshroom or even use it commercially, consider becoming a [sponsor](https://github.com/sponsors/alicevision). Sponsorship funds will be used to maintain AliceVision Meshroom. You can also visit our [donations page](https://alicevision.org/association/#donate) for more options. Thank you :)
+If you really like Meshroom or even use it commercially, consider becoming a [sponsor](https://github.com/sponsors/alicevision). Sponsorship funds will be used to maintain AliceVision Meshroom. You can also visit our [donation page](https://alicevision.org/association/#donate) for more options. Thank you :)
 
 **What data will you keep and how is it protected?**
 
