@@ -33,8 +33,7 @@ _Canon;Canon Digital IXUS 100;6.16;digicamdb_
 In some cases the pixel size is provided. With the maximum image resolution it can be used to calculate the sensor width. 
 
 Example: The Xiaomi Redmi Note 8 uses a [isocell bright gm2](https://www.samsung.com/semiconductor/minisite/isocell/mobile-image-sensors/isocell-bright-gm2/) sensor for the _main camera_.
-
-From the manufacturer we get the resolution (8000x6000) and pixel size (0.8μm).
+From the manufacturer we get the resolution (8000x6000) and pixel size (0.8μm). Pixel size can also be found [here](https://www.kimovil.com/en/where-to-buy-xiaomi-redmi-note-8#sec-camera).
 
 [This calculator can be used to calculate the sensor length](https://www.vision-doctor.com/en/camera-calculations/sensor-diagonal-sensor-ratio.html), but basically you can use this formula: 
 
@@ -144,3 +143,10 @@ Sometimes images can be imported and processed even if no Brand or Model is prov
 `[11:52:33.989404][info] Sensor width computed from 'FocalLength' and 'FocalLengthIn35mmFilm' metadata.`
 `- sensor width: 4.44435 mm`
 `- focal length: 4.28 mm`
+
+# Relation between Focal Length, Field of View (Fov) and Sensor width
+
+![sensorwidth](https://user-images.githubusercontent.com/937836/127173257-a37df69c-07e0-4527-a2cb-973728c5e55d.png)
+
+Focal length can be found in image exif (`exiftool -FocalLength -n  image.jpg`)  
+[Test with your sensor numbers](https://www.calculator.net/triangle-calculator.html?vc=&vx=4.75&vy=&va=90&vz=3.2&vb=&angleunits=d&x=69&y=16)
