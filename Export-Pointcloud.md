@@ -17,7 +17,9 @@ To get the dense point cloud, open the Meshing node folder . You can drag and dr
 
 _unknown_ is required here to export the dense poincloud
 
-_By default all Views, Intrinsics, Extrinsics, Structures and Observations are included in the output. You can deselect the elements you do not need._
 ![exportpcl2](https://user-images.githubusercontent.com/8138537/112762741-a73b9900-9001-11eb-88ee-2398b02e9ccc.JPG)
+
+_By default all Views, Intrinsics, Extrinsics, Structures and Observations are included in the output. You can deselect the elements you do not need._ To get the point cloud only:
+![scs](https://user-images.githubusercontent.com/8138537/128892509-4601b065-c990-47c0-bff7-f0680003a1aa.JPG)
 
 
