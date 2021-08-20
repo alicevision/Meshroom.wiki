@@ -10,6 +10,11 @@ If you really like Meshroom or even use it commercially, consider becoming a [sp
 
 AliceVision Meshroom (software) does not collect or share (personal) data that might be associated with the media used or created by Meshroom. How your data is shared is up to you.
 
+**Do we need to buy a license to use AliceVision Meshroom commercially?**
+
+No, AliceVision Meshroom is licensed under an open source license that allows commercial utilization.
+Please read the following section about the license carefully.
+
 **Are there any specific license agreements or restrictions for corporate use?**
 
 Meshroom is released under Mozilla Public License Version 2.0.
@@ -20,7 +25,7 @@ https://tldrlegal.com/license/mozilla-public-license-2.0-(mpl-2)
 
 **Can we store the installer or any files of this tool on our file servers or network, and share them with multiple users?**
 
-The short answer is Yes. For details please read the Mozilla Public License text linked above.
+The short answer is yes. For details please read the Mozilla Public License text linked above.
 
 
 If you make money from or save money by using Meshroom, please consider giving back to the community. You can become a [sponsor](https://github.com/sponsors/alicevision), place a [one-time donation](https://alicevision.org/association/#donate) or contribute code. This will help to maintain and improve AliceVision Meshroom. Thank you.
