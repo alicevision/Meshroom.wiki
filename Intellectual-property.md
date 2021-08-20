@@ -12,7 +12,7 @@ AliceVision Meshroom (software) does not collect or share (personal) data that m
 
 **Do we need to buy a license to use AliceVision Meshroom commercially?**
 
-No, AliceVision Meshroom is licensed under an open source license that allows commercial utilization.
+No, AliceVision Meshroom is licensed under an open source license that allows commercial use.
 Please read the following section about the license carefully.
 
 **Are there any specific license agreements or restrictions for corporate use?**
