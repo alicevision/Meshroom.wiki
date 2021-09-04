@@ -48,8 +48,23 @@ We´d be happy to hear from you on how you make use of our software. You can pos
 
 **Also note** that AliceVision® is a registered trademark.
 
-- You can cite Meshroom in general:
+- You can cite AliceVision Meshroom:
 
+If you use this project for research, please cite:
+
+(will be published in ~October)
+  ```
+  @inproceedings{alicevision2021,
+    title={{A}liceVision {M}eshroom: An open-source {3D} reconstruction pipeline},
+    authors={Carsten Griwodz, Simone Gasparini, Lilian Calvet, Pierre Gurdjos, Fabien Castan, Benoit Maujean, Gregoire De Lillo, Yann Lanthony},
+    booktitle={Proc. 12th ACM Multimed. Syst. Conf. - MMSys '21},
+    doi = {10.1145/3458305.3478443}
+    publisher = {ACM Press},
+    year = {2021}
+  }
+  ```
+
+To cite Meshroom (Software) in general, you can use:
 ````
 @Misc{Meshroom,
   Title                    = {{Meshroom: A 3D reconstruction software.}},
