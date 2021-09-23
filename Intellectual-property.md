@@ -52,7 +52,8 @@ We´d be happy to hear from you on how you make use of our software. You can pos
 
 If you use this project for research, please cite:
 
-(will be published in ~October)
+https://hal.archives-ouvertes.fr/hal-03351139
+
   ```
   @inproceedings{alicevision2021,
     title={{A}liceVision {M}eshroom: An open-source {3D} reconstruction pipeline},
