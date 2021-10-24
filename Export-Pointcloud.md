@@ -4,6 +4,9 @@ SfMData: sfm.abc
 
 In the StructureFromMotion node setting you can change the _Inter File Extension_ to .ply (prior executing the node).
 
+![1](https://user-images.githubusercontent.com/8138537/138589912-550d9708-34fd-437f-8e7b-ccb8a3f656fc.JPG)
+![2](https://user-images.githubusercontent.com/8138537/138589913-e22112a9-0e0f-4a33-b72c-0f480e76a2df.JPG)
+
 To convert an existing sfm.abc (created by the StructutureFromMoion node by default) use the ConvertSfMFormat node.
 
 
