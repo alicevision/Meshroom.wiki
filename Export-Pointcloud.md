@@ -1,4 +1,4 @@
-**Export StructureFromMotion Pointcloud**
+**Export sparse Pointcloud from StructureFromMotion node**
 
 SfMData: sfm.abc
 
@@ -8,7 +8,7 @@ To convert an existing sfm.abc (created by the StructutureFromMoion node by defa
 
 
 
-**Export Dense Pointcloud**
+**Export Dense Pointcloud from the Meshing node**
 
 To get a coloured pointcloud, select the option in the node menu.
 ![exportpcl1](https://user-images.githubusercontent.com/8138537/112762740-a60a6c00-9001-11eb-868e-2657034002b0.JPG)
