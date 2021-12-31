@@ -69,3 +69,6 @@ https://www.vertexlibrary.com/guide-to-3d-scanning-outdoor-photogrammetry-tips
 
 Photogrammetry Setup for Indoor 3D Prop Scanning
 https://www.youtube.com/watch?v=REA3XNgUMJg
+
+What Camera is Best for Photoscanning? | Photogrammetry Course
+https://www.youtube.com/watch?v=ZN8-tzqBLTs
