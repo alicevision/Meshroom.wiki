@@ -2,7 +2,7 @@
 
 To build Meshroom on MacOS, you should follow the precise explanation by Ryan Baumann [on his blog](https://ryanfb.github.io/etc/2018/08/17/alicevision_and_meshroom_on_mac_os_x.html).
 
-[Read this issue](https://github.com/alicevision/AliceVision/issues/1071) for a more information and updates.
+[Read this issue](https://github.com/alicevision/AliceVision/issues/1071) for more information and updates.
 
 To fully utilize Meshroom, a NVIDIA CUDA-enabled GPU is recommended. Without a supported NVIDIA GPU only "Draft Meshing" can be used for 3D reconstruction.
 
