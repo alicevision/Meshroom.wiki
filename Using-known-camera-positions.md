@@ -43,3 +43,7 @@ References: latest [#829](https://github.com/alicevision/meshroom/issues/829) [#
 
 **Note:** The creators of scAnt (an open-source platform for thecreation of 3D models of arthropods(and other small objects))
 wrote their own script to create a sfm file with estimated poses. It can be used as reference: https://github.com/evo-biomech/scAnt/blob/master/scripts/estimate_camera_positions.py
+
+
+
+Somewhat related: How to import own [DepthMap discussion](https://github.com/alicevision/meshroom/issues/1493)
