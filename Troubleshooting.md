@@ -1,6 +1,6 @@
 Things you can check/try (not all things will apply to your issue):
 
-(you don´t need to do everything, just what might be related to your problem)
+(**You don´t need to try everything, just read the probable causes and see if something rings true for you**)
 
 - make sure the downloaded Meshroom files are not corrupted (incomplete/interrupted download)
 
