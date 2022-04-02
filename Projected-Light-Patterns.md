@@ -6,7 +6,7 @@ Using _Projected Light Patterns_ can drastically improve the quality of the reco
 
 Use projectors or other light sources to produce patterns on your object of interest.
 It is possible to use different kinds of patterns. Random noise patters are recommended.
-(Read "[Evaluating Feature Extraction Methods with Synthetic Noise Patterns for Image-Based Modelling of Texture-Less Objects](https://mdpi-res.com/d_attachment/remotesensing/remotesensing-12-03886/article_deploy/remotesensing-12-03886.pdf)" for details.
+(Read "[Evaluating Feature Extraction Methods with Synthetic Noise Patterns for Image-Based Modelling of Texture-Less Objects](https://mdpi-res.com/d_attachment/remotesensing/remotesensing-12-03886/article_deploy/remotesensing-12-03886.pdf)" for details.)
 
 ![pat](https://user-images.githubusercontent.com/8138537/73062545-f71e4d80-3e9c-11ea-97ea-6914443cdbd7.JPG)
 
