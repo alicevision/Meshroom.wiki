@@ -11,3 +11,7 @@ https://www.instructables.com/id/Run-Photogrammetry-in-the-Cloud/
 Alternative:
 
 https://github.com/alicevision/meshroom/wiki/Meshroom-in-Google-Colab-(cloud)
+
+or
+
+https://github.com/fschwaiger/paperspace-alicevision
