@@ -20,6 +20,6 @@ If you have 2 graphic cards, both will be used but the work is split equally bet
 
 # When I have the window with Meshroom open, even when no process is running, it uses up to 20% GPU. 
 
-The usage you noticed is due to the 3d environment in qt, and we cannot do much about it.
+The usage you noticed is due to the 3d environment in qt, and we cannot do much about it. It's not related to the usage of cuda in AliceVision.
 
 https://github.com/alicevision/meshroom/issues/367
