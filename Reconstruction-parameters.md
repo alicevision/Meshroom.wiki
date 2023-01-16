@@ -10,8 +10,9 @@ If you have really few images (like <50 images), you can also try `Ultra` which 
 
 2. `FeatureMatching`: Enable `Guided Matching`
 This option enables a second stage in the matching procedure. After matching descriptor (with a global distance ratio test) and first geometric filtering, we retrieve a geometric transformation.
-The guided-matching use this geometric information to perform the descriptors matching a second time but with a new constraint to limit the search. This geometry-aware approach prevents early rejection and improves the number of matches in particular with repetitive structures.
+The guided-matching use this geometric information to perform the descriptors matching a second time but with a new constraint to limit the search. This geometry-aware approach prevents early rejection and improves the number of matches in particular with repetitive structures. 
 If you really struggle to find matches it could be beneficial to use `BRUTE_FORE_L2` matching, but this is not good in most cases as it is very inefficient.
+(Guided Matching can help in cases, where a single scan is broken into two pieces, one much larger than the other [#1801](https://github.com/alicevision/Meshroom/discussions/1801))
 
 3. Enable `AKAZE` as `DescriberTypes` in the `FeatureExtraction` node (it will auto-apply the setting on `FeatureMatching` and `StructureFromMotion` when using MR2021 or newer).
 It may improve especially on some surfaces (like skin for instance).
