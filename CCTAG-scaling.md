@@ -1,6 +1,6 @@
 Good reference: http://www.archeo3d.net/?page_id=3693 (FR)
 
-CCTAGs can now be used to scale a model. (MR v.2020)
+CCTAGs can be used to scale a model (Introduced in Meshroom Version 2020)
 
 **Notes on CCTAG Markers:** 
 - cctag3 markers https://github.com/alicevision/CCTag/tree/develop/markersToPrint
