@@ -106,3 +106,5 @@ M. Jancosek, T. Pajdla. Multi-view reconstruction preserving weakly-supported su
     }
 ````
 
+# AliceVision BIBLIOGRAPHY
+https://github.com/alicevision/AliceVision/blob/develop/BIBLIOGRAPHY.md
