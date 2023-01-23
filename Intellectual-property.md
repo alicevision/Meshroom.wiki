@@ -48,8 +48,6 @@ We´d be happy to hear from you on how you make use of our software. You can pos
 
 **Also note** that AliceVision® is a registered trademark.
 
-- You can cite AliceVision Meshroom:
-
 If you use this project for research, please cite:
 
 https://hal.archives-ouvertes.fr/hal-03351139
@@ -64,47 +62,6 @@ https://hal.archives-ouvertes.fr/hal-03351139
     year = {2021}
   }
   ```
-
-To cite Meshroom (Software) in general, you can use:
-````
-@Misc{Meshroom,
-  Title                    = {{Meshroom: A 3D reconstruction software.}},
-  Author                   = {AliceVision},
-  Year                     = {2021},
-  url = {https://github.com/alicevision/meshroom}
-}
-````
-
-- If you use this project (Alicevision) for research, please cite:
-
-    P. Moulon, P. Monasse and R. Marlet. Adaptive Structure from Motion with a contrario model estimation. ACCV 2012.
-
-````
-    @inproceedings{Moulon2012,
-      doi = {10.1007/978-3-642-37447-0_20},
-      year  = {2012},
-      publisher = {Springer Berlin Heidelberg},
-      pages = {257--270},
-      author = {Pierre Moulon and Pascal Monasse and Renaud Marlet},
-      title = {Adaptive Structure from Motion with a~Contrario Model Estimation},
-      booktitle = {Proceedings of the Asian Computer Vision Conference (ACCV 2012)}
-    }
-````
-
-M. Jancosek, T. Pajdla. Multi-view reconstruction preserving weakly-supported surfaces. CVPR 2011.
-
-````
-    @inproceedings{Jancosek2011,
-      doi = {10.1109/cvpr.2011.5995693},
-      url = {https://doi.org/10.1109/cvpr.2011.5995693},
-      year  = {2011},
-      month = {jun},
-      publisher = {{IEEE}},
-      author = {Michal Jancosek and Tomas Pajdla},
-      title = {Multi-view reconstruction preserving weakly-supported surfaces},
-      booktitle = {{CVPR} 2011}
-    }
-````
 
 # AliceVision BIBLIOGRAPHY
 https://github.com/alicevision/AliceVision/blob/develop/BIBLIOGRAPHY.md
