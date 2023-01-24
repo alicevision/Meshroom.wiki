@@ -26,6 +26,9 @@ You can also find Meshroom related discussions on [Reddit](https://www.reddit.co
 
 alicevision-team@googlegroups.com is the _private_ mailing list. It can be used for questions or content you do not want to share in the public Google Group or on Github. Please do not use this for general questions.
 
+# FAQ: Intellectual property, Citation, commercial use, credits, restrictions,...
+https://github.com/alicevision/Meshroom/wiki/Intellectual-property
+
 # Bugs/Errors/Problems: 
 Before opening a new Issue, please search the [Issues](https://github.com/alicevision/meshroom/issues) for similar problems and do some research of your own. 
 Please provide all relevant information with your issue:
