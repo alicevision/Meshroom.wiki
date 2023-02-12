@@ -16,3 +16,12 @@ _(optional) You can also set `Padding` to 0 and check `Fill Holes` instead if yo
 ![image](https://user-images.githubusercontent.com/928124/111540680-be5fc880-876f-11eb-83b0-e5de698b42dd.png)
 
 https://github.com/alicevision/meshroom/issues/236
+
+---
+You can also use Meshlab to bring your Blender model into the correct format: 
+    Open your exported .obj in MeshLab (~1 sec)
+    Press Ctrl+E to export it (~1 sec)
+    Hit "OK" (include UV coordinates)
+    Processing the texturing in Meshroom should be done without any problems or errors
+Source: https://github.com/alicevision/Meshroom/issues/236#issuecomment-1426818642
+
