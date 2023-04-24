@@ -95,3 +95,7 @@ Then connect the output of the 2 FeatureMatching nodes (one with CCTag and the o
 ![cctag44](https://user-images.githubusercontent.com/8138537/100210775-a851a200-2f0b-11eb-9802-48a5a8a3825c.jpg)
 (Create a new node or duplicate the existing node)
 
+--------
+
+With MR2023 it is now possible to debug the markers detected in the scene by writing all marker numbers and their relative distance to each other into the node log of the SMDistance node:
+![grafik](https://user-images.githubusercontent.com/8138537/234114967-f610c472-fcd2-4c87-a3eb-5a92e0528868.png)
