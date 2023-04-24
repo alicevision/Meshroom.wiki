@@ -99,3 +99,6 @@ Then connect the output of the 2 FeatureMatching nodes (one with CCTag and the o
 
 With MR2023 it is now possible to debug the markers detected in the scene by writing all marker numbers and their relative distance to each other into the node log of the SMDistance node:
 ![grafik](https://user-images.githubusercontent.com/8138537/234114967-f610c472-fcd2-4c87-a3eb-5a92e0528868.png)
+
+So in combination this is good for testing the scaling process:
+![grafik](https://user-images.githubusercontent.com/8138537/234116473-cb87f8be-822e-4355-a649-ea932727dc10.png)
