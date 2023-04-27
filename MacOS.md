@@ -1,6 +1,6 @@
 **Unfortunately there is no official MacOS release.**
 
-To build Meshroom on MacOS, you should follow the precise explanation by Ryan Baumann [on his blog](https://ryanfb.github.io/etc/2018/08/17/alicevision_and_meshroom_on_mac_os_x.html).
+To build Meshroom on MacOS, you should follow the precise explanation by Ryan Baumann [on his blog](https://ryanfb.github.io/etc/2018/08/17/alicevision_and_meshroom_on_mac_os_x.html). (outdated)
 
 [Read this issue](https://github.com/alicevision/AliceVision/issues/1071) for more information and updates.
 
