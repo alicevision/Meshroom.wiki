@@ -107,6 +107,6 @@ For instance, if you open multiple Meshroom on the same files (usually from mult
 Other Render Managers to evaluate: 
 
 https://coalition.readthedocs.io/en/latest/
-https://www.flamenco.io/
+
 https://prism-pipeline.com/pandora/ (looks to be easy to set up)
 https://github.com/chadmv/plow
