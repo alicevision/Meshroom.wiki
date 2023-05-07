@@ -1,8 +1,8 @@
 1. Image Masking -> https://github.com/alicevision/Meshroom/discussions/1993
 2. CCTAG nodes -> https://github.com/alicevision/Meshroom/wiki/CCTAG-scaling
 3. Color Checker
-4. New Documentation and Notes tab in nodes
-5. [Save an load Templates](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#5-save-and-load-templates)
+4. [New Documentation and Notes tab in nodes](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#4-new-documentation-and-notes-tab-in-nodes)
+5. [Save an load templates](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#5-save-and-load-templates)
 6. [Computation speed](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#6-computation-speed)
 
 
