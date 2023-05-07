@@ -3,7 +3,7 @@
 3. Color Checker
 4. New Documentation and Notes tab in nodes
 5. Save an load Templates
-6. Computation speed
+6. [Computation speed](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#6-computation-speed)
 
 
 ## 3. Color Checker
