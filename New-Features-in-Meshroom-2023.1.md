@@ -56,7 +56,7 @@ This is really useful for complex testing pipelines or custom workflows, so you 
 The default pipeline is not faster compared to previous versions, but there are improvements on the quality of the reconstruction.
 dspsift in Feature extraction is used by default, which provides much better results that the previous default sift.
 However this has an impact on the computation time.
-It is impressive, that the computation time for depthmap was reduced by ~50% compared to the previous version.
+It is impressive, that the computation time for depthmap was reduced by ~50% compared to the 2019 version.
 As an result, Meshroom can now run on Nvidia GPUs with less resources.
 
 ![grafik](https://user-images.githubusercontent.com/8138537/236703694-6f63b24a-69db-42ea-9892-cc97d8a9afb6.png)
