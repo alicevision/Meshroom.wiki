@@ -2,6 +2,7 @@
 2. CCTAG nodes -> https://github.com/alicevision/Meshroom/wiki/CCTAG-scaling
 3. Color Checker
 4. New Documentation and Notes tab in nodes
+5. Save an load Templates
 
 
 ## 3. Color Checker
@@ -43,3 +44,8 @@ Commonly used nodes will now include a short documentation (WIP)
 In the notes Tab, we can now add comments and change the name and color of the node. This is really useful when trying different iterations for a node.
 ![grafik](https://user-images.githubusercontent.com/8138537/236702003-8dabc6bb-5ccf-4934-8418-85f987451264.png)
 
+# 5. Save and load templates
+You can now save your favourite graph as template and even share it with others*.
+(*open the mg. file as text file to make sure no personal data like file paths are included) 
+This is really useful for complex testing pipelines or custom workflows, so you don´t have to recreate everything.
+![grafik](https://user-images.githubusercontent.com/8138537/236702180-090274db-66a6-4445-9d21-f19b0515026c.png)
