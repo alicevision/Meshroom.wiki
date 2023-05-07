@@ -2,7 +2,7 @@
 2. CCTAG nodes -> https://github.com/alicevision/Meshroom/wiki/CCTAG-scaling
 3. Color Checker
 4. New Documentation and Notes tab in nodes
-5. Save an load Templates
+5. [Save an load Templates](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#5-save-and-load-templates)
 6. [Computation speed](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#6-computation-speed)
 
 
