@@ -4,7 +4,7 @@
 4. [New Documentation and Notes tab in nodes](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#4-new-documentation-and-notes-tab-in-nodes)
 5. [Save an load templates](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#5-save-and-load-templates)
 6. [Computation speed](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#6-computation-speed)
-7. Adobe Digital Camera Profile and Lens Camera Profiles databases
+7. [Adobe Digital Camera Profile and Lens Camera Profiles databases](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#7-adobe-digital-camera-profile-and-lens-camera-profiles-databases)
 
 ## 3. Color Checker
 One of the new (Beta) nodes in Meshroom allow for Color Checker detection and correction.
