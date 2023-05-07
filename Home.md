@@ -4,10 +4,13 @@
 
 
 **Latest News (2023)**
+
 2023.1 is out
+
 https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1 (WIP)
 
 More:
+
 [Official Meshroom 3D reconstruction demo](https://www.youtube.com/watch?v=1U0g_zxVDdg)
 
 [Meshroom FMX2021 presentation](https://www.youtube.com/watch?v=7L6tj6MUP6M)
