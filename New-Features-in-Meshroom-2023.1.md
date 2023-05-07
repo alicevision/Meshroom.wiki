@@ -53,6 +53,11 @@ This is really useful for complex testing pipelines or custom workflows, so you 
 
 # 6. computation speed
 
+Major improvements of the depth map quality, performances and scalability. The full resolution can now be computed on most of the standard GPUs.
+FeatureExtraction is now using DSP-SIFT by default for the 3D Reconstruction pipeline.
+[nodes] DepthMap: depth map improvements https://github.com/alicevision/Meshroom/pull/1818
+Depth map refactoring https://github.com/alicevision/Meshroom/pull/680
+
 The default pipeline is not faster compared to previous versions, but there are improvements on the quality of the reconstruction.
 dspsift in Feature extraction is used by default, which provides much better results that the previous default sift.
 However this has an impact on the computation time.
@@ -65,6 +70,9 @@ If you are looking for speed over quality, enable advanced options in the node a
 (tests run with the monstree dataset)
 
 # 7. Adobe Digital Camera Profile and Lens Camera Profiles databases
+
+Add support for Lens Camera Profiles (LCP) https://github.com/alicevision/Meshroom/pull/1771
+
 Enhanced interpretation of RAW images, including new support for Adobe Digital Camera Profile and Lens Camera Profiles databases (if installed on your workstation).
 
 ![grafik](https://user-images.githubusercontent.com/8138537/236705179-7a8674b1-d045-4bb8-a912-e163d0b21595.png)
@@ -76,3 +84,11 @@ Download latest Adobe DNG Converter
 [Windows Download](https://www.adobe.com/go/dng_converter_win)
 
 [MacOS Download](https://www.adobe.com/go/dng_converter_mac)
+
+You can find LCP profiles for your camera under: %ALLUSERSPROFILE%\Adobe\CameraRaw\LensProfiles\1.0"
+
+https://rawpedia.rawtherapee.com/How_to_get_LCP_and_DCP_profiles
+
+Everyone can create LCP profiles using Adobe's [Lens Profile Creator](http://www.adobe.com/support/downloads/detail.jsp?ftpID=5490).
+
+(sidenote: it would be interesting to convert lensfun xml to adobe lcp for use in Meshroom: https://lensfun.github.io/manual/v0.3.95/lensfun-convert-lcp.html)
