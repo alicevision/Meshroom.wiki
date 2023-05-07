@@ -1,8 +1,10 @@
 1. Image Masking -> https://github.com/alicevision/Meshroom/discussions/1993
-2. Color Checker
+2. CCTAG nodes -> https://github.com/alicevision/Meshroom/wiki/CCTAG-scaling
+3. Color Checker
+4. New Documentation and Notes tab in nodes
 
 
-## Color Checker
+## 3. Color Checker
 One of the new (Beta) nodes in Meshroom allow for Color Checker detection and correction.
 This is really useful when working with RAW images in photogrammetry and panorama pipelines.
 (Note this is a beta feature and some functionality is not yet implemented)
@@ -33,4 +35,11 @@ The node assumes all the images to process are sharing the same colorimetric pro
 All the input images will get the same correction.
 If multiple color charts are submitted, only the first one will be taken in account.
 
+# 4. New Documentation and Notes tab in nodes
+
+Commonly used nodes will now include a short documentation (WIP)
+![grafik](https://user-images.githubusercontent.com/8138537/236701913-1c30fb61-99f6-4dca-bab9-82064400e438.png)
+
+In the notes Tab, we can now add comments and change the name and color of the node. This is really useful when trying different iterations for a node.
+![grafik](https://user-images.githubusercontent.com/8138537/236702003-8dabc6bb-5ccf-4934-8418-85f987451264.png)
 
