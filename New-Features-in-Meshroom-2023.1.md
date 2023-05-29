@@ -7,19 +7,31 @@
 7. [Adobe Digital Camera Profile and Lens Camera Profiles databases](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#7-adobe-digital-camera-profile-and-lens-camera-profiles-databases)
 
 ## 1. Image Masking
+
+
+
 The Input from the ImageMasking connects to CameraInit.
 The output of the ImageMasking node can be connected to FeatureExtraction (use mask for in camera estimation) Masking Input and the PrepareDenseScene Masking Input (applies the undistort to the mask and combines it with the RGB to a RGBA image).
 
 You can get the setting by hovering over the parameter (the hue info is missing in the gui at the moment):
 
-HSV
+**HSV**
+
+HSV mode is used for colour keying
+
 Green : default values
 
 White : Hue=AnyValue, Tolerance=1, minSaturation=0, maxSaturation=0.1, minValue=0.8, maxValue=1
 
 Black : Hue=AnyValue, Tolerance=1, minSaturation=0, maxSaturation=0.1, minValue=0, maxValue=0.2
 
+Blue : Hue=0.68, Tolerance=0.2, minSaturation=0.1, maxSaturation=0.1, minValue=0.1, maxValue=1
+
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/a3126468-06af-4464-a39c-3e853a0722f7)
+
+**AutoGreyscaleThreshold**
+
+Split depth images in two parts using https://en.wikipedia.org/wiki/Otsu%27s_method 
 
 
 #### 1.1 Combine CCTAG detection and Masking
