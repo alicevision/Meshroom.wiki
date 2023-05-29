@@ -6,6 +6,48 @@
 6. [Computation speed](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#6-computation-speed)
 7. [Adobe Digital Camera Profile and Lens Camera Profiles databases](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#7-adobe-digital-camera-profile-and-lens-camera-profiles-databases)
 
+## 1. Image Masking
+The Input from the ImageMasking connects to CameraInit.
+The output of the ImageMasking node can be connected to FeatureExtraction (use mask for in camera estimation) Masking Input and the PrepareDenseScene Masking Input (applies the undistort to the mask and combines it with the RGB to a RGBA image).
+
+You can get the setting by hovering over the parameter (but yes, the hue info is missing):
+HSV
+Green : default values
+White : Hue=AnyValue, Tolerance=1, minSaturation=0, maxSaturation=0.1, minValue=0.8, maxValue=1
+Black : Hue=AnyValue, Tolerance=1, minSaturation=0, maxSaturation=0.1, minValue=0, maxValue=0.2
+
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/a3126468-06af-4464-a39c-3e853a0722f7)
+
+
+#### 1.1 Combine CCTAG detection and Masking
+You can do the cctag detection with a parallel node similar to the workflow described in the section "Improve CCTAG detection" here https://github.com/alicevision/Meshroom/wiki/CCTAG-scaling
+
+
+    add the ImageMasking node to the default node graph
+    create a parallel branch for CCTAG detection only
+    use both branches as input in the StructureFromMotion node
+
+To check the FeatureExtraction results double click on the node. Disable the preview before double clicking on the node from the other branch, so the viewer updates correctly
+
+_*in the node configuration Note Tab you can rename your nodes and add comments or a custom colour_
+
+Here is the Meshroom.mg file content (copy-paste in text file and save it as .mg. Then in Meshroom go to File->Advanced->Import Template):
+https://gist.github.com/natowi/52eb673a75f9fbf6181b86bd879ada5a
+
+## 2. CCTAG - What is new?
+
+With MR2023 it is now possible to debug the markers detected in the scene by writing all marker numbers and their relative distance to each other into the node log of the SMDistance node: 
+
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/cfd703cc-9890-4080-8b5b-28b164684f28)
+
+
+So in combination this is good for testing the scaling process: 
+
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/f99fb6f9-2c76-493c-8be0-30a9313f1516)
+
+Read more about CCTAG usage here https://github.com/alicevision/Meshroom/wiki/CCTAG-scaling
+
+
 ## 3. Color Checker
 One of the new (Beta) nodes in Meshroom allow for Color Checker detection and correction.
 This is really useful when working with RAW images in photogrammetry and panorama pipelines.
