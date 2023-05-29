@@ -31,7 +31,7 @@ Blue : Hue=0.68, Tolerance=0.2, minSaturation=0.1, maxSaturation=0.1, minValue=0
 
 **AutoGreyscaleThreshold**
 
-Split depth images in two parts using https://en.wikipedia.org/wiki/Otsu%27s_method 
+Split depth images in two parts using https://en.wikipedia.org/wiki/Otsu%27s_method using opencv https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html
 
 
 #### 1.1 Combine CCTAG detection and Masking
