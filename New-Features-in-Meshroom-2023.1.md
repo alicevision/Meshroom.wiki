@@ -1,4 +1,4 @@
-1. Image Masking -> https://github.com/alicevision/Meshroom/discussions/1993
+1. [Image Masking](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#1-image-masking) 
 2. CCTAG nodes -> https://github.com/alicevision/Meshroom/wiki/CCTAG-scaling
 3. [Color Checker](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#3-color-checker)
 4. [New Documentation and Notes tab in nodes](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#4-new-documentation-and-notes-tab-in-nodes)
@@ -33,6 +33,8 @@ _*in the node configuration Note Tab you can rename your nodes and add comments 
 
 Here is the Meshroom.mg file content (copy-paste in text file and save it as .mg. Then in Meshroom go to File->Advanced->Import Template):
 https://gist.github.com/natowi/52eb673a75f9fbf6181b86bd879ada5a
+
+First posted here: https://github.com/alicevision/Meshroom/discussions/1993
 
 ## 2. CCTAG - What is new?
 
