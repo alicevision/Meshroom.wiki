@@ -10,10 +10,13 @@
 The Input from the ImageMasking connects to CameraInit.
 The output of the ImageMasking node can be connected to FeatureExtraction (use mask for in camera estimation) Masking Input and the PrepareDenseScene Masking Input (applies the undistort to the mask and combines it with the RGB to a RGBA image).
 
-You can get the setting by hovering over the parameter (but yes, the hue info is missing):
+You can get the setting by hovering over the parameter (the hue info is missing in the gui at the moment):
+
 HSV
 Green : default values
+
 White : Hue=AnyValue, Tolerance=1, minSaturation=0, maxSaturation=0.1, minValue=0.8, maxValue=1
+
 Black : Hue=AnyValue, Tolerance=1, minSaturation=0, maxSaturation=0.1, minValue=0, maxValue=0.2
 
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/a3126468-06af-4464-a39c-3e853a0722f7)
