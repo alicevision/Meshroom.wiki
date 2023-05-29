@@ -1,5 +1,5 @@
 1. [Image Masking](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#1-image-masking) 
-2. CCTAG nodes -> https://github.com/alicevision/Meshroom/wiki/CCTAG-scaling
+2. [CCTAG nodes: What is new?](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#2-cctag---what-is-new)
 3. [Color Checker](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#3-color-checker)
 4. [New Documentation and Notes tab in nodes](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#4-new-documentation-and-notes-tab-in-nodes)
 5. [Save an load templates](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#5-save-and-load-templates)
