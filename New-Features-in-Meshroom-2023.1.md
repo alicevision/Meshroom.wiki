@@ -4,7 +4,7 @@
 4. [New Documentation and Notes tab in nodes](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#4-new-documentation-and-notes-tab-in-nodes)
 5. [Save and load templates](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#5-save-and-load-templates)
 6. [Computation speed](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#6-computation-speed)
-7. [Adobe Digital Camera Profile and Lens Camera Profiles databases](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#7-adobe-digital-camera-profile-and-lens-camera-profiles-databases)
+7. [Adobe DNG Color Profile and Lens Camera Profiles databases](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#7-adobe-digital-camera-profile-and-lens-camera-profiles-databases)
 
 ## 1. Image Masking
 
@@ -128,11 +128,11 @@ If you are looking for speed over quality, enable advanced options in the node a
 ![grafik](https://user-images.githubusercontent.com/8138537/236703694-6f63b24a-69db-42ea-9892-cc97d8a9afb6.png)
 (tests run with the monstree dataset)
 
-# 7. Adobe Digital Camera Profile and Lens Camera Profiles databases
+# 7. Adobe DNG color Profile and Lens Camera Profiles databases
 
 Add support for Lens Camera Profiles (LCP) https://github.com/alicevision/Meshroom/pull/1771
 
-Enhanced interpretation of RAW images, including new support for Adobe Digital Camera Profile and Lens Camera Profiles databases (if installed on your workstation).
+Enhanced interpretation of RAW images, including new support for Adobe DNG Color Profile and Lens Camera Profiles databases (if installed on your workstation).
 
 ![grafik](https://user-images.githubusercontent.com/8138537/236705179-7a8674b1-d045-4bb8-a912-e163d0b21595.png)
 
