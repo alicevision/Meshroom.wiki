@@ -28,5 +28,6 @@ Use cameras center mean as frame origin
 
 https://github.com/alicevision/AliceVision/pull/1069 
 https://github.com/alicevision/Meshroom/pull/1954
+https://github.com/alicevision/Meshroom/pull/978
 
 https://github.com/alicevision/meshroom/issues/256#issuecomment-709983331
