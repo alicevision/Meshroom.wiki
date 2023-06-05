@@ -17,4 +17,16 @@ With the 2020 release you can now manually adjust the orientation of your model.
 
 ![sfmt2](https://user-images.githubusercontent.com/8138537/97085292-eca40680-161c-11eb-8961-12c02cd5c065.JPG)
 
+**If your images have GPS metadata, you may be able to use GPS alignment using the "auto" setting:** 
+
+"auto: Using X axis of all cameras as horizon. gps north and scale if available. cameras center mean is used as origin."
+
+Use cameras X axis to estimate the horizontal plane (and the horizon)
+Use GPS measurements (if available) to align the Z axis with the north
+Use GPS measurements (if available) to set the scale (otherwise scaled such that stddev=1)
+Use cameras center mean as frame origin
+
+https://github.com/alicevision/AliceVision/pull/1069 
+https://github.com/alicevision/Meshroom/pull/1954
+
 https://github.com/alicevision/meshroom/issues/256#issuecomment-709983331
