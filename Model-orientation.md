@@ -17,7 +17,7 @@ With the 2020 release you can now manually adjust the orientation of your model.
 
 ![sfmt2](https://user-images.githubusercontent.com/8138537/97085292-eca40680-161c-11eb-8961-12c02cd5c065.JPG)
 
-**If your images have GPS metadata, you may be able to use GPS alignment using the "auto" setting:** 
+**If your images have GPS metadata, you may be able to use GPS alignment using the "auto" setting (Meshroom 2023)** 
 
 "auto: Using X axis of all cameras as horizon. gps north and scale if available. cameras center mean is used as origin."
 
