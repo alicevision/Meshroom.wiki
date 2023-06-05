@@ -2,7 +2,7 @@
 2. [CCTAG nodes: What is new?](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#2-cctag---what-is-new)
 3. [Color Checker](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#3-color-checker)
 4. [New Documentation and Notes tab in nodes](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#4-new-documentation-and-notes-tab-in-nodes)
-5. [Save an load templates](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#5-save-and-load-templates)
+5. [Save and load templates](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#5-save-and-load-templates)
 6. [Computation speed](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#6-computation-speed)
 7. [Adobe Digital Camera Profile and Lens Camera Profiles databases](https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1#7-adobe-digital-camera-profile-and-lens-camera-profiles-databases)
 
