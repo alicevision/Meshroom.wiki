@@ -27,6 +27,8 @@ Black : Hue=AnyValue, Tolerance=1, minSaturation=0, maxSaturation=0.1, minValue=
 
 Blue : Hue=0.68, Tolerance=0.2, minSaturation=0.1, maxSaturation=0.1, minValue=0.1, maxValue=1
 
+Make a test run and check the output. Black areas will be masked out. Adjust the values as and disable "invert" when necessary
+
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/a3126468-06af-4464-a39c-3e853a0722f7)
 
 The node will compute an image mask like this:
