@@ -31,7 +31,13 @@ Blue : Hue=0.68, Tolerance=0.2, minSaturation=0.1, maxSaturation=0.1, minValue=0
 
 The node will compute an image mask like this:
 
-![grafik](https://github.com/alicevision/Meshroom/assets/8138537/4aaef8fc-d45e-47d2-8b70-5ace1fc936ca)
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/b9571c92-f3b5-415a-b2e8-3bf4bd901a6d)
+
+For Blue for example, disable the "invert" option to mask out the background
+Used options here were:
+
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/f30b0cb2-18cd-44b5-bf69-82fc66eaa9ee)
+
 
 
 **AutoGreyscaleThreshold**
