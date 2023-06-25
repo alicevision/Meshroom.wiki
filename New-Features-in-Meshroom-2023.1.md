@@ -29,6 +29,11 @@ Blue : Hue=0.68, Tolerance=0.2, minSaturation=0.1, maxSaturation=0.1, minValue=0
 
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/a3126468-06af-4464-a39c-3e853a0722f7)
 
+The node will compute an image mask like this:
+
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/4aaef8fc-d45e-47d2-8b70-5ace1fc936ca)
+
+
 **AutoGreyscaleThreshold**
 
 Split depth images in two parts using https://en.wikipedia.org/wiki/Otsu%27s_method using opencv https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html
