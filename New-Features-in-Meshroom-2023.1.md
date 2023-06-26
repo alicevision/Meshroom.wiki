@@ -164,3 +164,17 @@ https://rawpedia.rawtherapee.com/How_to_get_LCP_and_DCP_profiles
 Everyone can create LCP profiles using Adobe's [Lens Profile Creator](http://www.adobe.com/support/downloads/detail.jsp?ftpID=5490).
 
 (sidenote: it would be interesting to convert lensfun xml to adobe lcp for use in Meshroom: https://lensfun.github.io/manual/v0.3.95/lensfun-convert-lcp.html)
+
+# Release 2023.2
+
+## New Photometric Stereo nodes
+
+Input images need to be located in a folder that starts with 'ps_' to be grouped together using their pose ID. The photometric stereo cannot run otherwise
+
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/e8080d4c-c4ec-4645-bc61-4fd44b719c5b)
+
+
+## [ui] Display an icon on nodes that have viewable outputs
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/23f44eab-82e1-4258-ba06-79947bb8b8eb)
+
+
