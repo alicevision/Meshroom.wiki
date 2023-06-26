@@ -173,6 +173,7 @@ Input images need to be located in a folder that starts with 'ps_' to be grouped
 
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/e8080d4c-c4ec-4645-bc61-4fd44b719c5b)
 
+It is possible to use the <- and -> arrows in the node settings to position the circle on the sphere.
 
 ## [ui] Display an icon on nodes that have viewable outputs
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/23f44eab-82e1-4258-ba06-79947bb8b8eb)
