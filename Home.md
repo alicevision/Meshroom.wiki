@@ -5,9 +5,14 @@
 
 **Latest News (2023)**
 
-2023.1 is out
 
-https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1 and 2023.2 (WIP)
+2023.2 is out:
+
+https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.2
+
+2023.1 is out:
+
+https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1
 
 More:
 
