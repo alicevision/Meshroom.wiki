@@ -11,7 +11,7 @@ The light direction and intensity are provided with light balls - that need to b
 <img width="1396" alt="meshroom_PS1" src="https://github.com/alicevision/Meshroom/assets/1528446/206c7024-d70b-49c0-90a3-9294a18b6390">
 <img width="1840" alt="meshroom_PS2" src="https://github.com/alicevision/Meshroom/assets/1528446/4b2f9a3c-a2b2-4c70-a3a0-21859e4dbb83">
 
-Input images need to be located in a folder that starts with ‘ps_’ to be grouped together using their pose ID. The photometric stereo cannot run otherwise
+Input images need to be located in a folder that starts with ‘ps_’ to be grouped together using their pose ID. The photometric stereo cannot run otherwise. A sample dataset can be found here https://github.com/alicevision/dataset_photometricStereo
 
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/e8080d4c-c4ec-4645-bc61-4fd44b719c5b)
 
