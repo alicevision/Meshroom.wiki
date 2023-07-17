@@ -91,6 +91,7 @@ D: and a visual reference will be added to the view, so you can compare the colo
 E: by moving over the image, the rgb values will be shown in the upper right corner
 
 ![grafik](https://user-images.githubusercontent.com/8138537/236700497-5e6b0de1-6463-4cfe-ad35-0ec03a0eff17.png)
+(Images taken from [Triplegangers' Free Scan Sample](https://triplegangers.com/blog/cat/technology/post/free-scan-sample/), License: CC BY-NC-ND 4.0)
 
 ColorCheckerDetection: (BETA) \
 Performs Macbeth color checker chart detection.
