@@ -166,6 +166,9 @@ Everyone can create LCP profiles using Adobe's [Lens Profile Creator](http://www
 
 (sidenote: it would be interesting to convert lensfun xml to adobe lcp for use in Meshroom: https://lensfun.github.io/manual/v0.3.95/lensfun-convert-lcp.html)
 
+***
+
+
 # Release 2023.2
 
 ## New Photometric Stereo nodes
