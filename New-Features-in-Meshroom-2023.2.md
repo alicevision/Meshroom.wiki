@@ -23,6 +23,13 @@ It is possible to use the <- and -> arrows in the node settings to position the 
 We introduced a new camera tracking pipeline with distortion calibration (calculated with checkerboard detection), keyframes selection to separate tracking into 2 reconstruction phases (increase robustness) and scene geometry estimation with exports and preview.
 This new pipeline can take advantage of a pre-existing photogrammetry of the shooting set.
 
+The pipeline now has three CameraInit nodes, labelled as follows:
+
+- "InitPhotogrammetry", which is meant to be set with the images for the photogrammetry.
+- "InitLensGrid", which should be provided with the checkerboard (if it exists) for the distortion calibration. If no calibration grid is available, then the group of nodes (or the connection to ApplyCalibration) can be removed.
+- "InitShot", which is meant to be set with the images for the tracking.
+
+
 <img width="1919" alt="meshroom_CamTrack" src="https://github.com/alicevision/Meshroom/assets/1528446/61870989-1231-4892-98a3-47cc3eed19bc">
 
 
