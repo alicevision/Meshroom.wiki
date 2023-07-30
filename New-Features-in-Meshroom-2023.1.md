@@ -94,21 +94,29 @@ E: by moving over the image, the rgb values will be shown in the upper right cor
 (Images taken from [Triplegangers' Free Scan Sample](https://triplegangers.com/blog/cat/technology/post/free-scan-sample/), License: CC BY-NC-ND 4.0)
 
 ColorCheckerDetection: (BETA) \
+
 Performs Macbeth color checker chart detection.
+
 Outputs:
-the detected color charts position and colors
-the associated tranform matrix from "theoric" to "measured"
+
+- the detected color charts position and colors
+- the associated tranform matrix from "theoric" to "measured"
 assuming that the "theoric" Macbeth chart corners coordinates are:
 (0, 0), (1675, 0), (1675, 1125), (0, 1125)
+
 Dev notes:
+
 Fisheye/pinhole is not handled
 ColorCheckerViewer is unstable with multiple color chart within a same image
 
 ColorCheckerCorrection: (BETA) \
-Performs color calibration from Macbeth color checker chart.
-The node assumes all the images to process are sharing the same colorimetric properties.
-All the input images will get the same correction.
-If multiple color charts are submitted, only the first one will be taken in account.
+
+- Performs color calibration from Macbeth color checker chart.
+- The node assumes all the images to process are sharing the same colorimetric properties.
+- All the input images will get the same correction.
+- If multiple color charts are submitted, only the first one will be taken in account.
+
+- Color Correction is done with OpenCV ([COLORCHECKER_Macbeth](https://docs.opencv.org/4.x/de/df4/group__color__correction.html))
 
 # 4. New Documentation and Notes tab in nodes
 
