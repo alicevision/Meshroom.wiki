@@ -4,7 +4,7 @@ Meshroom now has a node "ImportFromKnownPoses" format and a sample of XML/JSON u
 
 Features list https://github.com/alicevision/AliceVision/pull/1078
 
-- Import known poses from a JSON file (camera poses and intrinsics)
+- Import known poses from a JSON file (camera poses and intrinsics) (Details on Meshroom SFM format, read below)
 - Import known poses from XMP (XML) files (camera poses and intrinsics) (Agisoft Cameras XML Export for example https://github.com/alicevision/Meshroom/issues/2158#issuecomment-1688088767)
 - Import known poses from a maya text file .ma (camera poses only).
 - [mesh] new remap visibility method without dense sfmData information. Guess visibilities from mesh orientation. It assumes that there is no occultation from non reconstructed elements.
