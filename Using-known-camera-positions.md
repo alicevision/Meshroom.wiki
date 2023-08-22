@@ -11,7 +11,9 @@ Features list https://github.com/alicevision/AliceVision/pull/1078
 - [mesh] obj loader: fix material index management when combining multiple ones
 - [sfm] incremental: optimize input when starting from known poses/landmarks
 
+Insert the node as follows and set the input for Known pose data. You probably want to enable FeatureMatching: FromKnownPoses option and maybe StructureFromMotion: lock cameras previously reconstructed, depending on your use case.
 
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/898bd7da-0010-497c-ad18-e56878153ff5)
 
 
 # Old notes on Using known camera positions (outdated, but may be useful)
