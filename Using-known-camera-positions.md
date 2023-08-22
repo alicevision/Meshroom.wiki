@@ -1,3 +1,20 @@
+# ImportFromKnownPoses
+Meshroom now has a node "ImportFromKnownPoses" format and a sample of XML/JSON used in the KnownPosesData.
+
+
+Features list https://github.com/alicevision/AliceVision/pull/1078
+
+- Import known poses from a JSON file (camera poses and intrinsics)
+- Import known poses from XMP (XML) files (camera poses and intrinsics) (Agisoft Cameras XML Export for example https://github.com/alicevision/Meshroom/issues/2158#issuecomment-1688088767)
+- Import known poses from a maya text file .ma (camera poses only).
+- [mesh] new remap visibility method without dense sfmData information. Guess visibilities from mesh orientation. It assumes that there is no occultation from non reconstructed elements.
+- [mesh] obj loader: fix material index management when combining multiple ones
+- [sfm] incremental: optimize input when starting from known poses/landmarks
+
+
+
+
+# Old notes on Using known camera positions (outdated, but may be useful)
 WIP (**experimental feature, don´t expect it to work right away. Some tinkering is required.**)
 
 (matchFromKnownCameraPoses in the FeatureMatching node is not available in the 2019 release. )
