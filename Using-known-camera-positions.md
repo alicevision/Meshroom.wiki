@@ -13,7 +13,7 @@ Features list https://github.com/alicevision/AliceVision/pull/1078
 
 Insert the node as follows and set the input for Known pose data. You probably want to enable FeatureMatching: FromKnownPoses option and maybe StructureFromMotion: lock cameras previously reconstructed, depending on your use case.
 
-![grafik](https://github.com/alicevision/Meshroom/assets/8138537/898bd7da-0010-497c-ad18-e56878153ff5)
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/ffef1ff6-a33f-4642-a9b4-4d47585fdaca)
 
 
 # Old notes on Using known camera positions (outdated, but may be useful)
