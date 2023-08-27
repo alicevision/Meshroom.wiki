@@ -4,9 +4,9 @@ To retexture a user mesh, you need to remove the input connection on Texturing n
 
 You can also duplicate the original Texturing node (right click > Duplicate) and make changes on this copy. 
 It should look like this:
-![grafik](https://github.com/alicevision/Meshroom/assets/8138537/bab563ed-8f05-4408-8660-4d075ee6755d)
 
 ![image](https://user-images.githubusercontent.com/1674646/45146228-be57d880-b1c2-11e8-9f6f-e9f143b13966.png)
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/bab563ed-8f05-4408-8660-4d075ee6755d)
 
 _(optional) You can also set `Padding` to 0 and check `Fill Holes` instead if you want to completely fill texture's blank space with plausible values._ 
 
