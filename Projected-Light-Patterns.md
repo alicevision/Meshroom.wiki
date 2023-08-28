@@ -13,6 +13,7 @@ It is possible to use different kinds of patterns. Random noise patters are reco
 Capture two images from each perspective. One with the pattern, one without pattern for texturing.
 Use a tripod or camera rig, as _both images need to be in the same position_.
 Do not change / move the light pattern or the object of interest while capturing.
+If this is not possible for you, take a look at [Using-separate-set-of-pictures-for-texturing](https://github.com/alicevision/Meshroom/wiki/Using-separate-set-of-pictures-for-texturing).
 
 Place the two image sets in different folders and rename the image files so **corresponding images have the same file name**.
 
