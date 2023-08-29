@@ -21,7 +21,7 @@ Original image example
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/006cab82-b0a7-4a9d-a534-79a4aa874cd7)
 
 Painted and sprinkled object with paint to improve reconstruction. It provides Meshroom with a number of features it can use during the photogrammetry process:
-![263544271-8633c7b3-aced-49d2-881c-2d08a41c5940](https://github.com/alicevision/Meshroom/assets/8138537/c4d3caf1-3bed-4817-a93b-16975dc9ce28)
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/31a5f791-4d6f-4550-85c6-90b85d82d603)
 
 Result:
 
