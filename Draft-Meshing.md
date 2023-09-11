@@ -12,7 +12,12 @@ This is the resulting node sequence:
 With the 2023 Release you can now directly load the Draft Meshing pipeline:
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/2efe28cf-5bd9-4b86-b84b-bfa56e00f071)
 
+To improve the reconstruction quality, adjust the Describer Density and Quality in the FeatureExtraction node.
+It can double the mesh count of the final result. Results may vary on your data. 
+Try different settings to find the ideal values for your use case.
 
+
+# Notes on Meshroom versions prior 2023
 
 **You should use the HIGH preset on the FeatureExtraction node to get enough density for the Meshing.** See [Reconstruction-parameters](https://github.com/alicevision/meshroom/wiki/Reconstruction-parameters)
 
