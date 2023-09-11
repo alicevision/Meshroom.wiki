@@ -9,6 +9,10 @@ This is the resulting node sequence:
 
 ![](https://user-images.githubusercontent.com/937836/111083124-2615d980-850c-11eb-89b0-c873f9223acf.png)
 
+With the 2023 Release you can now directly load the Draft Meshing pipeline:
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/2efe28cf-5bd9-4b86-b84b-bfa56e00f071)
+
+
 
 **You should use the HIGH preset on the FeatureExtraction node to get enough density for the Meshing.** See [Reconstruction-parameters](https://github.com/alicevision/meshroom/wiki/Reconstruction-parameters)
 
