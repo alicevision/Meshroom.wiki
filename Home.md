@@ -5,6 +5,9 @@
 
 **Latest News (2023)**
 
+2023.3
+https://github.com/alicevision/meshroom/blob/v2023.3.0/CHANGES.md
+
 
 2023.2 is out:
 
