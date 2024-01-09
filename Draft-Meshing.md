@@ -1,12 +1,13 @@
 It is possible to do a reconstruction without using the Depthmap node and thus without the need to use a Nvidia graphic card ([depthmap requires CUDA](https://github.com/alicevision/meshroom/wiki/Error:-This-program-needs-a-CUDA-Enabled-GPU)). It is much faster than depth map but the resulting mesh is low quality, so it is still recommended that the depthmap is used to generate the mesh if possible. 
 
-With the 2023 Release you can now directly load the Draft Meshing pipeline:
+With the 2023.3 Release you can now directly load the Draft Meshing pipeline:
 ![grafik](https://github.com/alicevision/Meshroom/assets/8138537/2efe28cf-5bd9-4b86-b84b-bfa56e00f071)
 
 To improve the reconstruction quality, adjust the Describer Density and Quality in the FeatureExtraction node.
 It can double the mesh count of the final result. Results may vary on your data. Enabling other describer types may help, too (try Akaze)
 Try different settings to find the ideal values for your use case.
 
+https://github.com/alicevision/Meshroom/issues/2292
 
 # Notes on Meshroom versions prior 2023 
 (Feature introduced in v2019.1)
