@@ -7,17 +7,6 @@ To improve the reconstruction quality, adjust the Describer Density and Quality 
 It can double the mesh count of the final result. Results may vary on your data. Enabling other describer types may help, too (try Akaze)
 Try different settings to find the ideal values for your use case.
 
-**In older versions**
-
-To set up the node sequence for draft meshing do the following:
-1. Delete the nodes `PrepareDenseScene`, `DepthMap` and `DepthMapFilter`
-2. Connect `StructureFromMotion.SfMData` to `Meshing.SfmData`
-3. Press the Auto-Layout button (located in the bottom left)
-
-This is the resulting node sequence:
-
-![](https://user-images.githubusercontent.com/937836/111083124-2615d980-850c-11eb-89b0-c873f9223acf.png)
-
 
 # Notes on Meshroom versions prior 2023 
 (Feature introduced in v2019.1)
