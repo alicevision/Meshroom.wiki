@@ -97,6 +97,10 @@ Then connect the output of the 2 FeatureMatching nodes (one with CCTag and the o
 
 (Create a new node or duplicate the existing node, note: if you duplicate the existing node, you have to detach the describer types connection to ba able to change the settings)
 
+Here you can find the advanced settings for geometric validation (Geometric filter type: no_filtering):
+![grafik](https://github.com/alicevision/Meshroom/assets/8138537/cb66b243-6867-43ae-8191-250495cc4f1a)
+
+
 --------
 
 With MR2023 it is now possible to debug the markers detected in the scene by writing all marker numbers and their relative distance to each other into the node log of the SMDistance node:
