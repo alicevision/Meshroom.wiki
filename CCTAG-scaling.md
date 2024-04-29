@@ -62,7 +62,7 @@ For the scaling and orientation to work, the CCTAG markers need to be positioned
 
 Example for four markers on a paper sheet, placed in a square, clockwise, with object of interest in the middle:
 
-cctag3: id0, id1, id2, id3, placed in a square with an equal distance of 200mm
+cctag3: id0, id1, id2, id3, placed in a square with an equal distance of 200mm (set the scaling factor to 2)
 
 In the FromMarker settings you now set the XYZ coordinates for the markers. Since the markers are placed on a flat paper, placed on a desk, **the workplane is the XZ plane**, therefore Y=0
 
