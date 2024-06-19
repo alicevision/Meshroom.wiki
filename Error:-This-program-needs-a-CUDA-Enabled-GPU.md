@@ -32,16 +32,19 @@ The depth map computation is implemented with CUDA and requires an NVIDIA GPU.
 
 [#218](https://github.com/alicevision/meshroom/issues/218) [#260](https://github.com/alicevision/meshroom/issues/260)
 
-[Request] Remove CUDA dependency [alicevision/#439](https://github.com/alicevision/AliceVision/issues/439)
-> Currently, we have neither the interest nor the resources to do another implementation of the CUDA code to another GPU framework.
-> If someone is willing to make this contribution, we will support and help for integration.[*](https://github.com/alicevision/AliceVision/issues/439#issuecomment-403820801)
+You can test out the first Version for Windows that, thanks to ZLUDA does not require a NVIDIA GPU:
+[Meshroom-2023.3.0-ZLUDA-2024-03.zip](https://github.com/natowi/meshroom_external_plugins/releases/download/test/Meshroom-2023.3.0-ZLUDA-2024-03.zip)
 
-# Can I use Meshroom without a NVIDIA GPU?
+[Request] Remove CUDA dependency [alicevision/#439](https://github.com/alicevision/AliceVision/issues/439)
+In addition to being able to run Meshroom using ZLUDA [Meshroom-2023.3.0-ZLUDA-2024-03.zip](https://github.com/natowi/meshroom_external_plugins/releases/download/test/Meshroom-2023.3.0-ZLUDA-2024-03.zip), [MeshroomResearch ](https://github.com/alicevision/MeshroomResearch)now allows to run COLMAP in the backend (or [MicMac](https://github.com/alicevision/MeshroomMicMac) if you like)
+
+# Can I use Meshroom without a GPU?
 Yes, but you have to use [Draft Meshing](https://github.com/alicevision/meshroom/wiki/Draft-Meshing) to complete the reconstruction.
 
-As of April 2024, [ZLUDA](https://github.com/vosen/ZLUDA/issues/79)supports Meshroom. This makes it possible to run Meshroom on computers with AMD GPUs https://github.com/alicevision/Meshroom/issues/595#issuecomment-2028438649
+As of April 2024, [ZLUDA](https://github.com/vosen/ZLUDA/issues/79) supports Meshroom. This makes it possible to run Meshroom on computers with AMD GPUs https://github.com/alicevision/Meshroom/issues/595#issuecomment-2028438649
+[Meshroom-2023.3.0-ZLUDA-2024-03.zip](https://github.com/natowi/meshroom_external_plugins/releases/download/test/Meshroom-2023.3.0-ZLUDA-2024-03.zip)
 
-# Why CUDA?
+# Why does Meshroom use CUDA?
 [Background](https://www.quora.com/Why-cant-a-deep-learning-framework-like-TensorFlow-support-all-GPUs-like-a-game-does-Many-games-in-the-market-support-almost-all-GPUs-from-AMD-and-Nvidia-Even-older-GPUs-are-supported-Why-cant-these-frameworks) on why CUDA is more popular than OpenCL/Vulkan
 
 [CUDA vs. OpenCL](https://medium.com/@stevenn.hansen/what-are-we-actually-doing-on-cuda-and-opencl-1020553bfcdb)
