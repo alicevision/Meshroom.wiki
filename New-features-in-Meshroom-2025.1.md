@@ -72,11 +72,16 @@ There are three modes:
 
 The capabilities of Meshroom for Reflectance Transformation Imaging (RTI) has been improved by adding an interactive visualization of albedo and normal maps with real-time lighting control to the Viewer. What is unique is the new MultiView Photometric Stereo pipeline that allows to reconstruct advanced surface detail with multiple light sources for each viewpoint.<br>
 You will need a [ScanRig](https://github.com/alicevision/ScanRig) or a LightDome (TBA) to fully utilize this capability.<br>
-_There currently is no other open source software with _ready to use Multiview Photometric Stereo capability_ on the market._
+_There currently is no other free open source software solutions with _ready to use Multiview Photometric Stereo capability_ on the market._
 
 
 # Point cloud and LIDAR
+
 There is first experimental support for point clouds and (E57, pc.ply) and meshing capabilities, allowing to add Lidar Scans to the mix.
+
+# Blender preview
+
+The ScenePreview node uses Blender to visualize a 3D model from a given set of cameras. The cameras must be a SfMData file in JSON format. For the 3D model it supports both point clouds in Alembic format and meshes in OBJ format. One frame per viewpoint will be rendered, and the undistorted views can optionally be used as background.
 
 ----
 
