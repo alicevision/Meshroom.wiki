@@ -83,6 +83,13 @@ There is first experimental support for point clouds and (E57, pc.ply) and meshi
 
 The ScenePreview node uses Blender to visualize a 3D model from a given set of cameras. The cameras must be a SfMData file in JSON format. For the 3D model it supports both point clouds in Alembic format and meshes in OBJ format. One frame per viewpoint will be rendered, and the undistorted views can optionally be used as background.
 
+# Survey point injection
+
+Inject survey points (3D world coordinates + 2D coordinates in a given frame) using a json file generated from 3D equalizer.
+Add survey points to sfmData and use survey points to constraint the pose estimation in the bundle adjustement.
+
+
+
 ----
 
 ...more to come
