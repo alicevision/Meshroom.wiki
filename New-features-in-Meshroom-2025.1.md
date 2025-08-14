@@ -37,7 +37,7 @@ It is part of the new Plugin System.
 A reason, why this release took this much time, was the internal restructuring of Meshroom to make it a more versatile
 node-based visual programming toolbox that allows to easily implement custom nodes.<br>
 This required some untangling of Meshroom and AliceVision. <br>
-Meshroom is still bundled with AliceVision, but it is now easier than ever to add your own nodes or alternate software/AI/ML support to Meshroom.
+Meshroom is still bundled with AliceVision, but it is now easier than ever to add your own nodes or support for custom code/AI/ML models and software.
 
 _Note: Currently you will need a Developer Version of Meshroom to test the new Plugins on Meshroom Hub._
 
