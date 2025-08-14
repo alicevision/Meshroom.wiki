@@ -2,30 +2,8 @@
 
 # Welcome to the Meshroom wiki!
 
-
-**Latest News (2023)**
-
-2023.3
-https://github.com/alicevision/meshroom/blob/v2023.3.0/CHANGES.md
-
-
-2023.2 is out:
-
-https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.2
-
-2023.1 is out:
-
-https://github.com/alicevision/Meshroom/wiki/New-Features-in-Meshroom-2023.1
-
-More:
-
-[Official Meshroom 3D reconstruction demo](https://www.youtube.com/watch?v=1U0g_zxVDdg)
-
-[Meshroom FMX2021 presentation](https://www.youtube.com/watch?v=7L6tj6MUP6M)
-
-[Meshroom Eurographics2021 presentation](https://www.youtube.com/watch?v=H69gpAm3SAY)
-
-[Official HDR 360 Panorama demo](https://www.youtube.com/watch?v=WLrB1eiw3Cc)
+What is coming in 2025.1 (preview): [New-features-in-Meshroom-2025.1](https://github.com/alicevision/Meshroom/wiki/New-features-in-Meshroom-2025.1)
+Release date is close.
 
 # How to get help
 
