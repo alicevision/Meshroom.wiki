@@ -7,6 +7,14 @@ Complete Meshroom Tutorial | Photogrammetry Course https://www.youtube.com/watch
 
 * [Meshroom: Open Source 3D Reconstruction Software](https://www.youtube.com/watch?v=v_O6tYKQEBA) by [Mikros Image](http://www.mikrosimage.com)
 
+[Official Meshroom 3D reconstruction demo](https://www.youtube.com/watch?v=1U0g_zxVDdg)
+
+[Meshroom FMX2021 presentation](https://www.youtube.com/watch?v=7L6tj6MUP6M)
+
+[Meshroom Eurographics2021 presentation](https://www.youtube.com/watch?v=H69gpAm3SAY)
+
+[Official HDR 360 Panorama demo](https://www.youtube.com/watch?v=WLrB1eiw3Cc)
+
 Overall presentation of the Meshroom software.
 
 * [Meshroom Tutorial on Sketchfab](https://sketchfab.com/blogs/community/tutorial-meshroom-for-beginners) by [Mikros Image](http://www.mikrosimage.com)
