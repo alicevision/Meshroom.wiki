@@ -1,5 +1,3 @@
-# New features in Meshroom 2025.1
-
 (Note: This is a pre-release article. More details and Images will be added within the next days)
 
 This is a short overview of some amazing new features of the Meshroom 2025.1 Release.<br>
