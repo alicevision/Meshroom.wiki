@@ -63,15 +63,16 @@ It is now possible to perform targeted reconstruction with automatic object segm
 The ImageDetectionPrompt and ImageSegmentationBox nodes generate bounded boxes corresponding to the input text prompt.<br>
 The Segment Anything model is used to generate a binary mask. This will vastly improve the results of turntable reconstructions or object reconstruction that requires merging two sides.<br>
 The segmentation model is bundled with Meshroom and allows for convenient mask generation and you have the option to choose between cpu and gpu.
+Once the Mask has been fed into the PrepareDenseScene node and executed, it is possible to double click o the node to preview the images with masks applied.
 
 There are three modes:
 - Object Reconstruction: New ImageDetectionPrompt and ImageSegmentationBox nodes are added to the default pipeline, parallel to
 - Object Reconstruction Turn Table: ImageDetectionPrompt and ImageSegmentationBox are inserted into the default photogrammetry pipeline prior FeatureExtraction.
 - Object Reconstruction Two Sides: A more complex pipeline having two Object Reconstruction pipelines, one for each side and a step to merge both.
-<img width="1157" height="379" alt="grafik" src="https://github.com/user-attachments/assets/2672adab-9e98-409c-adc2-c06fb67f2461" />
+<img width="1157" height="379" alt="grafik" src="https://github.com/user-attachments/assets/f1f2cbb1-c4e9-4108-94ca-67075d8949b8" />
 
 
-Once the Mask has been fed into the PrepareDenseScene node and executed, it is possible to double click o the node to preview the images with masks applied.
+
 
 
 # RTI and Multiview Photometric Stereo
