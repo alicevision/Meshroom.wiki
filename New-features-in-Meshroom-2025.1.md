@@ -105,6 +105,18 @@ The ScenePreview node uses Blender to visualize a 3D model from a given set of c
 Inject survey points (3D world coordinates + 2D coordinates in a given frame) using a json file generated from 3D equalizer.
 Add survey points to sfmData and use survey points to constraint the pose estimation in the bundle adjustement.
 
+# Graph Editor - Selecting Nodes
+
+<img width="762" height="269" alt="grafik" src="https://github.com/user-attachments/assets/3de94b35-0730-482e-b4ef-aea31689aa33" />
+Shift+dragging the mouse will open a selection area
+CTR+Click can select/deselect nodes
+
+Node Attributes can now be reduced:
+<img width="497" height="301" alt="grafik" src="https://github.com/user-attachments/assets/4ef94553-372d-4ad9-afe5-f3b8e27c8d4a" />
+
+A search for attributes is also available:
+<img width="497" height="277" alt="grafik" src="https://github.com/user-attachments/assets/326b6121-7d84-4339-8c5a-94886e1fb32d" />
+
 
 
 ----
