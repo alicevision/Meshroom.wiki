@@ -53,6 +53,9 @@ The new AI generated documentation will be of huge help https://deepwiki.com/ali
 
 First tests showed that the computation time of the default pipeline did not change much. It can be compared to the 2023 release.<br>
 However the quality of the reconstruction improved, especially if you use the new segmentation node to generate masks.
+In one case, DepthMap computation time was reduced from 15 minutes to 5 minutes by using the new masking/segmentation feature.
+The speed up is possible, because areas we don´t need anyway will not be calculated.
+It also drastically improved the final model completeness and quality.
 
 # Object Reconstruction & Segmentation
 
