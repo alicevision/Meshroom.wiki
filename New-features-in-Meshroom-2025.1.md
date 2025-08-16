@@ -66,10 +66,17 @@ The segmentation model is bundled with Meshroom and allows for convenient mask g
 Once the Mask has been fed into the PrepareDenseScene node and executed, it is possible to double click o the node to preview the images with masks applied.
 
 There are three modes:
-- Object Reconstruction: New ImageDetectionPrompt and ImageSegmentationBox nodes are added to the default pipeline, parallel to
-- Object Reconstruction Turn Table: ImageDetectionPrompt and ImageSegmentationBox are inserted into the default photogrammetry pipeline prior FeatureExtraction.
+- Object Reconstruction: New ImageDetectionPrompt and ImageSegmentationBox nodes are added to the default pipeline, parallel to the Sfm related nodes. This is done in parallel, so the surrounding can be used if needed. Image segmentation can than be used to focus on the object of interest.
+<img width="1100" height="208" alt="grafik" src="https://github.com/user-attachments/assets/db587a5e-1915-4d8b-8b6c-7fe18366739a" />
+
+- Object Reconstruction Turn Table: ImageDetectionPrompt and ImageSegmentationBox are inserted into the default photogrammetry pipeline prior FeatureExtraction. This is done to remove the static background that otherwise would cause trouble with the reconstruction.
+<img width="1429" height="153" alt="grafik" src="https://github.com/user-attachments/assets/1163f62a-188d-4ff9-a1cc-3abd166636bc" />
+
 - Object Reconstruction Two Sides: A more complex pipeline having two Object Reconstruction pipelines, one for each side and a step to merge both.
 <img width="1157" height="379" alt="grafik" src="https://github.com/user-attachments/assets/f1f2cbb1-c4e9-4108-94ca-67075d8949b8" />
+To add images from Side A, add them to Image Viewer group 1
+<img width="260" height="154" alt="grafik" src="https://github.com/user-attachments/assets/af6843e7-0731-40bc-88a2-fed957b00d1b" />
+To add images from Side B, add them to Image Viewer group 2
 
 
 
