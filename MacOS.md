@@ -1,6 +1,7 @@
 **Unfortunately there is no official MacOS release.**
 
 However, there is hope now: https://github.com/philippremy/MTL-AliceVision
+Read on here: https://github.com/alicevision/AliceVision/issues/439#issuecomment-3193841200
 
 ---
 
