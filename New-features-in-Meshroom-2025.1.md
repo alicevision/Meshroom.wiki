@@ -68,6 +68,8 @@ There are three modes:
 - Object Reconstruction: New ImageDetectionPrompt and ImageSegmentationBox nodes are added to the default pipeline, parallel to
 - Object Reconstruction Turn Table: ImageDetectionPrompt and ImageSegmentationBox are inserted into the default photogrammetry pipeline prior FeatureExtraction.
 - Object Reconstruction Two Sides: A more complex pipeline having two Object Reconstruction pipelines, one for each side and a step to merge both.
+<img width="1157" height="379" alt="grafik" src="https://github.com/user-attachments/assets/2672adab-9e98-409c-adc2-c06fb67f2461" />
+
 
 Once the Mask has been fed into the PrepareDenseScene node and executed, it is possible to double click o the node to preview the images with masks applied.
 
