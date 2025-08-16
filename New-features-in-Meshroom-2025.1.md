@@ -69,6 +69,8 @@ There are three modes:
 - Object Reconstruction Turn Table: ImageDetectionPrompt and ImageSegmentationBox are inserted into the default photogrammetry pipeline prior FeatureExtraction.
 - Object Reconstruction Two Sides: A more complex pipeline having two Object Reconstruction pipelines, one for each side and a step to merge both.
 
+Once the Mask has been fed into the PrepareDenseScene node and executed, it is possible to double click o the node to preview the images with masks applied.
+
 
 # RTI and Multiview Photometric Stereo
 
