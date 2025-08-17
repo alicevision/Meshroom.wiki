@@ -123,7 +123,7 @@ Normal Maps World:<br>
 Albedo Maps:<br>
 <img width="1160" height="556" alt="grafik" src="https://github.com/user-attachments/assets/a61ed5bb-28a0-4019-a450-145be8f4903f" />
 <br>
-Note: once you activate the "Display Phong Lighting: Photometric Stereo"<br> 
+Note: While the "Display Phong Lighting: Photometric Stereo" is active, the other view modes cannot be used<br> 
 <img width="991" height="620" alt="grafik" src="https://github.com/user-attachments/assets/4c6459df-f13b-46fc-98eb-f7d6d9aca769" />
 
 Now we can change the lighting:
