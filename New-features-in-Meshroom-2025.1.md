@@ -136,7 +136,7 @@ Now we can change the lighting:
 
 ## MultiView Photometric Stereo
 
-We now have a graph template to run Photometric Stereo on multiple poses.
+We now have a graph template to run Photometric Stereo on multiple views.
 <img width="1374" height="457" alt="grafik" src="https://github.com/user-attachments/assets/9786aad9-e543-4de4-be0f-95753b026b8b" />
 {Details on the steps are WIP.}
 
