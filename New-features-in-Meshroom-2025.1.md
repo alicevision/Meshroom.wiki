@@ -5,7 +5,8 @@ _It is a huge release with 330 implemented changes in Meshroom and 253 in AliceV
 You will be able to read the full release notes (here AliceVision) and (here Meshroom)
 
 There are many User Interface updates throughout Meshroom.<br>
-Some features are not yet fully refined, so feel free to create a [Feature Request (New Issue)](https://github.com/alicevision/Meshroom/issues).
+Please indulge us, as some features are not yet fully refined.
+Feel free to create a [Feature Request (New Issue)](https://github.com/alicevision/Meshroom/issues).
 <br>You can filter for known issues using this [link](https://github.com/alicevision/Meshroom/issues?q=state%3Aopen%20label%3A%222025.1%22)
 
 # UI updates and changes
