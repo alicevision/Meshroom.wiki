@@ -99,6 +99,38 @@ The capabilities of Meshroom for Reflectance Transformation Imaging (RTI) has be
 You will need a [ScanRig](https://github.com/alicevision/ScanRig) or a LightDome (TBA) to fully utilize this capability.<br>
 _There currently is no other free open source software solutions with _ready to use Multiview Photometric Stereo capability_ on the market._
 
+## Photometric Stereo
+Before starting, add the prefix **ps_** the folder with your images, otherwise the Photometric Stereo node will not be able to process the images and throw the "[warning] No images shared the same pose ID. Input images need to be located in a folder that starts with 'ps_' to be grouped together using their pose ID. The photometric stereo cannot run otherwise.".
+
+Add the images to the Photometric Stereo graph.
+
+You can try "Automatic Sphere Detection", however if you get the "[warning] Mismatch between the number of images and the number of light intensities (% images, % light intensities). This might happen when no sphere was detected for an image in the list, and thus light was not calibrated for it." you need to manually set the Sphere.<br>
+<img width="415" height="480" alt="grafik" src="https://github.com/user-attachments/assets/269e58d0-10a1-4388-8edd-c94fd8a0c31a" />
+
+Once computation is complete, multiple results can be shown in the Image Viewer:<br>
+<img width="985" height="144" alt="grafik" src="https://github.com/user-attachments/assets/03c17fc2-eaa6-4246-ac94-090f71e15b16" />
+
+
+Normal Map:<br>
+<img width="1165" height="553" alt="grafik" src="https://github.com/user-attachments/assets/936ee098-47c9-4043-95ba-5e8e37558427" />
+
+Normal Maps Camera (in flase colors):<br>
+<img width="1169" height="577" alt="grafik" src="https://github.com/user-attachments/assets/d776046b-7989-41f0-b5a2-93ead6157b50" />
+
+Normal Maps World:<br>
+<img width="1155" height="585" alt="grafik" src="https://github.com/user-attachments/assets/967c742a-6294-46d7-bb83-019c31ecfbf8" />
+
+Albedo Maps:<br>
+<img width="1160" height="556" alt="grafik" src="https://github.com/user-attachments/assets/a61ed5bb-28a0-4019-a450-145be8f4903f" />
+<br>
+Note: once you activate the "Display Phong Lighting: Photometric Stereo"<br> 
+<img width="991" height="620" alt="grafik" src="https://github.com/user-attachments/assets/4c6459df-f13b-46fc-98eb-f7d6d9aca769" />
+
+Now we can change the lighting:
+<img width="800" height="499" alt="grafik" src="https://github.com/user-attachments/assets/752c9fb8-91b3-4510-998d-6812f0ecf3f3" />
+
+
+
 
 # Point cloud and LIDAR
 
