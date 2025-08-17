@@ -99,7 +99,12 @@ The capabilities of Meshroom for Reflectance Transformation Imaging (RTI) has be
 You will need a [ScanRig](https://github.com/alicevision/ScanRig) or a LightDome (TBA) to fully utilize this capability.<br>
 _There currently is no other free open source software solutions with _ready to use Multiview Photometric Stereo capability_ on the market._
 
-## Photometric Stereo
+## Photometric Stereo (RTI)
+
+Please check out the tutorials on how to capture images:<br>
+[Introduction to Reflectance Transformation Imaging (RTI) ->YT](https://www.youtube.com/watch?v=W-T5Sqp5C0U)<br>
+[Reflectance Transformation Imaging: Dataset Capturing with Highlight RTI ->YT](https://www.youtube.com/watch?v=ZfSWWfMqIQM)
+
 Before starting, add the prefix **ps_** the folder with your images, otherwise the Photometric Stereo node will not be able to process the images and throw the "[warning] No images shared the same pose ID. Input images need to be located in a folder that starts with 'ps_' to be grouped together using their pose ID. The photometric stereo cannot run otherwise.".
 
 Add the images to the Photometric Stereo graph.
@@ -129,6 +134,15 @@ Note: While the "Display Phong Lighting: Photometric Stereo" is active, the othe
 Now we can change the lighting:
 <img width="800" height="499" alt="grafik" src="https://github.com/user-attachments/assets/752c9fb8-91b3-4510-998d-6812f0ecf3f3" />
 
+## MultiView Photometric Stereo
+
+We now have a graph template to run Photometric Stereo on multiple poses.
+<img width="1374" height="457" alt="grafik" src="https://github.com/user-attachments/assets/9786aad9-e543-4de4-be0f-95753b026b8b" />
+{Details on the steps are WIP.}
+
+The final model can then be relit: 
+
+<img width="857" height="643" alt="grafik" src="https://github.com/user-attachments/assets/be214f90-1637-4a03-ab2a-4c26916df222" />
 
 
 
