@@ -125,7 +125,7 @@ Once computation is complete, multiple results can be shown in the Image Viewer:
 
 
 Image Gallery, Albedo Maps, Normal Maps World, Normal Maps Camera (false colors), Normal Maps Camera
-<img width="3775" height="1389" alt="grafik" src="https://github.com/user-attachments/assets/300ba8c8-f614-404e-aaac-16b63ba9f2a5" />
+<img width="1318" height="242" alt="grafik" src="https://github.com/user-attachments/assets/b05fa287-827a-483f-9d2d-1dbf978068ea" />
 
 
 Note: While the "Display Phong Lighting: Photometric Stereo" is active, the other view modes cannot be used<br> 
