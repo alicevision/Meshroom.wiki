@@ -96,7 +96,7 @@ The masked out parts are matched to each other and the two individual reconstruc
 # RTI and Multiview Photometric Stereo
 
 The capabilities of Meshroom for Reflectance Transformation Imaging (RTI) has been improved by adding an interactive visualization of albedo and normal maps with real-time lighting control to the Viewer. What is unique is the new MultiView Photometric Stereo pipeline that allows to reconstruct advanced surface detail with multiple light sources for each viewpoint.<br>
-You will need a [ScanRig](https://github.com/alicevision/ScanRig) or a LightDome (TBA) to fully utilize this capability.<br>
+For best results a [ScanRig](https://github.com/alicevision/ScanRig) or a LightDome (TBA) is recommended to fully utilise this capability. Manually moving the light source is also possible.<br>
 _There currently is no other free open source software solutions with _ready to use Multiview Photometric Stereo capability_ on the market._
 
 ## Photometric Stereo (RTI)
@@ -119,8 +119,8 @@ Once computation is complete, multiple results can be shown in the Image Viewer:
 Normal Map:<br>
 <img width="1165" height="553" alt="grafik" src="https://github.com/user-attachments/assets/936ee098-47c9-4043-95ba-5e8e37558427" />
 
-Normal Maps Camera (in flase colors):<br>
-<img width="1169" height="577" alt="grafik" src="https://github.com/user-attachments/assets/d776046b-7989-41f0-b5a2-93ead6157b50" />
+Normal Maps Camera (in false colors):<br>
+<img width="1409" height="949" alt="grafik" src="https://github.com/user-attachments/assets/cb3d66a0-1a6b-4da3-98ab-5c1055dc69cc" />
 
 Normal Maps World:<br>
 <img width="1155" height="585" alt="grafik" src="https://github.com/user-attachments/assets/967c742a-6294-46d7-bb83-019c31ecfbf8" />
