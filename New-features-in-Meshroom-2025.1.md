@@ -139,7 +139,7 @@ Now we can change the lighting:
 We now have a graph template to run Photometric Stereo on multiple views.
 <img width="1374" height="457" alt="grafik" src="https://github.com/user-attachments/assets/9786aad9-e543-4de4-be0f-95753b026b8b" />
 
-The folder also has to start with **ps_** additionally, the image set without changing light conditions must have "ambiant" (yes, this is a baked in typo) in the file name. Those files will be used for SfM. The SfM Filter node separates the images and passes them on to the SfM or Photometric nodes.
+The folder also has to start with **ps_** additionally, the image set without changing light conditions must have "ambient" in the file name. Those files will be used for SfM. The SfM Filter node separates the images and passes them on to the SfM or Photometric nodes.
 <img width="496" height="241" alt="grafik" src="https://github.com/user-attachments/assets/5527be76-d9e9-4119-9e30-18a85c4e81bb" />
 
 
