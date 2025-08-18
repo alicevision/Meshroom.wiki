@@ -151,7 +151,8 @@ The folder also has to start with **ps_** additionally, the image set without ch
 
 The final model can then be relit: 
 
-<img width="857" height="643" alt="grafik" src="https://github.com/user-attachments/assets/be214f90-1637-4a03-ab2a-4c26916df222" />
+![E6CA087A-7121-4914-AC30-37AD3B2B216D](https://github.com/user-attachments/assets/2fc327eb-c9c4-4fef-aa94-ba583f69fbf4)
+
 
 
 
