@@ -99,6 +99,12 @@ The capabilities of Meshroom for Reflectance Transformation Imaging (RTI) has be
 For best results a [ScanRig](https://github.com/alicevision/ScanRig) or a LightDome (TBA) is recommended to fully utilise this capability. Manually moving the light source is also possible.<br>
 _There currently is no other free open source software solutions with _ready to use Multiview Photometric Stereo capability_ on the market._
 
+<img width="784" height="608" alt="grafik" src="https://github.com/user-attachments/assets/8a8092b8-5f91-42b4-8f7f-a4ba312e4485" />
+
+
+<img width="784" height="24" alt="250147770-4b2f9a3c-a2b2-4c70-a3a0-21859e4dbb83" src="https://github.com/user-attachments/assets/4599c52c-f17b-4e80-aacd-73d366b0427e" />
+
+
 ## Photometric Stereo (RTI)
 
 Please check out the tutorials on how to capture images:<br>
@@ -110,24 +116,18 @@ Before starting, add the prefix **ps_** the folder with your images, otherwise t
 Add the images to the Photometric Stereo graph.
 
 You can try "Automatic Sphere Detection", however if you get the "[warning] Mismatch between the number of images and the number of light intensities (% images, % light intensities). This might happen when no sphere was detected for an image in the list, and thus light was not calibrated for it." you need to manually set the Sphere.<br>
-<img width="415" height="480" alt="grafik" src="https://github.com/user-attachments/assets/269e58d0-10a1-4388-8edd-c94fd8a0c31a" />
+
+<img width="515" height="880" alt="grafik" src="https://github.com/user-attachments/assets/cfbaff44-fb00-4126-8828-147cae00b89d" />
 
 Once computation is complete, multiple results can be shown in the Image Viewer:<br>
-<img width="985" height="144" alt="grafik" src="https://github.com/user-attachments/assets/03c17fc2-eaa6-4246-ac94-090f71e15b16" />
+<img width="709" height="306" alt="grafik" src="https://github.com/user-attachments/assets/bfad7031-dcfd-4018-9f88-9e9aa8b56cc3" />
 
 
-Normal Map:<br>
-<img width="1165" height="553" alt="grafik" src="https://github.com/user-attachments/assets/936ee098-47c9-4043-95ba-5e8e37558427" />
 
-Normal Maps Camera (in false colors):<br>
-<img width="1409" height="949" alt="grafik" src="https://github.com/user-attachments/assets/cb3d66a0-1a6b-4da3-98ab-5c1055dc69cc" />
+Image Gallery, Albedo Maps, Normal Maps World, Normal Maps Camera (false colors), Normal Maps Camera
+<img width="3775" height="1389" alt="grafik" src="https://github.com/user-attachments/assets/300ba8c8-f614-404e-aaac-16b63ba9f2a5" />
 
-Normal Maps World:<br>
-<img width="1155" height="585" alt="grafik" src="https://github.com/user-attachments/assets/967c742a-6294-46d7-bb83-019c31ecfbf8" />
 
-Albedo Maps:<br>
-<img width="1160" height="556" alt="grafik" src="https://github.com/user-attachments/assets/a61ed5bb-28a0-4019-a450-145be8f4903f" />
-<br>
 Note: While the "Display Phong Lighting: Photometric Stereo" is active, the other view modes cannot be used<br> 
 <img width="991" height="620" alt="grafik" src="https://github.com/user-attachments/assets/4c6459df-f13b-46fc-98eb-f7d6d9aca769" />
 
