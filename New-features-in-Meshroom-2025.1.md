@@ -179,3 +179,7 @@ A search for attributes is also available:
 ----
 
 ...more to come
+
+
+Note:
+The "Live Reconstruction" feature has been removed from the 2025.1 release.
