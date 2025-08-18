@@ -58,12 +58,13 @@ However the quality of the reconstruction improved, especially if you use the ne
 In one case, DepthMap computation time was reduced from 15 minutes to 5 minutes by using the new masking/segmentation feature.
 The speed up is possible, because areas we don´t need anyway will not be calculated.
 It also drastically improved the final model completeness and quality.
-<img width="1523" height="277" alt="grafik" src="https://github.com/user-attachments/assets/e2f2ed5d-9fc1-4b69-a9a1-706d811dc9c2" />
+<img width="1523" height="257" alt="grafik" src="https://github.com/user-attachments/assets/e2f2ed5d-9fc1-4b69-a9a1-706d811dc9c2" />
 View on Sketchfab: [2023.2](https://skfb.ly/pApVQ), [2025.1 Draft Meshing](https://sketchfab.com/3d-models/chinese-stone-pillar-draft-meshing-fdd45b3f59f9405ea30ac1081730fd6c), [Default Photogrammetry Pipeline with Depth reconstruction](https://skfb.ly/pApTV)
 
 # Object Reconstruction & Segmentation
 
 <img width="484" height="274" alt="grafik" src="https://github.com/user-attachments/assets/38f800e2-fccd-43df-aec7-c38084fcf5e7" />
+
 [View on Sketchfab](https://skfb.ly/pA7n9)
 
 It is now possible to perform targeted reconstruction with automatic object segmentation.<br>
