@@ -2,8 +2,7 @@
 
 # Welcome to the Meshroom wiki!
 
-What is coming in 2025.1 (preview): [New-features-in-Meshroom-2025.1](https://github.com/alicevision/Meshroom/wiki/New-features-in-Meshroom-2025.1)
-Release date is close.
+What is new in 2025.1: [New-features-in-Meshroom-2025.1](https://github.com/alicevision/Meshroom/wiki/New-features-in-Meshroom-2025.1)
 
 # How to get help
 
