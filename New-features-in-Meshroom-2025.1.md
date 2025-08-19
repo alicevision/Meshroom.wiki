@@ -44,23 +44,15 @@ Meshroom is still bundled with AliceVision, but it is now easier than ever to ad
 
 _Note: Currently you will need a Developer Version of Meshroom to test the new Plugins on Meshroom Hub._
 
-MeshroomHub Plugins
+We're excited to introduce new experimental Machine Learning plugins available on [github.com/meshroomHub](http://github.com/meshroomHub). These plugins showcase the future of Meshroom workflows, though they currently require some development expertise (cloning repositories, installing dependencies, and configuring Python environments) and cannot be installed through the user interface yet.
 
-    We're excited to introduce new experimental Machine Learning plugins available on [github.com/meshroomHub](http://github.com/meshroomHub). These plugins showcase the future of Meshroom workflows, though they currently require some development expertise (cloning repositories, installing dependencies, and configuring Python environments) and cannot be installed through the user interface yet.
-
-        mrGSplat: Gaussian Splat optimization and rendering
-
-        mrDepthEstimation: Monocular depth inference
-
-        mrDenseMotion: Optical flow estimation
-
-        mrRoma: Dense deep feature matching
-
-        mrIntrinsicImageDecomposition: Albedo, normals, and material extraction
-
-        mrDeblurring: Video deblurring
-
-        mrGeolocation: GPS extraction and geographic models download
+- mrGSplat: Gaussian Splat optimization and rendering
+- mrDepthEstimation: Monocular depth inference
+- mrDenseMotion: Optical flow estimation
+- mrRoma: Dense deep feature matching
+- mrIntrinsicImageDecomposition: Albedo, normals, and material extraction
+- mrDeblurring: Video deblurring
+- mrGeolocation: GPS extraction and geographic models download
 
 As you can see, it is not possible to bundle all features that are available as Plugins in the main Meshroom release due to the many dependencies and file size.<br>
 With the Plugin system you will be able to only install the functionality you need.<br>
