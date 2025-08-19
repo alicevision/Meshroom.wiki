@@ -3,6 +3,7 @@
 # Welcome to the Meshroom wiki!
 
 What is new in 2025.1: [New-features-in-Meshroom-2025.1](https://github.com/alicevision/Meshroom/wiki/New-features-in-Meshroom-2025.1)
+Note: The Meshroom documentation will be updated soon.
 
 # How to get help
 
