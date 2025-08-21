@@ -3,7 +3,14 @@
 # Welcome to the Meshroom wiki!
 
 What is new in 2025.1: [New-features-in-Meshroom-2025.1](https://github.com/alicevision/Meshroom/wiki/New-features-in-Meshroom-2025.1)
+
 Note: The Meshroom documentation will be updated soon.
+
+Meshroom news published:
+[MCP](https://www.mpcvfx.com/en/news/mpc-celebrates-the-release-of-meshroom-2025-1-0/)<br>
+[Digitalproduction](https://digitalproduction.com/2025/08/20/meshroom-2025-1-templates-plugins-and-photometric-stereo/)
+
+
 
 # How to get help
 
