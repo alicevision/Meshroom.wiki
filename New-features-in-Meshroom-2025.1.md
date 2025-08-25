@@ -9,6 +9,15 @@ Please indulge us, as some features are not yet fully refined.<br>
 <br>You can filter for known issues using this [link](https://github.com/alicevision/Meshroom/issues?q=state%3Aopen%20label%3A%222025.1%22) <br>
 Feel free to create a [Feature Request (New Issue)](https://github.com/alicevision/Meshroom/issues).
 
+# System requirements
+
+For use of external plugins, the system requirements of the embedded projects apply:
+
+- https://github.com/meshroomHub/mrDepthEstimation (using https://github.com/microsoft/MoGe and https://github.com/DepthAnything/Video-Depth-Anything)
+- https://github.com/meshroomHub/mrSegmentation (using [Recognize Anything Plus Model (RAM++)](https://github.com/xinyu1205/recognize-anything?tab=readme-ov-file#toolbox-checkpoints), [Grouding DINO](https://github.com/IDEA-Research/GroundingDINO?tab=readme-ov-file#hammer_and_wrench-install), [Segment Anything Model (SAM)](https://github.com/facebookresearch/segment-anything?tab=readme-ov-file#segment-anything) )
+- https://github.com/meshroomHub/mrGSplat (using https://github.com/nerfstudio-project/gsplat)
+- https://github.com/meshroomHub/mrDebluring (using https://kaist-viclab.github.io/fmanet-site/)
+
 
 # UI updates and changes
 
