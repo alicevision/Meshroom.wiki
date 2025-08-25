@@ -18,6 +18,8 @@ For use of external plugins, the system requirements of the embedded projects ap
 - https://github.com/meshroomHub/mrGSplat (using https://github.com/nerfstudio-project/gsplat)
 - https://github.com/meshroomHub/mrDebluring (using https://kaist-viclab.github.io/fmanet-site/)
 
+Note: mrSegmentation is currently the only plugin shipped with Meshroom
+
 
 # UI updates and changes
 
