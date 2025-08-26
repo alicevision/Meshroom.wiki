@@ -65,3 +65,9 @@ https://github.com/alicevision/meshroom/issues/767#issuecomment-736286949
 https://github.com/alicevision/meshroom/issues/1218
 
 https://medium.com/@aj7amigo/build-your-3d-models-with-ease-19078b50dcc
+
+
+
+---
+
+Alternative: https://www.reddit.com/r/Meshroom/comments/1kckj7d/meshroom_using_remote_gpu/ or https://www.linkedin.com/posts/nebulacloudplatform_photogrammetry-meshroom-alicevision-activity-7357677933710204928-hHjX
