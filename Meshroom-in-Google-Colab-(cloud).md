@@ -22,8 +22,8 @@ For every 12hrs or so Disk, RAM, VRAM, CPU cache etc data that is on our alloted
 ----
 Go to https://colab.research.google.com and login.
 
-You can open this ready to use [MeshroomColab Notebook](https://colab.research.google.com/gist/natowi/3044484ad0c98877692c399297e3ab7e/meshroomcolab.ipynb). If you have any questions, please go to the [MeshroomColab.ipynb GIST](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e)
-Before you can compute your own dataset, you NEED to change under Runtime->Change Runtime the selector to GPU. Otherwise it won't work!
+You can open this ready to use MeshroomColab Notebook [Version 2019.2](https://colab.research.google.com/gist/natowi/3044484ad0c98877692c399297e3ab7e/meshroomcolab.ipynb) / [Version 2025.1](https://gist.github.com/erfto1/f4ef7ea8915df41f66c65618b9e45ea7). If you have any questions, please go to the [MeshroomColab.ipynb 2019.1 GIST](https://gist.github.com/natowi/3044484ad0c98877692c399297e3ab7e) or [2025.1 Gist](https://gist.github.com/erfto1/f4ef7ea8915df41f66c65618b9e45ea7)
+Before you can compute your own dataset, you HAVE to change under Runtime->Change Runtime the selector to GPU. Otherwise it won't work!
 
 ![gpu1](https://user-images.githubusercontent.com/8138537/60805184-ac96e700-a17f-11e9-8f1c-534432f88b86.JPG)
 ![gpu2](https://user-images.githubusercontent.com/8138537/60805183-ac96e700-a17f-11e9-8550-85e46c8a0c1f.JPG)
