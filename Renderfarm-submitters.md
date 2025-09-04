@@ -8,13 +8,40 @@ There will be a tutorial or guide on this in the future, but for now you are on 
 # Pixar RenderMan - Tractor
 
 https://renderman.pixar.com/tractor
-https://renderman.pixar.com/forum/download.php
+
+https://renderman.pixar.com/forum/download.php (There is a non commercial version)
+
 https://renderman.pixar.com/store
 
 meshroom/submitters/simpleFarmSubmitter.py
 meshroom/submitters/simpleFarmConfig.json
 
 https://alicevision.org/img/meshroom/renderfarm.png
+
+**Setup (draft)**
+
+Prerequisites
+
+- Install Meshroom on all participating machines
+- Install Pixar RenderMan on all participating machines https://www.youtube.com/watch?v=4zAkV2oXkwI
+- Install Tractor on all participating machines
+- All participating machines need to be in the same network/able to communicate
+
+Set Up Tractor
+
+- Configure the Tractor Server:
+- On one of the machines, start the Tractor server. This machine will act as the main server for job distribution.
+- Ensure that the server is accessible from the other machine.
+
+- Add Worker Machines:
+- On the server, add the second machine as a worker in the Tractor interface. This can usually be done through the Tractor GUI by navigating to the "Workers" section and adding the IP address or hostname of the second machine.
+
+Meshroom
+- Meshroom project files need to be stored on a shared network drive, accessible from all machines
+
+- configuration [WIP]
+- Submit
+
 
 # Fireworks
 
