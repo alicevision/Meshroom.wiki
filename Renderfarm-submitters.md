@@ -16,6 +16,8 @@ https://renderman.pixar.com/store
 meshroom/submitters/simpleFarmSubmitter.py
 meshroom/submitters/simpleFarmConfig.json
 
+https://github.com/alicevision/Meshroom/pull/2874
+
 https://alicevision.org/img/meshroom/renderfarm.png
 
 **Setup (draft)**
@@ -40,7 +42,9 @@ Meshroom
 - Meshroom project files need to be stored on a shared network drive, accessible from all machines
 
 - configuration [WIP]
-- Submit
+- Submit [not yet fully implemented]
+<img width="430" height="195" alt="485231295-be7f4df6-c449-45bb-b0a8-5cff89e8a8c1" src="https://github.com/user-attachments/assets/c0efbec8-bfcd-4c0a-ab66-29e96e57d184" />
+
 
 
 # Fireworks
