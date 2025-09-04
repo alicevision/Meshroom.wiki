@@ -22,6 +22,9 @@ https://alicevision.org/img/meshroom/renderfarm.png
 
 **Setup (draft)**
 
+<img width="487" height="566" alt="grafik" src="https://github.com/user-attachments/assets/c5b02d01-f4ec-446f-9af2-f0504e3ee43d" />
+
+
 Prerequisites
 
 - Install Meshroom on all participating machines
