@@ -31,7 +31,7 @@ To setup a new submitter, first follow this folder structure :
 ```
 $ROOT
 └── meshroom
-    └── submitters
+    └── mySubmitter
         ├── __init__.py
         └── newSubmitter.py
 ```
@@ -70,7 +70,7 @@ class Job:
     def addTask(self, task: Task):
         self._tasks.append(task)
     
-    def submit(self, projectName: str, dryRun: bool=False):
+    def submit(self, dryRun: bool=False):
         # TODO: The actual code to create the tasks and run the job in the background goes here
         return True
 
@@ -86,7 +86,7 @@ class TemplateSubmitter(BaseSubmitter):
             blockSize, fullSize, nbBlocks = node.nodeDesc.parallelization.getSizes(node)
             if nbBlocks > 1:
                 optionalArgs["chunkInfo"] = {'start': 0, 'end': nbBlocks - 1, 'step': 1}
-        exe = "meshroom_compute" if self.reqPackages else os.path.join(binDir, "meshroom_compute")
+        exe = os.path.join(binDir, "meshroom_compute")
         taskCommand = f"{exe} --node {node.name} \"{meshroomFile}\" --extern"
         task = Task(name=node.name, command=taskCommand, **optionalArgs)
         return task
@@ -106,7 +106,7 @@ class TemplateSubmitter(BaseSubmitter):
         for u, v in edges:
             nodeUidToTask[u._uid].connect(nodeUidToTask[v._uid])
 
-        res = job.submit(projectName=self.project, dryRun=self.dryRun)
+        res = job.submit(dryRun=False)
         return res
 ```
 
